@@ -1,0 +1,8 @@
+world200-k0 {"dir":"../results/wn/openai-world200-k0","cases":37,"req":122,"err":0,"missingUsage":0,"inputTok":689456,"cachedTok":367813,"outputTok":6577,"reasoningTok":1337,"usd":0.0391,"usdPerCase":0.00106}
+world200-k240 {"dir":"../results/wn/openai-world200-k240","cases":11,"req":72,"err":0,"missingUsage":0,"inputTok":437154,"cachedTok":352487,"outputTok":5103,"reasoningTok":552,"usd":0.0145,"usdPerCase":0.00132}
+world20-k0 {"dir":"../results/wn/openai-world20-k0","cases":37,"req":144,"err":0,"missingUsage":0,"inputTok":823107,"cachedTok":518999,"outputTok":6826,"reasoningTok":702,"usd":0.039,"usdPerCase":0.00105}
+world20-k240 {"dir":"../results/wn/openai-world20-k240","cases":11,"req":55,"err":0,"missingUsage":0,"inputTok":307992,"cachedTok":228049,"outputTok":3718,"reasoningTok":393,"usd":0.0121,"usdPerCase":0.0011}
+gen {"dir":"../results/wn/openai-gen","cases":1,"req":1919,"err":0,"missingUsage":0,"inputTok":12827816,"cachedTok":10613237,"outputTok":151793,"reasoningTok":2552,"usd":0.4035,"usdPerCase":0.40349}
+world200-k240 {"dir":"../results/wn/openai-world200-k240","cases":37,"req":163,"err":0,"missingUsage":0,"inputTok":2815547,"cachedTok":1766728,"outputTok":7926,"reasoningTok":698,"usd":0.1265,"usdPerCase":0.00342}
+world20-k240 {"dir":"../results/wn/openai-world20-k240","cases":37,"req":137,"err":0,"missingUsage":0,"inputTok":800804,"cachedTok":477738,"outputTok":5774,"reasoningTok":412,"usd":0.04,"usdPerCase":0.00108}
+gen {"dir":"../results/wn/openai-gen","cases":1,"req":1919,"err":0,"missingUsage":0,"inputTok":12827816,"cachedTok":10613237,"outputTok":151793,"reasoningTok":2552,"usd":0.4035,"usdPerCase":0.40349}

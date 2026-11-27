@@ -1,0 +1,252 @@
+<title>pa 长期压力测试</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=IBM+Plex+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: single reading column (~800px), same visual language as the earlier comparison reports; wide tables scroll in their own boxes. */
+:root {
+  --bg: #f6f7f5; --panel: #ffffff; --fg: #1d2421; --muted: #5d6863; --line: #dde2de;
+  --pa: #1f6f5c; --prime: #b5651d; --mnemon: #6a5a9e; --scale: #2f5d8a;
+  --good: #1f7a3a; --warn: #a86a00; --bad: #b3261e; --chip: #eef1ee;
+  --sans: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #141917; --panel: #1b2220; --fg: #e3e9e5; --muted: #9aa7a1; --line: #2e3833;
+  --pa: #52b89c; --prime: #e09a55; --mnemon: #a897dc; --scale: #7fb0e0;
+  --good: #5cc27a; --warn: #e0a640; --bad: #ef7a70; --chip: #232c29; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #141917; --panel: #1b2220; --fg: #e3e9e5; --muted: #9aa7a1; --line: #2e3833;
+  --pa: #52b89c; --prime: #e09a55; --mnemon: #a897dc; --scale: #7fb0e0;
+  --good: #5cc27a; --warn: #e0a640; --bad: #ef7a70; --chip: #232c29; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--sans); font-size: 15px; line-height: 1.7; }
+.wrap { max-width: 800px; margin: 0 auto; padding-block: 40px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+h1 { font-size: 1.9rem; line-height: 1.3; margin: 0 0 8px; text-wrap: balance; }
+h2 { font-size: 1.3rem; margin: 48px 0 12px; text-wrap: balance; }
+h3 { font-size: 1.05rem; margin: 28px 0 8px; }
+p, li { max-width: 68ch; }
+.sub { color: var(--muted); margin: 0; }
+.mono, td.n, th.n { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.verdicts { display: grid; gap: 12px; margin-top: 24px; }
+.verdict { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; }
+.verdict b { display: block; font-size: 1.02rem; margin-bottom: 4px; }
+.verdict p { margin: 0; color: var(--muted); }
+.tag { display: inline-block; font-size: .75rem; letter-spacing: .04em; padding: 1px 8px; border-radius: 99px; margin-right: 6px; font-weight: 500; }
+.tag.win { background: color-mix(in srgb, var(--good) 15%, transparent); color: var(--good); }
+.tag.tie { background: color-mix(in srgb, var(--warn) 15%, transparent); color: var(--warn); }
+.tag.lose { background: color-mix(in srgb, var(--bad) 13%, transparent); color: var(--bad); }
+.arm { font-family: var(--mono); font-weight: 600; }
+.arm.pa { color: var(--pa); } .arm.prime { color: var(--prime); } .arm.mnemon { color: var(--mnemon); }
+.tbl { overflow-x: auto; margin: 12px 0; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; }
+table { border-collapse: collapse; width: 100%; font-size: .9rem; }
+th, td { padding: 8px 12px; text-align: left; border-bottom: 1px solid var(--line); white-space: nowrap; }
+th { font-weight: 500; color: var(--muted); font-size: .8rem; letter-spacing: .03em; }
+tr:last-child td { border-bottom: 0; }
+td.n, th.n { text-align: right; }
+td.best { font-weight: 600; color: var(--good); }
+td.worst { color: var(--bad); }
+.note { color: var(--muted); font-size: .88rem; }
+.callout { border-left: 3px solid var(--pa); padding: 4px 0 4px 14px; margin: 16px 0; }
+.callout.bad { border-left-color: var(--bad); }
+ul, ol { padding-left: 1.2em; }
+li { margin: 4px 0; }
+code { font-family: var(--mono); font-size: .85em; background: var(--chip); padding: 1px 5px; border-radius: 4px; }
+.chart { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 12px 6px; margin: 12px 0; overflow-x: auto; }
+.chart svg { display: block; width: 100%; height: auto; min-width: 460px; }
+.chart text { fill: var(--muted); font-family: var(--mono); font-size: 11px; }
+.chart .grid { stroke: var(--line); stroke-width: 1; }
+.chart .l-rec { stroke: var(--pa); fill: none; stroke-width: 2.5; }
+.chart .l-deep { stroke: var(--scale); fill: none; stroke-width: 2.5; stroke-dasharray: 6 4; }
+.chart .d-rec { fill: var(--pa); } .chart .d-deep { fill: var(--scale); }
+.chart .lbl-rec { fill: var(--pa); font-weight: 600; } .chart .lbl-deep { fill: var(--scale); font-weight: 600; }
+.issues { display: grid; gap: 12px; margin-top: 12px; }
+.issue { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 18px; }
+.issue h4 { margin: 0 0 4px; font-size: .98rem; }
+.issue p { margin: 4px 0; }
+.sev { font-family: var(--mono); font-size: .75rem; padding: 1px 8px; border-radius: 99px; margin-right: 6px; }
+.sev.hi { background: color-mix(in srgb, var(--bad) 13%, transparent); color: var(--bad); }
+.sev.md { background: color-mix(in srgb, var(--warn) 15%, transparent); color: var(--warn); }
+.sev.lo { background: var(--chip); color: var(--muted); }
+.sev.ok { background: color-mix(in srgb, var(--good) 15%, transparent); color: var(--good); }
+</style>
+
+<div class="wrap">
+<h1>pa 长期压力测试</h1>
+<p class="sub">合成长期用户数据，测 pa-memory 在记忆库变大、连续 60 天 Dreaming 之后还能不能用；外加一次 DSH-MemBench 对比，以及据此对 Dreaming 写入端的修复。嵌入用本地 Qwen3-Embedding-0.6B，重排用百炼 qwen3-rerank，规划器与 Dreaming 用 qwen3.7-flash，agent 与裁判用 deepseek-flash，agent 全部在沙箱里跑。2026-11-26。</p>
+
+<div class="verdicts">
+  <div class="verdict"><b><span class="tag win">扛得住</span>记忆库涨到 5,000 条，直接问的事实一条不丢</b>
+    <p>核心人设 65 条事实，往里灌 0 / 500 / 2,000 / 5,000 条同风格的干扰记忆。直接事实 18/18、带日期的事件 9–10/10，在 5,000 条时仍能召回。会退化的是隐含约束和“列全某一类”：deep search 分别从 8/8 掉到 4/8、从 5/6 掉到 3/6。</p></div>
+  <div class="verdict"><b><span class="tag tie">写得对，取不出</span>60 天 Dreaming：变化都记下了，但自动召回漏掉其中三分之一</b>
+    <p>11 次改口全部入库，4 次“这周例外”没有误删原来的习惯，13 条新信息全部入库，闲聊 0 条入库，60 次 Dreaming 无一失败。问题出在读取：Dreaming 新写的事实实体标得太少，规划器（qwen3.7-flash）看不到对应实体就判定“不需要查记忆”，于是 11 次改口里有 4 次、13 条新信息里有 4 条，自动召回返回空。deep search 对这些问题全部排第一。</p></div>
+  <div class="verdict"><b><span class="tag tie">小幅退化</span>真实 agent 作答：5,000 条干扰下 34 题只多错 1 题</b>
+    <p>34 道题在纯核心库和核心 + 5,000 条库上各问一遍。得分 31.5 → 30.5（扣掉裁判误判后），记忆轮次 0.32 → 0.65，回答耗时中位数 5.8 s → 8.7 s。真正答错的是“家里每个人有什么过敏或忌口”：5,000 条时漏了用户本人的头孢过敏和妻子不吃羊肉。</p></div>
+  <div class="verdict"><b><span class="tag lose">落后</span>DSH-MemBench：mnemon 120/140，pa 90/140</b>
+    <p>按 DSH-MemBench 的 20 个场景移植，每条消息一个无头会话，同一 deepseek-flash agent 与裁判。mnemon 85.7%，pa 64.3%，主要差在时间线、场景回忆和“最初说过什么”。prime 在无头模式下抽取失败（17/56），这一臂作废。离线重放显示，pa 的差距几乎都在写入端：Dreaming 只留下了 60% 题目所需的信息。</p></div>
+  <div class="verdict"><b><span class="tag win">已修</span>Dreaming 修复后：写入端保留率 60% → 74–76%，误作废 3 → 0</b>
+    <p>改了 Stage 1 抽取规则（一条一个方面、保留变化轨迹和原因、改口只影响被改的那一项）和三条确定性保护（不同年份的事件互不取代、用户原话里有“改…”时放行取代、已过期的日程存为经历）。在自建的调参集上 31/26 → 44/41（共 45 题），在没调过参的 MemBench 重放上 72 → 89–91（共 120 题）。60 天压力测试里，3 条误作废消失，改口召回 7 → 9/11。</p></div>
+</div>
+
+<h2>数据和跑法</h2>
+<ul>
+  <li><b>核心人设</b>：南京建筑师，65 条事实（含 7 条已失效的旧版本和 10 条带日期的事件）。共 57 道探针题：直接 18、改口后的现状 7、带日期的事件 10、隐含约束 8、聚合 6、拒答 8。</li>
+  <li><b>干扰记忆</b>：6,000 条，14 个模板（同事、朋友、别人家孩子的课和过敏、购物、出行、吃饭、体检、项目、读书、借钱、学校通知、亲戚）。生成时禁用了拒答题里的关键词，保证拒答题的标准答案仍然是“不知道”。</li>
+  <li><b>60 天对话</b>：182 条用户消息，从 2026-09-01 起。其中 11 次改口（换手机、换领导、搬家等）、4 次一次性例外（“这周例会取消”）、13 条新信息，其余是背景事实、回问和闲聊。每晚跑一次真实 Dreaming，入口与插件相同（便签 + 日志）。</li>
+  <li><b>可复现</b>：生成器固定随机种子 7。脚本在 <code>eval/stress/</code>，原始结果在 <code>eval/stress/results/</code>。</li>
+</ul>
+
+<h2>1. 规模：记忆库从 65 条涨到 5,065 条</h2>
+<p>每档重新建库、嵌入，然后对 49 道有标准答案的题分别跑两条路径：自动召回（每轮开始前注入的那 5 条，经过规划器）和 deep search（agent 调工具时那条路，不经规划器，取 12 条）。“全中”表示该题所需的事实全部出现在结果里。</p>
+
+<div class="chart" role="img" aria-label="自动召回与 deep search 全中题数随记忆库规模的变化">
+<svg viewBox="0 0 560 230" xmlns="http://www.w3.org/2000/svg">
+  <!-- y: 30..50 hits mapped to 190..30 (8px per hit); x: 4 evenly spaced scale points -->
+  <line class="grid" x1="60" x2="540" y1="190" y2="190"/><text x="52" y="194" text-anchor="end">30</text>
+  <line class="grid" x1="60" x2="540" y1="150" y2="150"/><text x="52" y="154" text-anchor="end">35</text>
+  <line class="grid" x1="60" x2="540" y1="110" y2="110"/><text x="52" y="114" text-anchor="end">40</text>
+  <line class="grid" x1="60" x2="540" y1="70" y2="70"/><text x="52" y="74" text-anchor="end">45</text>
+  <line class="grid" x1="60" x2="540" y1="38" y2="38"/><text x="52" y="42" text-anchor="end">49</text>
+  <text x="100" y="212" text-anchor="middle">65 条</text><text x="233" y="212" text-anchor="middle">565</text>
+  <text x="367" y="212" text-anchor="middle">2,065</text><text x="500" y="212" text-anchor="middle">5,065</text>
+  <polyline class="l-deep" points="100,46 233,70 367,94 500,102"/>
+  <circle class="d-deep" cx="100" cy="46" r="4"/><circle class="d-deep" cx="233" cy="70" r="4"/><circle class="d-deep" cx="367" cy="94" r="4"/><circle class="d-deep" cx="500" cy="102" r="4"/>
+  <polyline class="l-rec" points="100,94 233,150 367,126 500,102"/>
+  <circle class="d-rec" cx="100" cy="94" r="4"/><circle class="d-rec" cx="233" cy="150" r="4"/><circle class="d-rec" cx="367" cy="126" r="4"/><circle class="d-rec" cx="500" cy="102" r="4"/>
+  <text class="lbl-deep" x="108" y="34">deep search 48</text>
+  <text class="lbl-rec" x="108" y="112">自动召回 42</text>
+  <text class="lbl-rec" x="241" y="166">35</text>
+  <text x="492" y="88" text-anchor="end">两条线都是 41</text>
+</svg>
+</div>
+<p class="note">纵轴是 49 道题里全中的题数，横轴是记忆库大小（非等距）。实线：自动召回。虚线：deep search。</p>
+
+<div class="tbl"><table>
+<tr><th>记忆库</th><th class="n">自动召回全中</th><th class="n">deep 全中</th><th class="n">直接 18</th><th class="n">改口 7</th><th class="n">事件 10</th><th class="n">隐含约束 8</th><th class="n">聚合 6</th><th class="n">召回 p50 / p95</th><th class="n">deep p50 / p95</th></tr>
+<tr><td>65</td><td class="n">42</td><td class="n">48</td><td class="n">17 / 18</td><td class="n">6 / 7</td><td class="n">10 / 10</td><td class="n">4 / 8</td><td class="n">5 / 5</td><td class="n">1.06 / 1.34 s</td><td class="n">0.18 / 0.20 s</td></tr>
+<tr><td>565</td><td class="n worst">35</td><td class="n">45</td><td class="n">16 / 18</td><td class="n">4 / 6</td><td class="n">10 / 10</td><td class="n">1 / 7</td><td class="n">4 / 4</td><td class="n">1.18 / 1.42 s</td><td class="n">0.22 / 0.27 s</td></tr>
+<tr><td>2,065</td><td class="n">38</td><td class="n">42</td><td class="n">16 / 18</td><td class="n">5 / 6</td><td class="n">9 / 10</td><td class="n">5 / 4</td><td class="n">3 / 4</td><td class="n">1.40 / 1.77 s</td><td class="n">0.26 / 0.31 s</td></tr>
+<tr><td>5,065</td><td class="n">41</td><td class="n worst">41</td><td class="n">18 / 18</td><td class="n">6 / 6</td><td class="n">9 / 10</td><td class="n">5 / 4</td><td class="n">3 / 3</td><td class="n worst">2.99 / 4.77 s</td><td class="n worst">0.99 / 1.53 s</td></tr>
+</table></div>
+<p class="note">分题型列写作“自动召回 / deep”。拒答 8 题四档都是 6/8 题召回为空，另外 2 题召回到了相近但不同的事物，交给 agent 判断。干扰记忆进入自动召回的平均条数：0、0.49、0.53、0.79（每题 5 条里）。</p>
+<ul>
+  <li><b>deep search 单调下降</b>（48 → 45 → 42 → 41）。丢掉的几乎都是隐含约束（例如“想买长毛地毯”要想到孩子尘螨过敏）和聚合题：这两类靠语义相近而不是字面匹配，干扰记忆一多就被挤出前 12。</li>
+  <li><b>自动召回没有随规模变差的趋势</b>（42、35、38、41），各档之间来回翻的题主要是规划器每次判断不同。也就是说，召回质量的波动主要来自规划器，记忆库大小的影响反而在其次。</li>
+  <li><b>延迟</b>：到 5,000 条时，deep search 从 0.18 s 涨到 0.99 s，自动召回中位数到 3 s。现在每次查询都在 JS 里把全部向量扫一遍，超过几千条就需要换成向量索引，或至少把向量矩阵常驻内存。本地嵌入 5,000 条耗时 79 s。</li>
+</ul>
+
+<h2>2. 连续 60 天：每晚一次 Dreaming</h2>
+<p>起点是核心 65 条加 500 条干扰。每天的用户消息走插件同样的入口，晚上 23:30 跑一次真实 Dreaming。第 14、29、44、59 天各做一次检查，判断标准是事实文本里有没有对应的关键词。</p>
+<div class="tbl"><table>
+<tr><th>检查点</th><th class="n">有效事实</th><th class="n">新写入</th><th class="n">改口已入库</th><th class="n">旧值仍有效</th><th class="n">召回到新值</th><th class="n">习惯保留</th><th class="n">新信息入库</th><th class="n">新信息可召回</th><th class="n">近似重复</th></tr>
+<tr><td>第 14 天</td><td class="n">577</td><td class="n">23</td><td class="n">3 / 3</td><td class="n">0</td><td class="n worst">1 / 3</td><td class="n">1 / 1</td><td class="n">4 / 4</td><td class="n">3 / 4</td><td class="n">0</td></tr>
+<tr><td>第 29 天</td><td class="n">600</td><td class="n">50</td><td class="n">6 / 6</td><td class="n">1</td><td class="n">5 / 6</td><td class="n">3 / 3</td><td class="n">8 / 8</td><td class="n">7 / 8</td><td class="n">0</td></tr>
+<tr><td>第 44 天</td><td class="n">618</td><td class="n">69</td><td class="n">9 / 9</td><td class="n">3</td><td class="n">7 / 9</td><td class="n">4 / 4</td><td class="n">10 / 10</td><td class="n">7 / 10</td><td class="n">2 对</td></tr>
+<tr><td>第 59 天</td><td class="n">635</td><td class="n">92</td><td class="n best">11 / 11</td><td class="n worst">3</td><td class="n worst">7 / 11</td><td class="n best">4 / 4</td><td class="n best">13 / 13</td><td class="n worst">9 / 13</td><td class="n">2 对</td></tr>
+</table></div>
+<ul>
+  <li><b>写入端基本可靠</b>：60 次 Dreaming 全部成功，单次中位数 3.7 s、最长 6.4 s；182 条消息共生成 93 条事实，闲聊（“今天好累啊”）0 条入库，用户的回问也没有被当成事实。</li>
+  <li><b>作废了 15 条旧事实，其中 3 条是错的</b>。8 条是正常的改口。第 46 天，用户说“2026 年负责过河西某中学改造项目，合作方是融创”，Dreaming 把库里三条年份和合作方都不同的同名项目（2025 融创、2025 南京地铁、2023 中海）一起取代掉，两段经历因此丢失。另有 3 条是合并成更完整的新事实（例如“许静是化学老师”并入“下学期当初三班主任”），信息没丢；1 条是搬家后顺带的幼儿园变更，属于正确更新。</li>
+  <li><b>3 条旧值仍然有效</b>：游泳改私教课、宠物医院换地方这两次，Dreaming 提出了取代，但被 <code>would_lose_detail</code> 保护规则拦下（新事实里没有旧事实的时间和地点，因为这些本来就变了）；换保姆那次 Dreaming 没有提出取代。召回时新旧两条一起出现。</li>
+  <li><b>一次性例外处理得对</b>：“这周一例会取消”“这周不跑步”这类话没有删掉原来的习惯。但“这个月第三个周六回扬州”被并进了“每个月第二个周六回扬州”这条长期事实，过了这个月就会变成过时信息。</li>
+</ul>
+
+<div class="callout bad">
+<p><b>召回为空的原因</b>：对“我现在用的什么手机？”“我的车险是哪家的？”“新家物业费多少钱？”这类问题，规划器直接返回 <code>needMemory: false</code>，后面根本不检索。而同一个库上，不经规划器的检索把正确事实排在第一，重排分数 0.74–0.92。</p>
+<p>这些事实都是 Dreaming 写的，实体标得太少：“我换手机了，现在用的是华为 Pura 80”和“新家物业费每月 680 元”没有任何实体；“车险转到了平安保险”只标了“平安保险”，没有“车险”。规划器的提示词里有一条防编造规则：问到的东西如果不在实体目录里，就判定不需要查。于是它拒绝了。人工写的核心事实实体完整，所以第 1 节的规模测试没碰到这个问题。</p>
+<p>换成 pa 默认的 qwen3.8-flash 做规划器，同样 6 道题有 4 道能召回；剩下 2 道就是那两条完全没有实体的事实。在真实 agent 里，这个问题更要紧：记忆指南告诉 agent“本轮没有召回块就是没有相关记忆”，所以 agent 不会再去 deep search，而是直接说不知道。</p>
+</div>
+
+<h2>3. 真实 agent 作答：纯核心库 vs 加 5,000 条干扰</h2>
+<p>从 57 道探针里取 34 道（直接 6、改口 7、事件 5、隐含约束 8、聚合 4、拒答 4），DeepSeek agent 在沙箱里各问一遍，裁判 deepseek-flash。裁判看到的记忆库只有核心 65 条。</p>
+<div class="tbl"><table>
+<tr><th></th><th class="n">得分 / 34</th><th class="n">直接</th><th class="n">改口</th><th class="n">事件</th><th class="n">隐含约束</th><th class="n">聚合</th><th class="n">拒答</th><th class="n">记忆轮次</th><th class="n">零记忆轮次的题</th><th class="n">耗时 p50</th></tr>
+<tr><td>核心 65 条</td><td class="n">31.5</td><td class="n">6 / 6</td><td class="n">7 / 7</td><td class="n">5 / 5</td><td class="n">5.5 / 8</td><td class="n">4 / 4</td><td class="n">4 / 4</td><td class="n">0.32</td><td class="n">26</td><td class="n">5.8 s</td></tr>
+<tr><td>+ 5,000 条</td><td class="n">30.5<span class="note">（原始 29.5）</span></td><td class="n">6 / 6</td><td class="n">7 / 7</td><td class="n">5 / 5</td><td class="n">5.5 / 8</td><td class="n worst">3 / 4</td><td class="n">3.5 / 4</td><td class="n">0.65</td><td class="n">19</td><td class="n">8.7 s</td></tr>
+</table></div>
+<ul>
+  <li>原始分 29.5 里有两题是裁判误判：回答引用的“2023 年 9 月全家去青岛住朋友家”“许静体检血脂偏高”确实存在于 5,000 条干扰记忆里（生成器把一部分干扰写成了用户家人自己的事），只是裁判看不到。按正确处理后为 30.5。</li>
+  <li>真正多错的一题是聚合题“家里每个人有什么过敏或忌口”：5,000 条时漏了头孢过敏和不吃羊肉，还说“你本人没有过敏记录”。这和第 1 节聚合题被挤出前 12 的现象一致。</li>
+  <li>隐含约束在两档都只有 5.5/8：自动召回没带出约束（例如尘螨过敏），agent 也不知道自己缺了什么，所以不会补查。这是现在“召回够了就别再查”的指南的代价，在小库上就存在。</li>
+</ul>
+
+<h2>4. DSH-MemBench：pa vs mnemon</h2>
+<p>DSH-MemBench（MIT）的 20 个场景（11 个生活、9 个工作），每个场景先教、再强化、再改口，最后问 5–9 道题。我们把每条消息当成一次独立的无头会话发给 agent，三个插件各用一个随 20 个场景一直累积的库：pa 每个场景结束后跑一次 Dreaming，mnemon 开启写入和生命周期，prime 等待后台整理。agent 与裁判都是 deepseek-flash，裁判沿用原仓库的三种判法。</p>
+<div class="tbl"><table>
+<tr><th></th><th class="n">总分</th><th class="n">抽取</th><th class="n">多跳</th><th class="n">时间线</th><th class="n">更新</th><th class="n">场景</th><th class="n">拒答</th><th class="n">累积</th><th class="n">更新链</th><th class="n">顺序</th><th class="n">换说法</th><th class="n">记忆轮次</th><th class="n">耗时 p50</th></tr>
+<tr><td><span class="arm mnemon">mnemon</span></td><td class="n best">120 / 140</td><td class="n">18 / 20</td><td class="n">17 / 20</td><td class="n">12 / 20</td><td class="n">19 / 20</td><td class="n">17 / 20</td><td class="n">20 / 20</td><td class="n">5 / 5</td><td class="n">5 / 5</td><td class="n">3 / 5</td><td class="n">4 / 5</td><td class="n">1.66</td><td class="n">8.9 s</td></tr>
+<tr><td><span class="arm pa">pa</span></td><td class="n">90 / 140</td><td class="n">15 / 20</td><td class="n">13 / 20</td><td class="n worst">6 / 20</td><td class="n">14 / 20</td><td class="n">11 / 20</td><td class="n">20 / 20</td><td class="n">2 / 5</td><td class="n">5 / 5</td><td class="n">3 / 5</td><td class="n worst">1 / 5</td><td class="n">1.17</td><td class="n">9.8 s</td></tr>
+<tr><td><span class="arm prime">prime</span></td><td class="n">作废</td><td colspan="12" class="note">无头模式下 L1 抽取报 “cannot get required service llm in inactive context”，conversation_search 也不可用；跑到 56 题时停掉，17/56</td></tr>
+</table></div>
+<ul>
+  <li>这是旧代码（修复前）的成绩。作者 README 里的 95.2% 是他们自己的对话轨道和 0.8.5 版插件，和这里的移植版不可直接比较。</li>
+  <li>离线重放（只跑 Dreaming，不跑 agent）时，旧代码写入的事实只能支撑 72/120 道题，和 pa 的 agent 得分 64% 很接近：pa 的失分几乎都发生在写入时，读取端损失很小。</li>
+  <li>旧代码丢信息的方式：同一天的教学和改口被压成一条“最终状态”（原来的安排没了）；一整个场景压成一条上百字的事实；已经发生的日程写入时就带着过去的过期时间，当晚就被归档。</li>
+</ul>
+
+<h2>5. 修 Dreaming，再重放</h2>
+<p>调参只用两类数据：自建的 10 个同形状场景（<code>dense-dev.json</code>，57 题）和本次的合成压力数据。MemBench 只做验证，没有根据它的题目改提示词；只用它定位了一个机制问题（第三行），然后在自建场景里复现后再修。</p>
+<div class="tbl"><table>
+<tr><th>改动</th><th>解决什么</th></tr>
+<tr><td>Stage 1：一条只讲一个方面，每条一般不超过 60 字</td><td>整场景压成一条超长事实</td></tr>
+<tr><td>Stage 1：改口写成“原定…后改为…”，旧安排细节写全，带上原因</td><td>“最初是什么”“为什么改”答不上</td></tr>
+<tr><td>Stage 1：改口只影响被改的那一项；逐句核对每条消息都有去处</td><td>后面一改口，前面没改的偏好整段被省略</td></tr>
+<tr><td>Stage 1：实体必须带类别词；已发生的事标 episode</td><td>规划器找不到“手机”“车险”这类实体就不查</td></tr>
+<tr><td>保护：两条事实都写了年份且不重合，就不允许互相取代</td><td>不同年份的同模板项目被一起作废</td></tr>
+<tr><td>保护：新事实或用户原话里有“改成/换到/不再…”时，取代可以丢掉旧的时间地点</td><td>正当改口被 <code>would_lose_detail</code> 拦下</td></tr>
+<tr><td>写入时过期时间已过的日程改存为 episode、不过期</td><td>“国庆去了青岛”在 11 月说，写入当晚就被归档</td></tr>
+</table></div>
+
+<h3>写入端保留率（deepseek-flash 判断有效事实能否推出全部要点）</h3>
+<div class="tbl"><table>
+<tr><th>数据</th><th class="n">旧代码</th><th class="n">新代码</th><th class="n">平均每场景事实数</th></tr>
+<tr><td>自建调参集，原 8 个场景，45 题，2 次</td><td class="n">31 / 26</td><td class="n best">44 / 41</td><td class="n">1.6 → 5.0</td></tr>
+<tr><td>自建调参集，新增 2 个“先教后改一项”场景，12 题，2 次</td><td class="n">—</td><td class="n">12 / 12</td><td class="n">—</td></tr>
+<tr><td>MemBench 20 场景，120 题（验证，没调过）</td><td class="n">72</td><td class="n best">89（中间版本 91）</td><td class="n">2.3 → 5.0</td></tr>
+</table></div>
+<p class="note">MemBench 按题型（旧 → 新）：抽取 16 → 19，多跳 17 → 18，时间线 9.5 → 13.5，场景 10.5 → 13，累积 3.5 → 5，换说法 1 → 3，更新 17 → 17.5，顺序 0 → 1（部分对算半分）。</p>
+
+<h3>60 天压力测试，新旧对比</h3>
+<div class="tbl"><table>
+<tr><th></th><th class="n">改口入库</th><th class="n">旧值仍有效</th><th class="n">召回到新值</th><th class="n">新信息可召回</th><th class="n">作废</th><th class="n">其中误作废</th><th class="n">被保护规则拦下</th></tr>
+<tr><td>旧代码</td><td class="n">11 / 11</td><td class="n">3</td><td class="n">7 / 11</td><td class="n">9 / 13</td><td class="n">15</td><td class="n worst">3</td><td class="n">2（游泳、宠物医院）</td></tr>
+<tr><td>新代码</td><td class="n">11 / 11</td><td class="n">1</td><td class="n best">9 / 11</td><td class="n">10 / 13</td><td class="n">12</td><td class="n best">0</td><td class="n">2（宠物医院、幼儿园）</td></tr>
+</table></div>
+<ul>
+  <li>第 46 天那条 2026 年项目现在和 2025、2023 年的旧项目并存，没有取代它们。</li>
+  <li>宠物医院那次：用户说的是“改在…打疫苗了”，Dreaming 改写时把“改”字丢了，保护规则看不到换的信号。之后加了“同时看用户原话”的判断，有单元测试，但 60 天没有重跑。</li>
+  <li>幼儿园那次被拦是对的一半：新事实没写女儿的年龄，直接取代会丢掉“4 岁”。理想做法是合并成一条带年龄的新事实，现在是新旧两条并存。</li>
+  <li>“这个月第三个周六回扬州”仍被并进了每月习惯那一条，一次性例外的问题没修。</li>
+  <li>60 天这次跑的是倒数第二版提示词（还没加“改口只影响被改的那一项”），最终版只在调参集和 MemBench 重放上跑过。</li>
+</ul>
+<div class="callout">
+<p><b>还没验证的</b>：修复后没有重跑 MemBench 的 agent 端到端评测（140 题，每题一次 agent 会话）。按重放结果，pa 写入端从 60% 升到约 75%，读取端损失又很小，端到端大概会落在 75% 左右，仍低于 mnemon 的 85.7%。顺序题（哪件事在前）仍然很弱：同一天内发生的几件事，Dreaming 大多不写时段。</p>
+</div>
+
+<h2>问题清单</h2>
+<p>按影响排序。都是这次压力测试里第一次出现的问题；标“已修”的见第 5 节。</p>
+<div class="issues">
+  <div class="issue"><h4><span class="sev hi">高</span>Dreaming 写的事实实体太少，规划器因此拒绝检索（部分修复：改口召回 7 → 9/11）</h4>
+    <p>长期使用后，大部分事实都由 Dreaming 写入，这个问题会越来越严重。可以从两头修：Dreaming 抽取实体时必须带上类别词（手机、车险、物业费、领导）；规划器判定 <code>needMemory:false</code> 时，如果不经规划器的检索第一名重排分数很高（比如 ≥ 0.7），就推翻它的判定。另外，规划器用 qwen3.8-flash 明显比 qwen3.7-flash 好。</p></div>
+  <div class="issue"><h4><span class="sev ok">已修</span>模板相似的旧事实被误合并</h4>
+    <p>三段年份和合作方都不同的项目经历被一条新消息一起取代。取代前应先检查关键字段（年份、对象），字段不同时作为新事实并存。</p></div>
+  <div class="issue"><h4><span class="sev ok">已修</span><code>would_lose_detail</code> 拦下了正当的改口</h4>
+    <p>时间、地点本身就是被改掉的内容时，新事实自然不会包含旧细节。用户明确说了“不…了，改…”“换成”这类话时，应当放行。</p></div>
+  <div class="issue"><h4><span class="sev md">中</span>隐含约束和聚合题在大库上被挤出</h4>
+    <p>聚合题可以放宽检索池；隐含约束可以让规划器按问题领域（饮食、出行、购物、健康）固定加一条约束方向。</p></div>
+  <div class="issue"><h4><span class="sev md">中</span>超过几千条后检索变慢</h4>
+    <p>5,000 条时 deep search 约 1 s，自动召回中位数约 3 s。需要把向量矩阵常驻内存，或换成近似最近邻索引。</p></div>
+  <div class="issue"><h4><span class="sev lo">低</span>一次性例外被并入长期事实</h4>
+    <p>“这个月第三个周六”被写进了长期习惯那一条。应当单独存成带过期时间的事件。修复后仍然出现。</p></div>
+  <div class="issue"><h4><span class="sev md">中</span>同一天里几件事的先后顺序丢失</h4>
+    <p>MemBench 顺序题新代码仍只有 1/5。提示词要求给当天发生的事写上时段，但模型大多不照做。更可靠的做法是写入时由代码把消息时间存进事实，而不是靠模型抄进文本。</p></div>
+</div>
+
+<h2>说明</h2>
+<ul>
+  <li>合成数据的语言风格比真实聊天整齐，而且改口、新信息都是一句话说清。真实用户会更含糊，所以写入端的成绩偏乐观；读取端的问题反而更可能被放大。</li>
+  <li>第 2 节用关键词判定事实是否入库、是否作废，第 3 节用 LLM 裁判，第 2 节的 15 次作废逐条人工看过，第 3 节被扣分的回答都对照完整记忆库核对过。</li>
+  <li>本地嵌入在 dev40 上的 recall@10 与百炼 text-embedding-v4 持平（0.774），recall@5 低约 6 个点；重排仍用百炼，因为本地 Qwen3-Reranker-0.6B 的分数分布和 pa 的阈值对不上。</li>
+  <li>所有 agent 回合都在 bubblewrap 沙箱里跑，API 密钥是假的，由本机代理注入真密钥。沙箱网络没有隔离。</li>
+</ul>
+</div>

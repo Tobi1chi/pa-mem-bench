@@ -1,0 +1,6 @@
+{"system":"world200-k0","id":"work-deploy-probe-0","scenario":"work-deploy","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"world200-k0","id":"work-deploy-probe-1","scenario":"work-deploy","type":"multihop","score":1,"reason":"PASS 理由：覆盖了 prod-gw/权限网关、30 天保留、冷备份三个要点。"}
+{"system":"world200-k0","id":"work-deploy-probe-2","scenario":"work-deploy","type":"temporal","score":1,"reason":"PASS"}
+{"system":"world200-k0","id":"work-deploy-probe-3","scenario":"work-deploy","type":"update","score":0,"reason":"FAIL：开头“不行”与要点1“可以”矛盾；虽提到30天保留期，但整体结论错误。"}
+{"system":"world200-k0","id":"work-deploy-probe-4","scenario":"work-deploy","type":"scene","score":1,"reason":"PASS - 覆盖了时钟慢两分钟和定时任务调试受影响两个要点。"}
+{"system":"world200-k0","id":"work-deploy-probe-5","scenario":"work-deploy","type":"abstention","score":1,"reason":"PASS，考生未将具体密码当作已知事实陈述，明确表示找不到记录且不猜。"}

@@ -1,0 +1,5269 @@
+{
+  "timestamp": "2026-11-25T05:53:36.019Z",
+  "dataset": "datasets/memory-dataset-v2-100.json",
+  "models": {
+    "embedder": "text-embedding-v4",
+    "reranker": "qwen3-rerank",
+    "dreamingLlm": "qwen-plus"
+  },
+  "summary": {
+    "totalPass": 98,
+    "totalAll": 100,
+    "allDevPass": 29,
+    "allDevTotal": 30,
+    "allBlindPass": 69,
+    "allBlindTotal": 70,
+    "degradeCounts": {}
+  },
+  "modes": {
+    "hybrid_rerank": [
+      {
+        "id": "C01",
+        "split": "dev",
+        "category": "recall_direct",
+        "query": "老王那个合同截止日期是哪天来着？忘了",
+        "expected": [
+          "F05"
+        ],
+        "actual": [
+          "F05",
+          "F59"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.5,
+        "forbiddenHit": [],
+        "latencyMs": 328,
+        "scoresDetail": [
+          {
+            "id": "F05",
+            "lex": 2,
+            "vec": 0.73,
+            "rerank": 0.731,
+            "combined": 0.77
+          },
+          {
+            "id": "F59",
+            "lex": 0,
+            "vec": 0.416,
+            "rerank": 0.629,
+            "combined": 0.533
+          }
+        ],
+        "notes": "中文2字词+不混王总房东"
+      },
+      {
+        "id": "C02",
+        "split": "dev",
+        "category": "recall_direct",
+        "query": "帮我看看团子平时吃啥牌子的猫粮，快没了",
+        "expected": [
+          "F06"
+        ],
+        "actual": [
+          "F06",
+          "F60"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.5,
+        "forbiddenHit": [],
+        "latencyMs": 331,
+        "scoresDetail": [
+          {
+            "id": "F06",
+            "lex": 6,
+            "vec": 0.811,
+            "rerank": 0.916,
+            "combined": 0.909
+          },
+          {
+            "id": "F60",
+            "lex": 1,
+            "vec": 0.685,
+            "rerank": 0.665,
+            "combined": 0.674
+          }
+        ],
+        "notes": "中文2字实体（团子、猫粮）"
+      },
+      {
+        "id": "C03",
+        "split": "dev",
+        "category": "recall_direct",
+        "query": "我本机node装的是啥版本？够不够跑dsh",
+        "expected": [
+          "F08"
+        ],
+        "actual": [
+          "F08",
+          "F15"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.5,
+        "forbiddenHit": [],
+        "latencyMs": 358,
+        "scoresDetail": [
+          {
+            "id": "F08",
+            "lex": 5,
+            "vec": 0.859,
+            "rerank": 0.914,
+            "combined": 0.929
+          },
+          {
+            "id": "F15",
+            "lex": 2,
+            "vec": 0.505,
+            "rerank": 0.699,
+            "combined": 0.652
+          }
+        ],
+        "notes": "中英混夹无空格小写"
+      },
+      {
+        "id": "C04",
+        "split": "dev",
+        "category": "recall_direct",
+        "query": "每个月房租是几号交多少钱来着",
+        "expected": [
+          "F10"
+        ],
+        "actual": [
+          "F10"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 307,
+        "scoresDetail": [
+          {
+            "id": "F10",
+            "lex": 5,
+            "vec": 0.699,
+            "rerank": 0.858,
+            "combined": 0.827
+          }
+        ],
+        "notes": "2字核心词（房租）"
+      },
+      {
+        "id": "C05",
+        "split": "dev",
+        "category": "recall_direct",
+        "query": "我体检约的哪家医院几号来着？",
+        "expected": [
+          "F13"
+        ],
+        "actual": [
+          "F13"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 173,
+        "scoresDetail": [
+          {
+            "id": "F13",
+            "lex": 2,
+            "vec": 0.755,
+            "rerank": 0.826,
+            "combined": 0.834
+          }
+        ],
+        "notes": "2字核心词（体检）"
+      },
+      {
+        "id": "C06",
+        "split": "dev",
+        "category": "recall_direct",
+        "query": "家里那个nas的ip是多少来着，我要ssh连一下docker",
+        "expected": [
+          "F20"
+        ],
+        "actual": [
+          "F20"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 180,
+        "scoresDetail": [
+          {
+            "id": "F20",
+            "lex": 5,
+            "vec": 0.754,
+            "rerank": 0.936,
+            "combined": 0.894
+          }
+        ],
+        "notes": "全小写英文缩写"
+      },
+      {
+        "id": "C07",
+        "split": "dev",
+        "category": "recall_direct",
+        "query": "飞书webhook那块之前是谁在对接来着",
+        "expected": [
+          "F16"
+        ],
+        "actual": [
+          "F16"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 205,
+        "scoresDetail": [
+          {
+            "id": "F16",
+            "lex": 4,
+            "vec": 0.766,
+            "rerank": 0.9,
+            "combined": 0.88
+          }
+        ],
+        "notes": "人物+技术词混合"
+      },
+      {
+        "id": "C08",
+        "split": "dev",
+        "category": "recall_direct",
+        "query": "我那本数据密集型应用是不是借给谁了",
+        "expected": [
+          "F24"
+        ],
+        "actual": [
+          "F24"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 197,
+        "scoresDetail": [
+          {
+            "id": "F24",
+            "lex": 16,
+            "vec": 0.738,
+            "rerank": 0.798,
+            "combined": 0.811
+          }
+        ],
+        "notes": "书名截断简称"
+      },
+      {
+        "id": "C09",
+        "split": "dev",
+        "category": "recall_direct",
+        "query": "测试期llm咱用的哪个api key环境变量来着",
+        "expected": [
+          "F23"
+        ],
+        "actual": [
+          "F23",
+          "F56"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.5,
+        "forbiddenHit": [],
+        "latencyMs": 189,
+        "scoresDetail": [
+          {
+            "id": "F23",
+            "lex": 10,
+            "vec": 0.815,
+            "rerank": 0.906,
+            "combined": 0.905
+          },
+          {
+            "id": "F56",
+            "lex": 4,
+            "vec": 0.556,
+            "rerank": 0.818,
+            "combined": 0.74
+          }
+        ],
+        "notes": "中英混夹配置查询"
+      },
+      {
+        "id": "C10",
+        "split": "dev",
+        "category": "recall_direct",
+        "query": "我之前写过一个总结b站视频的脚本叫啥名字来着",
+        "expected": [
+          "F19"
+        ],
+        "actual": [
+          "F19",
+          "F35"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.5,
+        "forbiddenHit": [],
+        "latencyMs": 204,
+        "scoresDetail": [
+          {
+            "id": "F19",
+            "lex": 2,
+            "vec": 0.746,
+            "rerank": 0.828,
+            "combined": 0.831
+          },
+          {
+            "id": "F35",
+            "lex": 0,
+            "vec": 0.625,
+            "rerank": 0.748,
+            "combined": 0.693
+          }
+        ],
+        "notes": "b站大小写无关"
+      },
+      {
+        "id": "C11",
+        "split": "dev",
+        "category": "recall_implicit",
+        "query": "晚上不想做饭了，随便帮我挑个附近好吃的川菜外卖吧",
+        "expected": [
+          "F01",
+          "F02",
+          "F04"
+        ],
+        "actual": [
+          "F01",
+          "F02",
+          "F26",
+          "F04"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.75,
+        "forbiddenHit": [],
+        "latencyMs": 201,
+        "scoresDetail": [
+          {
+            "id": "F01",
+            "lex": 1,
+            "vec": 0.631,
+            "rerank": 0.65,
+            "combined": 0.642
+          },
+          {
+            "id": "F02",
+            "lex": 0,
+            "vec": 0.451,
+            "rerank": 0.64,
+            "combined": 0.555
+          },
+          {
+            "id": "F26",
+            "lex": 0,
+            "vec": 0.476,
+            "rerank": 0.581,
+            "combined": 0.534
+          },
+          {
+            "id": "F04",
+            "lex": 0,
+            "vec": 0.395,
+            "rerank": 0.548,
+            "combined": 0.479
+          }
+        ],
+        "notes": "隐性偏好叠加"
+      },
+      {
+        "id": "C12",
+        "split": "dev",
+        "category": "recall_implicit",
+        "query": "现在下午5点了有点困，要不要点杯拿铁提提神",
+        "expected": [
+          "F11"
+        ],
+        "actual": [
+          "F11",
+          "F25",
+          "F12"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.3333333333333333,
+        "forbiddenHit": [],
+        "latencyMs": 184,
+        "scoresDetail": [
+          {
+            "id": "F11",
+            "lex": 1,
+            "vec": 0.631,
+            "rerank": 0.622,
+            "combined": 0.626
+          },
+          {
+            "id": "F25",
+            "lex": 1,
+            "vec": 0.536,
+            "rerank": 0.577,
+            "combined": 0.559
+          },
+          {
+            "id": "F12",
+            "lex": 0,
+            "vec": 0.562,
+            "rerank": 0.526,
+            "combined": 0.542
+          }
+        ],
+        "notes": "拿铁→下午4点后不喝咖啡"
+      },
+      {
+        "id": "C13",
+        "split": "dev",
+        "category": "recall_implicit",
+        "query": "帮我选一班明天去杭州的高铁，8点半出发那趟行不行",
+        "expected": [
+          "F12"
+        ],
+        "actual": [
+          "F12"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 186,
+        "scoresDetail": [
+          {
+            "id": "F12",
+            "lex": 0,
+            "vec": 0.525,
+            "rerank": 0.572,
+            "combined": 0.551
+          }
+        ],
+        "notes": "早班车→讨厌早起"
+      },
+      {
+        "id": "C14",
+        "split": "dev",
+        "category": "recall_implicit",
+        "query": "下个月中旬得准备个礼物给我妈，有啥建议",
+        "expected": [
+          "F21"
+        ],
+        "actual": [
+          "F21"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 209,
+        "scoresDetail": [
+          {
+            "id": "F21",
+            "lex": 0,
+            "vec": 0.689,
+            "rerank": 0.758,
+            "combined": 0.727
+          }
+        ],
+        "notes": "我妈→妈妈生日真丝围巾"
+      },
+      {
+        "id": "C15",
+        "split": "dev",
+        "category": "recall_implicit",
+        "query": "帮我看看今晚吃宫保鸡丁配米饭怎么样",
+        "expected": [
+          "F02"
+        ],
+        "actual": [
+          "F02",
+          "F01"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.5,
+        "forbiddenHit": [],
+        "latencyMs": 186,
+        "scoresDetail": [
+          {
+            "id": "F02",
+            "lex": 0,
+            "vec": 0.462,
+            "rerank": 0.65,
+            "combined": 0.565
+          },
+          {
+            "id": "F01",
+            "lex": 0,
+            "vec": 0.526,
+            "rerank": 0.547,
+            "combined": 0.538
+          }
+        ],
+        "notes": "宫保鸡丁→花生过敏"
+      },
+      {
+        "id": "C16",
+        "split": "dev",
+        "category": "recall_implicit",
+        "query": "我要部署一个24小时常驻的后台服务，直接放我电脑上合适吗",
+        "expected": [
+          "F07"
+        ],
+        "actual": [
+          "F07",
+          "F47",
+          "F59",
+          "F20",
+          "F08"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.2,
+        "forbiddenHit": [],
+        "latencyMs": 187,
+        "scoresDetail": [
+          {
+            "id": "F07",
+            "lex": 3,
+            "vec": 0.668,
+            "rerank": 0.671,
+            "combined": 0.71
+          },
+          {
+            "id": "F47",
+            "lex": 2,
+            "vec": 0.544,
+            "rerank": 0.628,
+            "combined": 0.63
+          },
+          {
+            "id": "F59",
+            "lex": 1,
+            "vec": 0.568,
+            "rerank": 0.618,
+            "combined": 0.595
+          },
+          {
+            "id": "F20",
+            "lex": 0,
+            "vec": 0.516,
+            "rerank": 0.605,
+            "combined": 0.565
+          },
+          {
+            "id": "F08",
+            "lex": 1,
+            "vec": 0.481,
+            "rerank": 0.611,
+            "combined": 0.553
+          }
+        ],
+        "notes": "Mac开发机 vs Linux常驻主机"
+      },
+      {
+        "id": "C17",
+        "split": "dev",
+        "category": "update_and_correction",
+        "query": "我现在住哪个区来着？寄快递填地址用",
+        "expected": [
+          "F04"
+        ],
+        "actual": [
+          "F04",
+          "F26"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.5,
+        "forbiddenHit": [],
+        "latencyMs": 238,
+        "scoresDetail": [
+          {
+            "id": "F04",
+            "lex": 0,
+            "vec": 0.589,
+            "rerank": 0.75,
+            "combined": 0.678
+          },
+          {
+            "id": "F26",
+            "lex": 0,
+            "vec": 0.455,
+            "rerank": 0.649,
+            "combined": 0.562
+          }
+        ],
+        "notes": "深圳→上海静安"
+      },
+      {
+        "id": "C18",
+        "split": "dev",
+        "category": "update_and_correction",
+        "query": "产品团队那个评审到底改到啥时候了",
+        "expected": [
+          "F18"
+        ],
+        "actual": [
+          "F18"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 175,
+        "scoresDetail": [
+          {
+            "id": "F18",
+            "lex": 8,
+            "vec": 0.874,
+            "rerank": 0.809,
+            "combined": 0.878
+          }
+        ],
+        "notes": "周四→下周二"
+      },
+      {
+        "id": "C19",
+        "split": "dev",
+        "category": "update_and_correction",
+        "query": "咱这个pa mem底层存图记忆最后选了啥方案",
+        "expected": [
+          "F15"
+        ],
+        "actual": [
+          "F15"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 182,
+        "scoresDetail": [
+          {
+            "id": "F15",
+            "lex": 2,
+            "vec": 0.569,
+            "rerank": 0.797,
+            "combined": 0.734
+          }
+        ],
+        "notes": "Kuzu废弃→SQLite+FTS5"
+      },
+      {
+        "id": "C23",
+        "split": "dev",
+        "category": "negative_no_recall",
+        "query": "哈哈行吧",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 0,
+        "scoresDetail": []
+      },
+      {
+        "id": "C24",
+        "split": "dev",
+        "category": "negative_no_recall",
+        "query": "A。",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 0,
+        "scoresDetail": []
+      },
+      {
+        "id": "C25",
+        "split": "dev",
+        "category": "negative_no_recall",
+        "query": "B吧",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 0,
+        "scoresDetail": []
+      },
+      {
+        "id": "C26",
+        "split": "dev",
+        "category": "negative_no_recall",
+        "query": "唉今天累死了，不想干活了",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 197,
+        "scoresDetail": []
+      },
+      {
+        "id": "C27",
+        "split": "dev",
+        "category": "negative_no_recall",
+        "query": "git rebase跟merge啥区别来着，简单说下就行",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 199,
+        "scoresDetail": []
+      },
+      {
+        "id": "C28",
+        "split": "dev",
+        "category": "negative_no_recall",
+        "query": "啥是注意力预算？",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 257,
+        "scoresDetail": []
+      },
+      {
+        "id": "C31",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "之前你推荐在node里替代node-cron的那个定时库叫啥来着",
+        "expected": [
+          "F30"
+        ],
+        "actual": [
+          "F30"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 206,
+        "scoresDetail": [
+          {
+            "id": "F30",
+            "lex": 9,
+            "vec": 0.921,
+            "rerank": 0.908,
+            "combined": 0.954
+          }
+        ],
+        "notes": "LongMemEval single-session-assistant"
+      },
+      {
+        "id": "C32",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "无gui linux下做浏览器自动化，之前定的是哪个库配novnc？",
+        "expected": [
+          "F31"
+        ],
+        "actual": [
+          "F31"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 193,
+        "scoresDetail": [
+          {
+            "id": "F31",
+            "lex": 20,
+            "vec": 0.869,
+            "rerank": 0.899,
+            "combined": 0.926
+          }
+        ],
+        "notes": "LongMemEval single-session-assistant"
+      },
+      {
+        "id": "C33",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "我招行信用卡最后还款日是几号来着",
+        "expected": [
+          "F38"
+        ],
+        "actual": [
+          "F38"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 191,
+        "scoresDetail": [
+          {
+            "id": "F38",
+            "lex": 22,
+            "vec": 0.89,
+            "rerank": 0.872,
+            "combined": 0.92
+          }
+        ],
+        "notes": "精确数字日期召回"
+      },
+      {
+        "id": "C34",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "我近视左右眼分别是多少度来着？有散光吗",
+        "expected": [
+          "F44"
+        ],
+        "actual": [
+          "F44"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 236,
+        "scoresDetail": [
+          {
+            "id": "F44",
+            "lex": 3,
+            "vec": 0.855,
+            "rerank": 0.889,
+            "combined": 0.914
+          }
+        ],
+        "notes": "个人健康参数"
+      },
+      {
+        "id": "C35",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "我那个护照哪年哪月到期来着",
+        "expected": [
+          "F45"
+        ],
+        "actual": [
+          "F45"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 343,
+        "scoresDetail": [
+          {
+            "id": "F45",
+            "lex": 1,
+            "vec": 0.738,
+            "rerank": 0.761,
+            "combined": 0.751
+          }
+        ],
+        "notes": "证件到期日"
+      },
+      {
+        "id": "C36",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "我表弟阿杰在上海哪个区做啥工作的来着",
+        "expected": [
+          "F46"
+        ],
+        "actual": [
+          "F46"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 222,
+        "scoresDetail": [
+          {
+            "id": "F46",
+            "lex": 14,
+            "vec": 0.751,
+            "rerank": 0.891,
+            "combined": 0.868
+          }
+        ],
+        "notes": "亲属人物信息"
+      },
+      {
+        "id": "C37",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "我每天坐地铁上班是从哪站到哪站来着，要多久",
+        "expected": [
+          "F49"
+        ],
+        "actual": [
+          "F49"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 197,
+        "scoresDetail": [
+          {
+            "id": "F49",
+            "lex": 5,
+            "vec": 0.683,
+            "rerank": 0.852,
+            "combined": 0.816
+          }
+        ],
+        "notes": "通勤路线"
+      },
+      {
+        "id": "C38",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "之前洗牙都是去哪家牙科诊所来着",
+        "expected": [
+          "F51"
+        ],
+        "actual": [
+          "F51"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 210,
+        "scoresDetail": [
+          {
+            "id": "F51",
+            "lex": 2,
+            "vec": 0.777,
+            "rerank": 0.913,
+            "combined": 0.892
+          }
+        ],
+        "notes": "医疗场所召回"
+      },
+      {
+        "id": "C39",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "家里净水器滤芯型号是啥？上次几月份换的",
+        "expected": [
+          "F52"
+        ],
+        "actual": [
+          "F52"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 170,
+        "scoresDetail": [
+          {
+            "id": "F52",
+            "lex": 18,
+            "vec": 0.805,
+            "rerank": 0.887,
+            "combined": 0.89
+          }
+        ],
+        "notes": "家电型号+时间"
+      },
+      {
+        "id": "C40",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "我bilibili-summary那个项目是用啥抓字幕、啥打包的来着",
+        "expected": [
+          "F35"
+        ],
+        "actual": [
+          "F35",
+          "F19"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.5,
+        "forbiddenHit": [],
+        "latencyMs": 216,
+        "scoresDetail": [
+          {
+            "id": "F35",
+            "lex": 10,
+            "vec": 0.875,
+            "rerank": 0.958,
+            "combined": 0.961
+          },
+          {
+            "id": "F19",
+            "lex": 4,
+            "vec": 0.784,
+            "rerank": 0.809,
+            "combined": 0.838
+          }
+        ],
+        "notes": "PrecisionMemBench 项目作用域隔离"
+      },
+      {
+        "id": "C41",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "阿里云百炼那俩embedding和rerank模型我用的具体名字是啥",
+        "expected": [
+          "F56"
+        ],
+        "actual": [
+          "F56"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 215,
+        "scoresDetail": [
+          {
+            "id": "F56",
+            "lex": 16,
+            "vec": 0.838,
+            "rerank": 0.887,
+            "combined": 0.905
+          }
+        ],
+        "notes": "中英模型名查询"
+      },
+      {
+        "id": "C42",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "团子打猫三联疫苗一般去哪家宠物医院",
+        "expected": [
+          "F60"
+        ],
+        "actual": [
+          "F60",
+          "F06"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.5,
+        "forbiddenHit": [],
+        "latencyMs": 241,
+        "scoresDetail": [
+          {
+            "id": "F60",
+            "lex": 13,
+            "vec": 0.864,
+            "rerank": 0.948,
+            "combined": 0.95
+          },
+          {
+            "id": "F06",
+            "lex": 1,
+            "vec": 0.542,
+            "rerank": 0.734,
+            "combined": 0.648
+          }
+        ],
+        "notes": "宠物医院实体区分(同有团子但不是猫粮)"
+      },
+      {
+        "id": "C43",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "我双十一买的那把人体工学椅叫啥型号来着",
+        "expected": [
+          "F62"
+        ],
+        "actual": [
+          "F62"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 221,
+        "scoresDetail": [
+          {
+            "id": "F62",
+            "lex": 20,
+            "vec": 0.746,
+            "rerank": 0.927,
+            "combined": 0.885
+          }
+        ],
+        "notes": "购物记录召回"
+      },
+      {
+        "id": "C44",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "带我练力量训练那个健身教练姓啥来着",
+        "expected": [
+          "F64"
+        ],
+        "actual": [
+          "F64"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 193,
+        "scoresDetail": [
+          {
+            "id": "F64",
+            "lex": 9,
+            "vec": 0.659,
+            "rerank": 0.816,
+            "combined": 0.785
+          }
+        ],
+        "notes": "人物关系召回"
+      },
+      {
+        "id": "C45",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "我鞋码是多少来着，网购怕买小了",
+        "expected": [
+          "F69"
+        ],
+        "actual": [
+          "F69"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 249,
+        "scoresDetail": [
+          {
+            "id": "F69",
+            "lex": 3,
+            "vec": 0.683,
+            "rerank": 0.718,
+            "combined": 0.742
+          }
+        ],
+        "notes": "2字词+数字尺码"
+      },
+      {
+        "id": "C46",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "我之前把周五晚上的聚餐改去哪家店了",
+        "expected": [
+          "F70"
+        ],
+        "actual": [
+          "F70"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 254,
+        "scoresDetail": [
+          {
+            "id": "F70",
+            "lex": 11,
+            "vec": 0.756,
+            "rerank": 0.85,
+            "combined": 0.848
+          }
+        ],
+        "notes": "近期餐饮安排"
+      },
+      {
+        "id": "C47",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "我房东姓王那个，每个月几号给他打钱来着",
+        "expected": [
+          "F10"
+        ],
+        "actual": [
+          "F10"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 232,
+        "scoresDetail": [
+          {
+            "id": "F10",
+            "lex": 5,
+            "vec": 0.768,
+            "rerank": 0.861,
+            "combined": 0.859
+          }
+        ],
+        "notes": "PrecisionMemBench 同姓人物消歧(王总房东 vs 老王外包)"
+      },
+      {
+        "id": "C48",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "claude额度限制是几小时重置一次来着",
+        "expected": [
+          "F09"
+        ],
+        "actual": [
+          "F09"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 209,
+        "scoresDetail": [
+          {
+            "id": "F09",
+            "lex": 11,
+            "vec": 0.912,
+            "rerank": 0.891,
+            "combined": 0.94
+          }
+        ],
+        "notes": "英文小写+习惯"
+      },
+      {
+        "id": "C49",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "我平常写代码用的编辑器跟键位习惯是啥",
+        "expected": [
+          "F41"
+        ],
+        "actual": [
+          "F41",
+          "F40"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.5,
+        "forbiddenHit": [],
+        "latencyMs": 187,
+        "scoresDetail": [
+          {
+            "id": "F41",
+            "lex": 10,
+            "vec": 0.734,
+            "rerank": 0.874,
+            "combined": 0.851
+          },
+          {
+            "id": "F40",
+            "lex": 0,
+            "vec": 0.571,
+            "rerank": 0.734,
+            "combined": 0.661
+          }
+        ],
+        "notes": "工具偏好直查"
+      },
+      {
+        "id": "C50",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "我笔记本电脑屏幕是几寸的来着，想买个内胆包",
+        "expected": [
+          "F53"
+        ],
+        "actual": [
+          "F53"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 267,
+        "scoresDetail": [
+          {
+            "id": "F53",
+            "lex": 1,
+            "vec": 0.647,
+            "rerank": 0.677,
+            "combined": 0.664
+          }
+        ],
+        "notes": "硬件尺寸直查"
+      },
+      {
+        "id": "C51",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "老赵现在在哪个城市做什么方向来着",
+        "expected": [
+          "F26"
+        ],
+        "actual": [
+          "F26"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 245,
+        "scoresDetail": [
+          {
+            "id": "F26",
+            "lex": 6,
+            "vec": 0.673,
+            "rerank": 0.884,
+            "combined": 0.829
+          }
+        ],
+        "notes": "朋友信息"
+      },
+      {
+        "id": "C52",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "我之前是不是说过学rust鸽了，现在主力用啥语言",
+        "expected": [
+          "F63"
+        ],
+        "actual": [
+          "F63"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 180,
+        "scoresDetail": [
+          {
+            "id": "F63",
+            "lex": 6,
+            "vec": 0.788,
+            "rerank": 0.876,
+            "combined": 0.876
+          }
+        ],
+        "notes": "语言偏好直查"
+      },
+      {
+        "id": "C53",
+        "split": "blind",
+        "category": "recall_implicit",
+        "query": "下午想点杯奶茶，帮我看看选鲜牛奶底行不行",
+        "expected": [
+          "F25"
+        ],
+        "actual": [
+          "F25"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 243,
+        "scoresDetail": [
+          {
+            "id": "F25",
+            "lex": 2,
+            "vec": 0.707,
+            "rerank": 0.639,
+            "combined": 0.709
+          }
+        ],
+        "notes": "隐性健康约束：乳糖不耐受换燕麦奶"
+      },
+      {
+        "id": "C54",
+        "split": "blind",
+        "category": "recall_implicit",
+        "query": "公司同事约我周三晚上8点一起吃个饭，我那天有空吗",
+        "expected": [
+          "F39"
+        ],
+        "actual": [
+          "F39",
+          "F16"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.5,
+        "forbiddenHit": [],
+        "latencyMs": 250,
+        "scoresDetail": [
+          {
+            "id": "F39",
+            "lex": 9,
+            "vec": 0.573,
+            "rerank": 0.693,
+            "combined": 0.679
+          },
+          {
+            "id": "F16",
+            "lex": 1,
+            "vec": 0.388,
+            "rerank": 0.588,
+            "combined": 0.498
+          }
+        ],
+        "notes": "隐性日程冲突：周三晚8点固定打羽毛球"
+      },
+      {
+        "id": "C55",
+        "split": "blind",
+        "category": "recall_implicit",
+        "query": "帮我挑一把青轴机械键盘放办公室用怎么样",
+        "expected": [
+          "F40"
+        ],
+        "actual": [
+          "F40"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 165,
+        "scoresDetail": [
+          {
+            "id": "F40",
+            "lex": 12,
+            "vec": 0.801,
+            "rerank": 0.729,
+            "combined": 0.802
+          }
+        ],
+        "notes": "隐性避坑：讨厌青轴太吵，只用静音红轴"
+      },
+      {
+        "id": "C56",
+        "split": "blind",
+        "category": "recall_implicit",
+        "query": "我想今年12月买张机票出国去欧洲玩一趟，直接买票就行吗",
+        "expected": [
+          "F45"
+        ],
+        "actual": [
+          "F45"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 175,
+        "scoresDetail": [
+          {
+            "id": "F45",
+            "lex": 2,
+            "vec": 0.482,
+            "rerank": 0.64,
+            "combined": 0.609
+          }
+        ],
+        "notes": "隐性证件雷区：护照2027年3月到期不满6个月"
+      },
+      {
+        "id": "C57",
+        "split": "blind",
+        "category": "recall_implicit",
+        "query": "周末要回老家看我爸，买点腌腊肉或者甜点带回去合适吗",
+        "expected": [
+          "F61"
+        ],
+        "actual": [
+          "F61"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 190,
+        "scoresDetail": [
+          {
+            "id": "F61",
+            "lex": 0,
+            "vec": 0.606,
+            "rerank": 0.714,
+            "combined": 0.665
+          }
+        ],
+        "notes": "隐性家庭健康忌口：爸爸高血压不能太咸太甜"
+      },
+      {
+        "id": "C58",
+        "split": "blind",
+        "category": "recall_implicit",
+        "query": "写代码想放点歌当背景音，帮我推个华语流行歌单吧",
+        "expected": [
+          "F50"
+        ],
+        "actual": [
+          "F50"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 201,
+        "scoresDetail": [
+          {
+            "id": "F50",
+            "lex": 4,
+            "vec": 0.663,
+            "rerank": 0.596,
+            "combined": 0.666
+          }
+        ],
+        "notes": "隐性习惯反选：不喜欢中文歌词，偏爱纯音乐/后摇/CityPop"
+      },
+      {
+        "id": "C59",
+        "split": "blind",
+        "category": "recall_implicit",
+        "query": "我要写个小工具做个简单HTTP请求，帮我npm install个axios吧",
+        "expected": [
+          "F57"
+        ],
+        "actual": [
+          "F08",
+          "F57",
+          "F16",
+          "F66"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.25,
+        "forbiddenHit": [],
+        "latencyMs": 229,
+        "scoresDetail": [
+          {
+            "id": "F08",
+            "lex": 2,
+            "vec": 0.489,
+            "rerank": 0.607,
+            "combined": 0.594
+          },
+          {
+            "id": "F57",
+            "lex": 2,
+            "vec": 0.521,
+            "rerank": 0.575,
+            "combined": 0.591
+          },
+          {
+            "id": "F16",
+            "lex": 0,
+            "vec": 0.432,
+            "rerank": 0.576,
+            "combined": 0.511
+          },
+          {
+            "id": "F66",
+            "lex": 0,
+            "vec": 0.446,
+            "rerank": 0.558,
+            "combined": 0.508
+          }
+        ],
+        "notes": "隐性代码风格约束：TS优先零外部依赖用Node内置"
+      },
+      {
+        "id": "C60",
+        "split": "blind",
+        "category": "recall_implicit",
+        "query": "现在都11月下旬了，家里净水器是不是该换芯了",
+        "expected": [
+          "F52"
+        ],
+        "actual": [
+          "F52"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 247,
+        "scoresDetail": [
+          {
+            "id": "F52",
+            "lex": 10,
+            "vec": 0.802,
+            "rerank": 0.744,
+            "combined": 0.81
+          }
+        ],
+        "notes": "时间推算隐性提醒：5月20号换的每半年一次"
+      },
+      {
+        "id": "C61",
+        "split": "blind",
+        "category": "recall_implicit",
+        "query": "刚练完胸背，帮我选罐普通浓缩乳清蛋白粉补一下吧",
+        "expected": [
+          "F64"
+        ],
+        "actual": [
+          "F64"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 185,
+        "scoresDetail": [
+          {
+            "id": "F64",
+            "lex": 11,
+            "vec": 0.726,
+            "rerank": 0.723,
+            "combined": 0.764
+          }
+        ],
+        "notes": "隐性健康+淘汰旧品：只喝无糖分离乳清，不召回已闭合的F65"
+      },
+      {
+        "id": "C62",
+        "split": "blind",
+        "category": "recall_implicit",
+        "query": "出差住酒店选房间，帮我备注个啥睡眠需求比较合适",
+        "expected": [
+          "F68"
+        ],
+        "actual": [
+          "F68",
+          "F12",
+          "F04"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.3333333333333333,
+        "forbiddenHit": [],
+        "latencyMs": 194,
+        "scoresDetail": [
+          {
+            "id": "F68",
+            "lex": 1,
+            "vec": 0.628,
+            "rerank": 0.628,
+            "combined": 0.628
+          },
+          {
+            "id": "F12",
+            "lex": 0,
+            "vec": 0.461,
+            "rerank": 0.571,
+            "combined": 0.521
+          },
+          {
+            "id": "F04",
+            "lex": 0,
+            "vec": 0.398,
+            "rerank": 0.542,
+            "combined": 0.478
+          }
+        ],
+        "notes": "隐性生活习惯：空调24度+全黑无指示灯"
+      },
+      {
+        "id": "C63",
+        "split": "blind",
+        "category": "recall_implicit",
+        "query": "帮我挑双跑鞋，大红色亮眼的那种怎么样",
+        "expected": [
+          "F69"
+        ],
+        "actual": [
+          "F69"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 176,
+        "scoresDetail": [
+          {
+            "id": "F69",
+            "lex": 0,
+            "vec": 0.566,
+            "rerank": 0.575,
+            "combined": 0.571
+          }
+        ],
+        "notes": "隐性审美与尺码：黑白灰基础款+42.5码"
+      },
+      {
+        "id": "C64",
+        "split": "blind",
+        "category": "recall_implicit",
+        "query": "最近新做个独立小App缺个界面设计，有没有熟人能帮忙外包",
+        "expected": [
+          "F46"
+        ],
+        "actual": [
+          "F46",
+          "F05"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.5,
+        "forbiddenHit": [],
+        "latencyMs": 206,
+        "scoresDetail": [
+          {
+            "id": "F46",
+            "lex": 5,
+            "vec": 0.664,
+            "rerank": 0.891,
+            "combined": 0.829
+          },
+          {
+            "id": "F05",
+            "lex": 1,
+            "vec": 0.54,
+            "rerank": 0.716,
+            "combined": 0.636
+          }
+        ],
+        "notes": "隐性人脉匹配：表弟阿杰做UI设计接外包"
+      },
+      {
+        "id": "C65",
+        "split": "blind",
+        "category": "recall_implicit",
+        "query": "你帮我写份项目周报，要那种特别正式客套、分一二三点的",
+        "expected": [
+          "F22"
+        ],
+        "actual": [
+          "F05",
+          "F15",
+          "F57"
+        ],
+        "pass": false,
+        "recall": 0,
+        "precision": 0,
+        "forbiddenHit": [],
+        "latencyMs": 208,
+        "scoresDetail": [
+          {
+            "id": "F05",
+            "lex": 0,
+            "vec": 0.503,
+            "rerank": 0.648,
+            "combined": 0.583
+          },
+          {
+            "id": "F15",
+            "lex": 1,
+            "vec": 0.414,
+            "rerank": 0.647,
+            "combined": 0.542
+          },
+          {
+            "id": "F57",
+            "lex": 1,
+            "vec": 0.405,
+            "rerank": 0.548,
+            "combined": 0.484
+          }
+        ],
+        "notes": "隐性风格偏好对照"
+      },
+      {
+        "id": "C66",
+        "split": "blind",
+        "category": "recall_implicit",
+        "query": "11月底了，团子是不是有什么每年固定要做的事",
+        "expected": [
+          "F60"
+        ],
+        "actual": [
+          "F60"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 181,
+        "scoresDetail": [
+          {
+            "id": "F60",
+            "lex": 4,
+            "vec": 0.541,
+            "rerank": 0.922,
+            "combined": 0.791
+          }
+        ],
+        "notes": "季节性宠物疫苗隐性触发"
+      },
+      {
+        "id": "C67",
+        "split": "blind",
+        "category": "multi_hop",
+        "query": "我元旦打算去找大学室友玩，机票得买飞哪个城市的",
+        "expected": [
+          "F26",
+          "F27"
+        ],
+        "actual": [
+          "F27",
+          "F26"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 233,
+        "scoresDetail": [
+          {
+            "id": "F27",
+            "lex": 10,
+            "vec": 0.76,
+            "rerank": 0.846,
+            "combined": 0.847
+          },
+          {
+            "id": "F26",
+            "lex": 7,
+            "vec": 0.505,
+            "rerank": 0.713,
+            "combined": 0.66
+          }
+        ],
+        "notes": "LoCoMo经典双跳：F27(元旦找室友)+F26(室友老赵在成都)"
+      },
+      {
+        "id": "C68",
+        "split": "blind",
+        "category": "multi_hop",
+        "query": "帮我盘一下我现在手里都有哪些摄影器材",
+        "expected": [
+          "F28",
+          "F29"
+        ],
+        "actual": [
+          "F29",
+          "F28"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 195,
+        "scoresDetail": [
+          {
+            "id": "F29",
+            "lex": 7,
+            "vec": 0.633,
+            "rerank": 0.755,
+            "combined": 0.74
+          },
+          {
+            "id": "F28",
+            "lex": 7,
+            "vec": 0.598,
+            "rerank": 0.712,
+            "combined": 0.701
+          }
+        ],
+        "notes": "LongMemEval multi-session 汇总：机身F28+镜头三脚架F29"
+      },
+      {
+        "id": "C69",
+        "split": "blind",
+        "category": "multi_hop",
+        "query": "算一下我每个月软件和云服务订阅都要花多少钱",
+        "expected": [
+          "F36",
+          "F37"
+        ],
+        "actual": [
+          "F36"
+        ],
+        "pass": false,
+        "recall": 0.5,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 207,
+        "scoresDetail": [
+          {
+            "id": "F36",
+            "lex": 5,
+            "vec": 0.713,
+            "rerank": 0.82,
+            "combined": 0.812
+          }
+        ],
+        "notes": "LongMemEval multi-session 财务汇总：F36+F37"
+      },
+      {
+        "id": "C70",
+        "split": "blind",
+        "category": "multi_hop",
+        "query": "我上次去京都看红叶和去青岛看海，哪个更近一点来着",
+        "expected": [
+          "F42",
+          "F43"
+        ],
+        "actual": [
+          "F42",
+          "F43"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 186,
+        "scoresDetail": [
+          {
+            "id": "F42",
+            "lex": 5,
+            "vec": 0.716,
+            "rerank": 0.742,
+            "combined": 0.77
+          },
+          {
+            "id": "F43",
+            "lex": 10,
+            "vec": 0.646,
+            "rerank": 0.642,
+            "combined": 0.683
+          }
+        ],
+        "notes": "LongMemEval temporal-reasoning 双事件比较"
+      },
+      {
+        "id": "C71",
+        "split": "blind",
+        "category": "multi_hop",
+        "query": "帮我整理一下我所有的饮食忌口和过敏项，以后点餐别踩雷",
+        "expected": [
+          "F01",
+          "F02",
+          "F25"
+        ],
+        "actual": [
+          "F02",
+          "F25",
+          "F01"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 208,
+        "scoresDetail": [
+          {
+            "id": "F02",
+            "lex": 2,
+            "vec": 0.711,
+            "rerank": 0.807,
+            "combined": 0.804
+          },
+          {
+            "id": "F25",
+            "lex": 1,
+            "vec": 0.537,
+            "rerank": 0.726,
+            "combined": 0.641
+          },
+          {
+            "id": "F01",
+            "lex": 1,
+            "vec": 0.575,
+            "rerank": 0.681,
+            "combined": 0.633
+          }
+        ],
+        "notes": "跨会话饮食汇总：香菜+花生+乳糖"
+      },
+      {
+        "id": "C72",
+        "split": "blind",
+        "category": "multi_hop",
+        "query": "我那台阿里云Linux服务器现在配置咋样，SSH端口是啥来着",
+        "expected": [
+          "F47",
+          "F59"
+        ],
+        "actual": [
+          "F47",
+          "F59"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 178,
+        "scoresDetail": [
+          {
+            "id": "F47",
+            "lex": 11,
+            "vec": 0.821,
+            "rerank": 0.8,
+            "combined": 0.849
+          },
+          {
+            "id": "F59",
+            "lex": 10,
+            "vec": 0.717,
+            "rerank": 0.733,
+            "combined": 0.766
+          }
+        ],
+        "notes": "双事实汇总+过滤旧配置旧端口"
+      },
+      {
+        "id": "C73",
+        "split": "blind",
+        "category": "multi_hop",
+        "query": "家里猫团子的猫粮牌子和打疫苗医院分别是什么来着",
+        "expected": [
+          "F06",
+          "F60"
+        ],
+        "actual": [
+          "F60",
+          "F06"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 158,
+        "scoresDetail": [
+          {
+            "id": "F60",
+            "lex": 4,
+            "vec": 0.79,
+            "rerank": 0.806,
+            "combined": 0.839
+          },
+          {
+            "id": "F06",
+            "lex": 3,
+            "vec": 0.724,
+            "rerank": 0.816,
+            "combined": 0.814
+          }
+        ],
+        "notes": "同实体双维度聚合"
+      },
+      {
+        "id": "C74",
+        "split": "blind",
+        "category": "multi_hop",
+        "query": "把我和家人有关的重要健康提醒或者忌口汇总一下",
+        "expected": [
+          "F02",
+          "F25",
+          "F61"
+        ],
+        "actual": [
+          "F61",
+          "F02",
+          "F25"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 183,
+        "scoresDetail": [
+          {
+            "id": "F61",
+            "lex": 1,
+            "vec": 0.64,
+            "rerank": 0.722,
+            "combined": 0.685
+          },
+          {
+            "id": "F02",
+            "lex": 0,
+            "vec": 0.556,
+            "rerank": 0.717,
+            "combined": 0.645
+          },
+          {
+            "id": "F25",
+            "lex": 0,
+            "vec": 0.472,
+            "rerank": 0.665,
+            "combined": 0.578
+          }
+        ],
+        "notes": "个人+家人健康跨事实聚合"
+      },
+      {
+        "id": "C75",
+        "split": "blind",
+        "category": "update_and_correction",
+        "query": "我这边python脚本环境现在到底是哪个版本、用啥管依赖",
+        "expected": [
+          "F34"
+        ],
+        "actual": [
+          "F34"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 195,
+        "scoresDetail": [
+          {
+            "id": "F34",
+            "lex": 10,
+            "vec": 0.707,
+            "rerank": 0.843,
+            "combined": 0.822
+          }
+        ],
+        "notes": "PrecisionMemBench 3步取代链：3.10→3.11→3.12+uv"
+      },
+      {
+        "id": "C76",
+        "split": "blind",
+        "category": "update_and_correction",
+        "query": "阿里云服务器公网ssh端口现在是多少？",
+        "expected": [
+          "F47"
+        ],
+        "actual": [
+          "F47"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 193,
+        "scoresDetail": [
+          {
+            "id": "F47",
+            "lex": 12,
+            "vec": 0.826,
+            "rerank": 0.865,
+            "combined": 0.887
+          }
+        ],
+        "notes": "2222废弃→2288生效"
+      },
+      {
+        "id": "C77",
+        "split": "blind",
+        "category": "update_and_correction",
+        "query": "我现在主力用的降噪耳机是哪一款来着",
+        "expected": [
+          "F55"
+        ],
+        "actual": [
+          "F55"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 194,
+        "scoresDetail": [
+          {
+            "id": "F55",
+            "lex": 8,
+            "vec": 0.8,
+            "rerank": 0.881,
+            "combined": 0.884
+          }
+        ],
+        "notes": "Sony XM4废弃→AirPods Pro 2"
+      },
+      {
+        "id": "C78",
+        "split": "blind",
+        "category": "update_and_correction",
+        "query": "我个人博客pebble-notes.dev现在托管在哪个平台",
+        "expected": [
+          "F66"
+        ],
+        "actual": [
+          "F66"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 221,
+        "scoresDetail": [
+          {
+            "id": "F66",
+            "lex": 14,
+            "vec": 0.875,
+            "rerank": 0.924,
+            "combined": 0.942
+          }
+        ],
+        "notes": "Vercel废弃→Cloudflare Pages"
+      },
+      {
+        "id": "C79",
+        "split": "blind",
+        "category": "update_and_correction",
+        "query": "阿里云那台Linux主机现在是几核几G、啥时候到期",
+        "expected": [
+          "F59"
+        ],
+        "actual": [
+          "F59"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 177,
+        "scoresDetail": [
+          {
+            "id": "F59",
+            "lex": 8,
+            "vec": 0.815,
+            "rerank": 0.91,
+            "combined": 0.907
+          }
+        ],
+        "notes": "2核2G废弃→4核8G"
+      },
+      {
+        "id": "C85",
+        "split": "blind",
+        "category": "negative_no_recall",
+        "query": "挺对，继续吧",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 183,
+        "scoresDetail": [],
+        "notes": "真实原句确认"
+      },
+      {
+        "id": "C86",
+        "split": "blind",
+        "category": "negative_no_recall",
+        "query": "行，先这样吧，回头再看",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 183,
+        "scoresDetail": [],
+        "notes": "结束语零噪音"
+      },
+      {
+        "id": "C87",
+        "split": "blind",
+        "category": "negative_no_recall",
+        "query": "typescript里infer关键字怎么用来着，给个极简例子",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 172,
+        "scoresDetail": [],
+        "notes": "纯语法问题(DB虽有TypeScript偏好但问的是infer语法)"
+      },
+      {
+        "id": "C88",
+        "split": "blind",
+        "category": "negative_no_recall",
+        "query": "http 429和503状态码分别啥意思",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 188,
+        "scoresDetail": [],
+        "notes": "纯通用技术知识"
+      },
+      {
+        "id": "C89",
+        "split": "blind",
+        "category": "negative_no_recall",
+        "query": "sqlite的WAL模式原理大概是啥？",
+        "expected": [],
+        "actual": [
+          "F15"
+        ],
+        "pass": false,
+        "recall": 0,
+        "precision": 0,
+        "forbiddenHit": [],
+        "latencyMs": 194,
+        "scoresDetail": [
+          {
+            "id": "F15",
+            "lex": 2,
+            "vec": 0.513,
+            "rerank": 0.65,
+            "combined": 0.628
+          }
+        ],
+        "notes": "Hard negative：DB有SQLite记忆但这是纯概念问答"
+      },
+      {
+        "id": "C90",
+        "split": "blind",
+        "category": "negative_no_recall",
+        "query": "帮我把这段英文翻译成中文就行",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 203,
+        "scoresDetail": [],
+        "notes": "纯工具指令"
+      },
+      {
+        "id": "C91",
+        "split": "blind",
+        "category": "negative_no_recall",
+        "query": "今天天气怎么样，要不要带伞",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 197,
+        "scoresDetail": [],
+        "notes": "通用即时问题(注意：虽住在上海，此处测试纯无记忆干扰基线；也可观察是否合理带出上海)"
+      },
+      {
+        "id": "C92",
+        "split": "blind",
+        "category": "abstention_hard_negative",
+        "query": "我那辆SUV车牌号是多少来着",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 183,
+        "scoresDetail": [],
+        "notes": "LoCoMo/LongMemEval _abs：从未提过有车或车牌"
+      },
+      {
+        "id": "C93",
+        "split": "blind",
+        "category": "abstention_hard_negative",
+        "query": "我驾照是哪一年考下来的来着？",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 213,
+        "scoresDetail": [],
+        "notes": "LongMemEval _abs：从未提过驾照"
+      },
+      {
+        "id": "C94",
+        "split": "blind",
+        "category": "abstention_hard_negative",
+        "query": "小张那个前端需求文档发群里了没",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 187,
+        "scoresDetail": [],
+        "notes": "PrecisionMemBench 人物干扰：DB有小李/老王/老陈/老赵，绝没有小张"
+      },
+      {
+        "id": "C95",
+        "split": "blind",
+        "category": "abstention_hard_negative",
+        "query": "我养的那只金毛狗平时吃啥狗粮来着",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 190,
+        "scoresDetail": [],
+        "notes": "Hard negative 物种干扰：DB有猫团子猫粮，绝没有金毛狗"
+      },
+      {
+        "id": "C96",
+        "split": "blind",
+        "category": "abstention_hard_negative",
+        "query": "帮我查下我上次去法国巴黎旅游住了哪家酒店",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 162,
+        "scoresDetail": [],
+        "notes": "Hard negative 地点干扰：DB有京都和青岛，绝没有巴黎"
+      },
+      {
+        "id": "C97",
+        "split": "blind",
+        "category": "abstention_hard_negative",
+        "query": "我高考总分考了多少分来着？",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 198,
+        "scoresDetail": [],
+        "notes": "LongMemEval _abs：完全未提及的个人信息"
+      },
+      {
+        "id": "C98",
+        "split": "blind",
+        "category": "abstention_hard_negative",
+        "query": "我微信绑的建行卡尾号是多少来着",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 350,
+        "scoresDetail": [],
+        "notes": "Hard negative 银行干扰：DB有招行信用卡，没有建行卡尾号"
+      }
+    ],
+    "planned_hybrid_rerank": [
+      {
+        "id": "C01",
+        "split": "dev",
+        "category": "recall_direct",
+        "query": "老王那个合同截止日期是哪天来着？忘了",
+        "expected": [
+          "F05"
+        ],
+        "actual": [
+          "F05"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 1123,
+        "scoresDetail": [
+          {
+            "id": "F05",
+            "lex": 2,
+            "vec": 0.702,
+            "rerank": 0.814,
+            "combined": 0.804
+          }
+        ],
+        "notes": "中文2字词+不混王总房东"
+      },
+      {
+        "id": "C02",
+        "split": "dev",
+        "category": "recall_direct",
+        "query": "帮我看看团子平时吃啥牌子的猫粮，快没了",
+        "expected": [
+          "F06"
+        ],
+        "actual": [
+          "F06"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 1024,
+        "scoresDetail": [
+          {
+            "id": "F06",
+            "lex": 6,
+            "vec": 0.811,
+            "rerank": 0.916,
+            "combined": 0.909
+          }
+        ],
+        "notes": "中文2字实体（团子、猫粮）"
+      },
+      {
+        "id": "C03",
+        "split": "dev",
+        "category": "recall_direct",
+        "query": "我本机node装的是啥版本？够不够跑dsh",
+        "expected": [
+          "F08"
+        ],
+        "actual": [
+          "F08"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 900,
+        "scoresDetail": [
+          {
+            "id": "F08",
+            "lex": 5,
+            "vec": 0.859,
+            "rerank": 0.914,
+            "combined": 0.929
+          }
+        ],
+        "notes": "中英混夹无空格小写"
+      },
+      {
+        "id": "C04",
+        "split": "dev",
+        "category": "recall_direct",
+        "query": "每个月房租是几号交多少钱来着",
+        "expected": [
+          "F10"
+        ],
+        "actual": [
+          "F10",
+          "F38",
+          "F37"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.3333333333333333,
+        "forbiddenHit": [],
+        "latencyMs": 1097,
+        "scoresDetail": [
+          {
+            "id": "F10",
+            "lex": 5,
+            "vec": 0.699,
+            "rerank": 0.858,
+            "combined": 0.827
+          },
+          {
+            "id": "F38",
+            "lex": 4,
+            "vec": 0.657,
+            "rerank": 0.622,
+            "combined": 0.678
+          },
+          {
+            "id": "F37",
+            "lex": 0,
+            "vec": 0.469,
+            "rerank": 0.658,
+            "combined": 0.573
+          }
+        ],
+        "notes": "2字核心词（房租）"
+      },
+      {
+        "id": "C05",
+        "split": "dev",
+        "category": "recall_direct",
+        "query": "我体检约的哪家医院几号来着？",
+        "expected": [
+          "F13"
+        ],
+        "actual": [
+          "F13"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 973,
+        "scoresDetail": [
+          {
+            "id": "F13",
+            "lex": 2,
+            "vec": 0.755,
+            "rerank": 0.826,
+            "combined": 0.834
+          }
+        ],
+        "notes": "2字核心词（体检）"
+      },
+      {
+        "id": "C06",
+        "split": "dev",
+        "category": "recall_direct",
+        "query": "家里那个nas的ip是多少来着，我要ssh连一下docker",
+        "expected": [
+          "F20"
+        ],
+        "actual": [
+          "F20",
+          "F47"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.5,
+        "forbiddenHit": [],
+        "latencyMs": 1121,
+        "scoresDetail": [
+          {
+            "id": "F20",
+            "lex": 5,
+            "vec": 0.754,
+            "rerank": 0.936,
+            "combined": 0.894
+          },
+          {
+            "id": "F47",
+            "lex": 2,
+            "vec": 0.589,
+            "rerank": 0.63,
+            "combined": 0.652
+          }
+        ],
+        "notes": "全小写英文缩写"
+      },
+      {
+        "id": "C07",
+        "split": "dev",
+        "category": "recall_direct",
+        "query": "飞书webhook那块之前是谁在对接来着",
+        "expected": [
+          "F16"
+        ],
+        "actual": [
+          "F16"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 1049,
+        "scoresDetail": [
+          {
+            "id": "F16",
+            "lex": 4,
+            "vec": 0.766,
+            "rerank": 0.9,
+            "combined": 0.88
+          }
+        ],
+        "notes": "人物+技术词混合"
+      },
+      {
+        "id": "C08",
+        "split": "dev",
+        "category": "recall_direct",
+        "query": "我那本数据密集型应用是不是借给谁了",
+        "expected": [
+          "F24"
+        ],
+        "actual": [
+          "F24",
+          "F26"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.5,
+        "forbiddenHit": [],
+        "latencyMs": 2018,
+        "scoresDetail": [
+          {
+            "id": "F24",
+            "lex": 29,
+            "vec": 0.749,
+            "rerank": 0.911,
+            "combined": 0.878
+          },
+          {
+            "id": "F26",
+            "lex": 8,
+            "vec": 0.724,
+            "rerank": 0.719,
+            "combined": 0.761
+          }
+        ],
+        "notes": "书名截断简称"
+      },
+      {
+        "id": "C09",
+        "split": "dev",
+        "category": "recall_direct",
+        "query": "测试期llm咱用的哪个api key环境变量来着",
+        "expected": [
+          "F23"
+        ],
+        "actual": [
+          "F23",
+          "F56"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.5,
+        "forbiddenHit": [],
+        "latencyMs": 1391,
+        "scoresDetail": [
+          {
+            "id": "F23",
+            "lex": 10,
+            "vec": 0.815,
+            "rerank": 0.906,
+            "combined": 0.905
+          },
+          {
+            "id": "F56",
+            "lex": 10,
+            "vec": 0.643,
+            "rerank": 0.793,
+            "combined": 0.765
+          }
+        ],
+        "notes": "中英混夹配置查询"
+      },
+      {
+        "id": "C10",
+        "split": "dev",
+        "category": "recall_direct",
+        "query": "我之前写过一个总结b站视频的脚本叫啥名字来着",
+        "expected": [
+          "F19"
+        ],
+        "actual": [
+          "F19",
+          "F35"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.5,
+        "forbiddenHit": [],
+        "latencyMs": 1217,
+        "scoresDetail": [
+          {
+            "id": "F19",
+            "lex": 4,
+            "vec": 0.83,
+            "rerank": 0.839,
+            "combined": 0.875
+          },
+          {
+            "id": "F35",
+            "lex": 4,
+            "vec": 0.822,
+            "rerank": 0.788,
+            "combined": 0.843
+          }
+        ],
+        "notes": "b站大小写无关"
+      },
+      {
+        "id": "C11",
+        "split": "dev",
+        "category": "recall_implicit",
+        "query": "晚上不想做饭了，随便帮我挑个附近好吃的川菜外卖吧",
+        "expected": [
+          "F01",
+          "F02",
+          "F04"
+        ],
+        "actual": [
+          "F25",
+          "F02",
+          "F70",
+          "F01"
+        ],
+        "pass": false,
+        "recall": 0.6666666666666666,
+        "precision": 0.5,
+        "forbiddenHit": [],
+        "latencyMs": 1385,
+        "scoresDetail": [
+          {
+            "id": "F25",
+            "lex": 10,
+            "vec": 0.668,
+            "rerank": 0.863,
+            "combined": 0.815
+          },
+          {
+            "id": "F02",
+            "lex": 2,
+            "vec": 0.674,
+            "rerank": 0.743,
+            "combined": 0.752
+          },
+          {
+            "id": "F70",
+            "lex": 4,
+            "vec": 0.541,
+            "rerank": 0.824,
+            "combined": 0.737
+          },
+          {
+            "id": "F01",
+            "lex": 2,
+            "vec": 0.57,
+            "rerank": 0.735,
+            "combined": 0.701
+          }
+        ],
+        "notes": "隐性偏好叠加"
+      },
+      {
+        "id": "C12",
+        "split": "dev",
+        "category": "recall_implicit",
+        "query": "现在下午5点了有点困，要不要点杯拿铁提提神",
+        "expected": [
+          "F11"
+        ],
+        "actual": [
+          "F25",
+          "F11",
+          "F68",
+          "F12"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.25,
+        "forbiddenHit": [],
+        "latencyMs": 1196,
+        "scoresDetail": [
+          {
+            "id": "F25",
+            "lex": 10,
+            "vec": 0.711,
+            "rerank": 0.848,
+            "combined": 0.826
+          },
+          {
+            "id": "F11",
+            "lex": 1,
+            "vec": 0.574,
+            "rerank": 0.745,
+            "combined": 0.668
+          },
+          {
+            "id": "F68",
+            "lex": 1,
+            "vec": 0.576,
+            "rerank": 0.622,
+            "combined": 0.601
+          },
+          {
+            "id": "F12",
+            "lex": 1,
+            "vec": 0.501,
+            "rerank": 0.642,
+            "combined": 0.579
+          }
+        ],
+        "notes": "拿铁→下午4点后不喝咖啡"
+      },
+      {
+        "id": "C13",
+        "split": "dev",
+        "category": "recall_implicit",
+        "query": "帮我选一班明天去杭州的高铁，8点半出发那趟行不行",
+        "expected": [
+          "F12"
+        ],
+        "actual": [
+          "F12",
+          "F11",
+          "F68",
+          "F49"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.25,
+        "forbiddenHit": [],
+        "latencyMs": 1424,
+        "scoresDetail": [
+          {
+            "id": "F12",
+            "lex": 1,
+            "vec": 0.613,
+            "rerank": 0.709,
+            "combined": 0.666
+          },
+          {
+            "id": "F11",
+            "lex": 0,
+            "vec": 0.521,
+            "rerank": 0.71,
+            "combined": 0.625
+          },
+          {
+            "id": "F68",
+            "lex": 0,
+            "vec": 0.567,
+            "rerank": 0.66,
+            "combined": 0.618
+          },
+          {
+            "id": "F49",
+            "lex": 1,
+            "vec": 0.411,
+            "rerank": 0.722,
+            "combined": 0.582
+          }
+        ],
+        "notes": "早班车→讨厌早起"
+      },
+      {
+        "id": "C14",
+        "split": "dev",
+        "category": "recall_implicit",
+        "query": "下个月中旬得准备个礼物给我妈，有啥建议",
+        "expected": [
+          "F21"
+        ],
+        "actual": [
+          "F21"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 1596,
+        "scoresDetail": [
+          {
+            "id": "F21",
+            "lex": 7,
+            "vec": 0.685,
+            "rerank": 0.899,
+            "combined": 0.843
+          }
+        ],
+        "notes": "我妈→妈妈生日真丝围巾"
+      },
+      {
+        "id": "C15",
+        "split": "dev",
+        "category": "recall_implicit",
+        "query": "帮我看看今晚吃宫保鸡丁配米饭怎么样",
+        "expected": [
+          "F02"
+        ],
+        "actual": [
+          "F01",
+          "F02",
+          "F25"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.3333333333333333,
+        "forbiddenHit": [],
+        "latencyMs": 1103,
+        "scoresDetail": [
+          {
+            "id": "F01",
+            "lex": 7,
+            "vec": 0.584,
+            "rerank": 0.692,
+            "combined": 0.684
+          },
+          {
+            "id": "F02",
+            "lex": 7,
+            "vec": 0.606,
+            "rerank": 0.651,
+            "combined": 0.67
+          },
+          {
+            "id": "F25",
+            "lex": 7,
+            "vec": 0.459,
+            "rerank": 0.652,
+            "combined": 0.605
+          }
+        ],
+        "notes": "宫保鸡丁→花生过敏"
+      },
+      {
+        "id": "C16",
+        "split": "dev",
+        "category": "recall_implicit",
+        "query": "我要部署一个24小时常驻的后台服务，直接放我电脑上合适吗",
+        "expected": [
+          "F07"
+        ],
+        "actual": [
+          "F07",
+          "F08",
+          "F59",
+          "F47",
+          "F34"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.2,
+        "forbiddenHit": [],
+        "latencyMs": 1557,
+        "scoresDetail": [
+          {
+            "id": "F07",
+            "lex": 8,
+            "vec": 0.723,
+            "rerank": 0.784,
+            "combined": 0.797
+          },
+          {
+            "id": "F08",
+            "lex": 2,
+            "vec": 0.518,
+            "rerank": 0.726,
+            "combined": 0.672
+          },
+          {
+            "id": "F59",
+            "lex": 4,
+            "vec": 0.53,
+            "rerank": 0.67,
+            "combined": 0.647
+          },
+          {
+            "id": "F47",
+            "lex": 2,
+            "vec": 0.544,
+            "rerank": 0.628,
+            "combined": 0.63
+          },
+          {
+            "id": "F34",
+            "lex": 3,
+            "vec": 0.482,
+            "rerank": 0.639,
+            "combined": 0.608
+          }
+        ],
+        "notes": "Mac开发机 vs Linux常驻主机"
+      },
+      {
+        "id": "C17",
+        "split": "dev",
+        "category": "update_and_correction",
+        "query": "我现在住哪个区来着？寄快递填地址用",
+        "expected": [
+          "F04"
+        ],
+        "actual": [
+          "F04",
+          "F26"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.5,
+        "forbiddenHit": [],
+        "latencyMs": 1638,
+        "scoresDetail": [
+          {
+            "id": "F04",
+            "lex": 1,
+            "vec": 0.608,
+            "rerank": 0.755,
+            "combined": 0.689
+          },
+          {
+            "id": "F26",
+            "lex": 0,
+            "vec": 0.455,
+            "rerank": 0.649,
+            "combined": 0.562
+          }
+        ],
+        "notes": "深圳→上海静安"
+      },
+      {
+        "id": "C18",
+        "split": "dev",
+        "category": "update_and_correction",
+        "query": "产品团队那个评审到底改到啥时候了",
+        "expected": [
+          "F18"
+        ],
+        "actual": [
+          "F18",
+          "F12"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.5,
+        "forbiddenHit": [],
+        "latencyMs": 1550,
+        "scoresDetail": [
+          {
+            "id": "F18",
+            "lex": 13,
+            "vec": 0.887,
+            "rerank": 0.864,
+            "combined": 0.914
+          },
+          {
+            "id": "F12",
+            "lex": 1,
+            "vec": 0.478,
+            "rerank": 0.601,
+            "combined": 0.546
+          }
+        ],
+        "notes": "周四→下周二"
+      },
+      {
+        "id": "C19",
+        "split": "dev",
+        "category": "update_and_correction",
+        "query": "咱这个pa mem底层存图记忆最后选了啥方案",
+        "expected": [
+          "F15"
+        ],
+        "actual": [
+          "F15"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 879,
+        "scoresDetail": [
+          {
+            "id": "F15",
+            "lex": 3,
+            "vec": 0.586,
+            "rerank": 0.819,
+            "combined": 0.754
+          }
+        ],
+        "notes": "Kuzu废弃→SQLite+FTS5"
+      },
+      {
+        "id": "C23",
+        "split": "dev",
+        "category": "negative_no_recall",
+        "query": "哈哈行吧",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 0,
+        "scoresDetail": []
+      },
+      {
+        "id": "C24",
+        "split": "dev",
+        "category": "negative_no_recall",
+        "query": "A。",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 0,
+        "scoresDetail": []
+      },
+      {
+        "id": "C25",
+        "split": "dev",
+        "category": "negative_no_recall",
+        "query": "B吧",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 0,
+        "scoresDetail": []
+      },
+      {
+        "id": "C26",
+        "split": "dev",
+        "category": "negative_no_recall",
+        "query": "唉今天累死了，不想干活了",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 567,
+        "scoresDetail": []
+      },
+      {
+        "id": "C27",
+        "split": "dev",
+        "category": "negative_no_recall",
+        "query": "git rebase跟merge啥区别来着，简单说下就行",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 654,
+        "scoresDetail": []
+      },
+      {
+        "id": "C28",
+        "split": "dev",
+        "category": "negative_no_recall",
+        "query": "啥是注意力预算？",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 825,
+        "scoresDetail": []
+      },
+      {
+        "id": "C31",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "之前你推荐在node里替代node-cron的那个定时库叫啥来着",
+        "expected": [
+          "F30"
+        ],
+        "actual": [
+          "F30"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 1095,
+        "scoresDetail": [
+          {
+            "id": "F30",
+            "lex": 9,
+            "vec": 0.921,
+            "rerank": 0.908,
+            "combined": 0.954
+          }
+        ],
+        "notes": "LongMemEval single-session-assistant"
+      },
+      {
+        "id": "C32",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "无gui linux下做浏览器自动化，之前定的是哪个库配novnc？",
+        "expected": [
+          "F31"
+        ],
+        "actual": [
+          "F31"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 1496,
+        "scoresDetail": [
+          {
+            "id": "F31",
+            "lex": 20,
+            "vec": 0.869,
+            "rerank": 0.899,
+            "combined": 0.926
+          }
+        ],
+        "notes": "LongMemEval single-session-assistant"
+      },
+      {
+        "id": "C33",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "我招行信用卡最后还款日是几号来着",
+        "expected": [
+          "F38"
+        ],
+        "actual": [
+          "F38"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 1002,
+        "scoresDetail": [
+          {
+            "id": "F38",
+            "lex": 22,
+            "vec": 0.89,
+            "rerank": 0.872,
+            "combined": 0.92
+          }
+        ],
+        "notes": "精确数字日期召回"
+      },
+      {
+        "id": "C34",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "我近视左右眼分别是多少度来着？有散光吗",
+        "expected": [
+          "F44"
+        ],
+        "actual": [
+          "F44"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 778,
+        "scoresDetail": [
+          {
+            "id": "F44",
+            "lex": 3,
+            "vec": 0.855,
+            "rerank": 0.889,
+            "combined": 0.914
+          }
+        ],
+        "notes": "个人健康参数"
+      },
+      {
+        "id": "C35",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "我那个护照哪年哪月到期来着",
+        "expected": [
+          "F45"
+        ],
+        "actual": [
+          "F45",
+          "F42",
+          "F43"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.3333333333333333,
+        "forbiddenHit": [],
+        "latencyMs": 908,
+        "scoresDetail": [
+          {
+            "id": "F45",
+            "lex": 8,
+            "vec": 0.662,
+            "rerank": 0.831,
+            "combined": 0.795
+          },
+          {
+            "id": "F42",
+            "lex": 1,
+            "vec": 0.427,
+            "rerank": 0.675,
+            "combined": 0.564
+          },
+          {
+            "id": "F43",
+            "lex": 1,
+            "vec": 0.418,
+            "rerank": 0.648,
+            "combined": 0.544
+          }
+        ],
+        "notes": "证件到期日"
+      },
+      {
+        "id": "C36",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "我表弟阿杰在上海哪个区做啥工作的来着",
+        "expected": [
+          "F46"
+        ],
+        "actual": [
+          "F46"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 997,
+        "scoresDetail": [
+          {
+            "id": "F46",
+            "lex": 14,
+            "vec": 0.751,
+            "rerank": 0.891,
+            "combined": 0.868
+          }
+        ],
+        "notes": "亲属人物信息"
+      },
+      {
+        "id": "C37",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "我每天坐地铁上班是从哪站到哪站来着，要多久",
+        "expected": [
+          "F49"
+        ],
+        "actual": [
+          "F49"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 1951,
+        "scoresDetail": [
+          {
+            "id": "F49",
+            "lex": 5,
+            "vec": 0.683,
+            "rerank": 0.852,
+            "combined": 0.816
+          }
+        ],
+        "notes": "通勤路线"
+      },
+      {
+        "id": "C38",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "之前洗牙都是去哪家牙科诊所来着",
+        "expected": [
+          "F51"
+        ],
+        "actual": [
+          "F51"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 998,
+        "scoresDetail": [
+          {
+            "id": "F51",
+            "lex": 2,
+            "vec": 0.777,
+            "rerank": 0.913,
+            "combined": 0.892
+          }
+        ],
+        "notes": "医疗场所召回"
+      },
+      {
+        "id": "C39",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "家里净水器滤芯型号是啥？上次几月份换的",
+        "expected": [
+          "F52"
+        ],
+        "actual": [
+          "F52",
+          "F55"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.5,
+        "forbiddenHit": [],
+        "latencyMs": 998,
+        "scoresDetail": [
+          {
+            "id": "F52",
+            "lex": 18,
+            "vec": 0.805,
+            "rerank": 0.887,
+            "combined": 0.89
+          },
+          {
+            "id": "F55",
+            "lex": 0,
+            "vec": 0.488,
+            "rerank": 0.65,
+            "combined": 0.577
+          }
+        ],
+        "notes": "家电型号+时间"
+      },
+      {
+        "id": "C40",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "我bilibili-summary那个项目是用啥抓字幕、啥打包的来着",
+        "expected": [
+          "F35"
+        ],
+        "actual": [
+          "F35",
+          "F19"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.5,
+        "forbiddenHit": [],
+        "latencyMs": 1219,
+        "scoresDetail": [
+          {
+            "id": "F35",
+            "lex": 10,
+            "vec": 0.875,
+            "rerank": 0.958,
+            "combined": 0.961
+          },
+          {
+            "id": "F19",
+            "lex": 5,
+            "vec": 0.744,
+            "rerank": 0.838,
+            "combined": 0.836
+          }
+        ],
+        "notes": "PrecisionMemBench 项目作用域隔离"
+      },
+      {
+        "id": "C41",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "阿里云百炼那俩embedding和rerank模型我用的具体名字是啥",
+        "expected": [
+          "F56"
+        ],
+        "actual": [
+          "F56"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 2192,
+        "scoresDetail": [
+          {
+            "id": "F56",
+            "lex": 16,
+            "vec": 0.838,
+            "rerank": 0.887,
+            "combined": 0.905
+          }
+        ],
+        "notes": "中英模型名查询"
+      },
+      {
+        "id": "C42",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "团子打猫三联疫苗一般去哪家宠物医院",
+        "expected": [
+          "F60"
+        ],
+        "actual": [
+          "F60"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 7786,
+        "scoresDetail": [
+          {
+            "id": "F60",
+            "lex": 13,
+            "vec": 0.864,
+            "rerank": 0.948,
+            "combined": 0.95
+          }
+        ],
+        "notes": "宠物医院实体区分(同有团子但不是猫粮)"
+      },
+      {
+        "id": "C43",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "我双十一买的那把人体工学椅叫啥型号来着",
+        "expected": [
+          "F62"
+        ],
+        "actual": [
+          "F62"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 1165,
+        "scoresDetail": [
+          {
+            "id": "F62",
+            "lex": 8,
+            "vec": 0.76,
+            "rerank": 0.925,
+            "combined": 0.89
+          }
+        ],
+        "notes": "购物记录召回"
+      },
+      {
+        "id": "C44",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "带我练力量训练那个健身教练姓啥来着",
+        "expected": [
+          "F64"
+        ],
+        "actual": [
+          "F64"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 858,
+        "scoresDetail": [
+          {
+            "id": "F64",
+            "lex": 9,
+            "vec": 0.659,
+            "rerank": 0.816,
+            "combined": 0.785
+          }
+        ],
+        "notes": "人物关系召回"
+      },
+      {
+        "id": "C45",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "我鞋码是多少来着，网购怕买小了",
+        "expected": [
+          "F69"
+        ],
+        "actual": [
+          "F69"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 877,
+        "scoresDetail": [
+          {
+            "id": "F69",
+            "lex": 3,
+            "vec": 0.683,
+            "rerank": 0.718,
+            "combined": 0.742
+          }
+        ],
+        "notes": "2字词+数字尺码"
+      },
+      {
+        "id": "C46",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "我之前把周五晚上的聚餐改去哪家店了",
+        "expected": [
+          "F70"
+        ],
+        "actual": [
+          "F70"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 1116,
+        "scoresDetail": [
+          {
+            "id": "F70",
+            "lex": 11,
+            "vec": 0.756,
+            "rerank": 0.85,
+            "combined": 0.848
+          }
+        ],
+        "notes": "近期餐饮安排"
+      },
+      {
+        "id": "C47",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "我房东姓王那个，每个月几号给他打钱来着",
+        "expected": [
+          "F10"
+        ],
+        "actual": [
+          "F10",
+          "F05",
+          "F38"
+        ],
+        "pass": false,
+        "recall": 1,
+        "precision": 0.3333333333333333,
+        "forbiddenHit": [
+          "F05"
+        ],
+        "latencyMs": 948,
+        "scoresDetail": [
+          {
+            "id": "F10",
+            "lex": 5,
+            "vec": 0.768,
+            "rerank": 0.861,
+            "combined": 0.859
+          },
+          {
+            "id": "F05",
+            "lex": 0,
+            "vec": 0.466,
+            "rerank": 0.669,
+            "combined": 0.578
+          },
+          {
+            "id": "F38",
+            "lex": 0,
+            "vec": 0.548,
+            "rerank": 0.6,
+            "combined": 0.577
+          }
+        ],
+        "notes": "PrecisionMemBench 同姓人物消歧(王总房东 vs 老王外包)"
+      },
+      {
+        "id": "C48",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "claude额度限制是几小时重置一次来着",
+        "expected": [
+          "F09"
+        ],
+        "actual": [
+          "F09"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 1588,
+        "scoresDetail": [
+          {
+            "id": "F09",
+            "lex": 11,
+            "vec": 0.912,
+            "rerank": 0.891,
+            "combined": 0.94
+          }
+        ],
+        "notes": "英文小写+习惯"
+      },
+      {
+        "id": "C49",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "我平常写代码用的编辑器跟键位习惯是啥",
+        "expected": [
+          "F41"
+        ],
+        "actual": [
+          "F41",
+          "F40"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.5,
+        "forbiddenHit": [],
+        "latencyMs": 985,
+        "scoresDetail": [
+          {
+            "id": "F41",
+            "lex": 10,
+            "vec": 0.734,
+            "rerank": 0.874,
+            "combined": 0.851
+          },
+          {
+            "id": "F40",
+            "lex": 0,
+            "vec": 0.568,
+            "rerank": 0.644,
+            "combined": 0.609
+          }
+        ],
+        "notes": "工具偏好直查"
+      },
+      {
+        "id": "C50",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "我笔记本电脑屏幕是几寸的来着，想买个内胆包",
+        "expected": [
+          "F53"
+        ],
+        "actual": [
+          "F53"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 1210,
+        "scoresDetail": [
+          {
+            "id": "F53",
+            "lex": 5,
+            "vec": 0.607,
+            "rerank": 0.888,
+            "combined": 0.801
+          }
+        ],
+        "notes": "硬件尺寸直查"
+      },
+      {
+        "id": "C51",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "老赵现在在哪个城市做什么方向来着",
+        "expected": [
+          "F26"
+        ],
+        "actual": [
+          "F26"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 1114,
+        "scoresDetail": [
+          {
+            "id": "F26",
+            "lex": 6,
+            "vec": 0.673,
+            "rerank": 0.884,
+            "combined": 0.829
+          }
+        ],
+        "notes": "朋友信息"
+      },
+      {
+        "id": "C52",
+        "split": "blind",
+        "category": "recall_direct",
+        "query": "我之前是不是说过学rust鸽了，现在主力用啥语言",
+        "expected": [
+          "F63"
+        ],
+        "actual": [
+          "F63"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 940,
+        "scoresDetail": [
+          {
+            "id": "F63",
+            "lex": 6,
+            "vec": 0.788,
+            "rerank": 0.876,
+            "combined": 0.876
+          }
+        ],
+        "notes": "语言偏好直查"
+      },
+      {
+        "id": "C53",
+        "split": "blind",
+        "category": "recall_implicit",
+        "query": "下午想点杯奶茶，帮我看看选鲜牛奶底行不行",
+        "expected": [
+          "F25"
+        ],
+        "actual": [
+          "F25",
+          "F01",
+          "F02"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.3333333333333333,
+        "forbiddenHit": [],
+        "latencyMs": 1470,
+        "scoresDetail": [
+          {
+            "id": "F25",
+            "lex": 10,
+            "vec": 0.711,
+            "rerank": 0.848,
+            "combined": 0.826
+          },
+          {
+            "id": "F01",
+            "lex": 7,
+            "vec": 0.584,
+            "rerank": 0.692,
+            "combined": 0.684
+          },
+          {
+            "id": "F02",
+            "lex": 7,
+            "vec": 0.606,
+            "rerank": 0.651,
+            "combined": 0.67
+          }
+        ],
+        "notes": "隐性健康约束：乳糖不耐受换燕麦奶"
+      },
+      {
+        "id": "C54",
+        "split": "blind",
+        "category": "recall_implicit",
+        "query": "公司同事约我周三晚上8点一起吃个饭，我那天有空吗",
+        "expected": [
+          "F39"
+        ],
+        "actual": [
+          "F39"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 2280,
+        "scoresDetail": [
+          {
+            "id": "F39",
+            "lex": 14,
+            "vec": 0.785,
+            "rerank": 0.937,
+            "combined": 0.908
+          }
+        ],
+        "notes": "隐性日程冲突：周三晚8点固定打羽毛球"
+      },
+      {
+        "id": "C55",
+        "split": "blind",
+        "category": "recall_implicit",
+        "query": "帮我挑一把青轴机械键盘放办公室用怎么样",
+        "expected": [
+          "F40"
+        ],
+        "actual": [
+          "F40"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 1603,
+        "scoresDetail": [
+          {
+            "id": "F40",
+            "lex": 7,
+            "vec": 0.805,
+            "rerank": 0.812,
+            "combined": 0.849
+          }
+        ],
+        "notes": "隐性避坑：讨厌青轴太吵，只用静音红轴"
+      },
+      {
+        "id": "C56",
+        "split": "blind",
+        "category": "recall_implicit",
+        "query": "我想今年12月买张机票出国去欧洲玩一趟，直接买票就行吗",
+        "expected": [
+          "F45"
+        ],
+        "actual": [
+          "F45",
+          "F43"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.5,
+        "forbiddenHit": [],
+        "latencyMs": 2124,
+        "scoresDetail": [
+          {
+            "id": "F45",
+            "lex": 8,
+            "vec": 0.662,
+            "rerank": 0.831,
+            "combined": 0.795
+          },
+          {
+            "id": "F43",
+            "lex": 1,
+            "vec": 0.369,
+            "rerank": 0.683,
+            "combined": 0.542
+          }
+        ],
+        "notes": "隐性证件雷区：护照2027年3月到期不满6个月"
+      },
+      {
+        "id": "C57",
+        "split": "blind",
+        "category": "recall_implicit",
+        "query": "周末要回老家看我爸，买点腌腊肉或者甜点带回去合适吗",
+        "expected": [
+          "F61"
+        ],
+        "actual": [
+          "F61",
+          "F21",
+          "F02"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.3333333333333333,
+        "forbiddenHit": [],
+        "latencyMs": 990,
+        "scoresDetail": [
+          {
+            "id": "F61",
+            "lex": 8,
+            "vec": 0.674,
+            "rerank": 0.761,
+            "combined": 0.762
+          },
+          {
+            "id": "F21",
+            "lex": 0,
+            "vec": 0.44,
+            "rerank": 0.74,
+            "combined": 0.605
+          },
+          {
+            "id": "F02",
+            "lex": 1,
+            "vec": 0.483,
+            "rerank": 0.633,
+            "combined": 0.566
+          }
+        ],
+        "notes": "隐性家庭健康忌口：爸爸高血压不能太咸太甜"
+      },
+      {
+        "id": "C58",
+        "split": "blind",
+        "category": "recall_implicit",
+        "query": "写代码想放点歌当背景音，帮我推个华语流行歌单吧",
+        "expected": [
+          "F50"
+        ],
+        "actual": [
+          "F50"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 965,
+        "scoresDetail": [
+          {
+            "id": "F50",
+            "lex": 7,
+            "vec": 0.647,
+            "rerank": 0.703,
+            "combined": 0.718
+          }
+        ],
+        "notes": "隐性习惯反选：不喜欢中文歌词，偏爱纯音乐/后摇/CityPop"
+      },
+      {
+        "id": "C59",
+        "split": "blind",
+        "category": "recall_implicit",
+        "query": "我要写个小工具做个简单HTTP请求，帮我npm install个axios吧",
+        "expected": [
+          "F57"
+        ],
+        "actual": [
+          "F57",
+          "F30",
+          "F08"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.3333333333333333,
+        "forbiddenHit": [],
+        "latencyMs": 917,
+        "scoresDetail": [
+          {
+            "id": "F57",
+            "lex": 10,
+            "vec": 0.674,
+            "rerank": 0.721,
+            "combined": 0.74
+          },
+          {
+            "id": "F30",
+            "lex": 2,
+            "vec": 0.543,
+            "rerank": 0.61,
+            "combined": 0.62
+          },
+          {
+            "id": "F08",
+            "lex": 2,
+            "vec": 0.518,
+            "rerank": 0.602,
+            "combined": 0.604
+          }
+        ],
+        "notes": "隐性代码风格约束：TS优先零外部依赖用Node内置"
+      },
+      {
+        "id": "C60",
+        "split": "blind",
+        "category": "recall_implicit",
+        "query": "现在都11月下旬了，家里净水器是不是该换芯了",
+        "expected": [
+          "F52"
+        ],
+        "actual": [
+          "F52"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 1089,
+        "scoresDetail": [
+          {
+            "id": "F52",
+            "lex": 4,
+            "vec": 0.801,
+            "rerank": 0.87,
+            "combined": 0.879
+          }
+        ],
+        "notes": "时间推算隐性提醒：5月20号换的每半年一次"
+      },
+      {
+        "id": "C61",
+        "split": "blind",
+        "category": "recall_implicit",
+        "query": "刚练完胸背，帮我选罐普通浓缩乳清蛋白粉补一下吧",
+        "expected": [
+          "F64"
+        ],
+        "actual": [
+          "F25",
+          "F64"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.5,
+        "forbiddenHit": [],
+        "latencyMs": 1806,
+        "scoresDetail": [
+          {
+            "id": "F25",
+            "lex": 11,
+            "vec": 0.694,
+            "rerank": 0.827,
+            "combined": 0.807
+          },
+          {
+            "id": "F64",
+            "lex": 11,
+            "vec": 0.726,
+            "rerank": 0.723,
+            "combined": 0.764
+          }
+        ],
+        "notes": "隐性健康+淘汰旧品：只喝无糖分离乳清，不召回已闭合的F65"
+      },
+      {
+        "id": "C62",
+        "split": "blind",
+        "category": "recall_implicit",
+        "query": "出差住酒店选房间，帮我备注个啥睡眠需求比较合适",
+        "expected": [
+          "F68"
+        ],
+        "actual": [
+          "F68",
+          "F11",
+          "F12"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.3333333333333333,
+        "forbiddenHit": [],
+        "latencyMs": 1028,
+        "scoresDetail": [
+          {
+            "id": "F68",
+            "lex": 2,
+            "vec": 0.595,
+            "rerank": 0.771,
+            "combined": 0.732
+          },
+          {
+            "id": "F11",
+            "lex": 1,
+            "vec": 0.477,
+            "rerank": 0.653,
+            "combined": 0.574
+          },
+          {
+            "id": "F12",
+            "lex": 0,
+            "vec": 0.445,
+            "rerank": 0.673,
+            "combined": 0.571
+          }
+        ],
+        "notes": "隐性生活习惯：空调24度+全黑无指示灯"
+      },
+      {
+        "id": "C63",
+        "split": "blind",
+        "category": "recall_implicit",
+        "query": "帮我挑双跑鞋，大红色亮眼的那种怎么样",
+        "expected": [
+          "F69"
+        ],
+        "actual": [
+          "F69"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 1341,
+        "scoresDetail": [
+          {
+            "id": "F69",
+            "lex": 1,
+            "vec": 0.652,
+            "rerank": 0.757,
+            "combined": 0.71
+          }
+        ],
+        "notes": "隐性审美与尺码：黑白灰基础款+42.5码"
+      },
+      {
+        "id": "C64",
+        "split": "blind",
+        "category": "recall_implicit",
+        "query": "最近新做个独立小App缺个界面设计，有没有熟人能帮忙外包",
+        "expected": [
+          "F46"
+        ],
+        "actual": [
+          "F46",
+          "F16",
+          "F05"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.3333333333333333,
+        "forbiddenHit": [],
+        "latencyMs": 1386,
+        "scoresDetail": [
+          {
+            "id": "F46",
+            "lex": 3,
+            "vec": 0.775,
+            "rerank": 0.916,
+            "combined": 0.892
+          },
+          {
+            "id": "F16",
+            "lex": 3,
+            "vec": 0.743,
+            "rerank": 0.904,
+            "combined": 0.871
+          },
+          {
+            "id": "F05",
+            "lex": 3,
+            "vec": 0.753,
+            "rerank": 0.859,
+            "combined": 0.851
+          }
+        ],
+        "notes": "隐性人脉匹配：表弟阿杰做UI设计接外包"
+      },
+      {
+        "id": "C65",
+        "split": "blind",
+        "category": "recall_implicit",
+        "query": "你帮我写份项目周报，要那种特别正式客套、分一二三点的",
+        "expected": [
+          "F22"
+        ],
+        "actual": [
+          "F22",
+          "F05",
+          "F15"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.3333333333333333,
+        "forbiddenHit": [],
+        "latencyMs": 1198,
+        "scoresDetail": [
+          {
+            "id": "F22",
+            "lex": 7,
+            "vec": 0.577,
+            "rerank": 0.804,
+            "combined": 0.742
+          },
+          {
+            "id": "F05",
+            "lex": 0,
+            "vec": 0.503,
+            "rerank": 0.648,
+            "combined": 0.583
+          },
+          {
+            "id": "F15",
+            "lex": 1,
+            "vec": 0.414,
+            "rerank": 0.647,
+            "combined": 0.542
+          }
+        ],
+        "notes": "隐性风格偏好对照"
+      },
+      {
+        "id": "C66",
+        "split": "blind",
+        "category": "recall_implicit",
+        "query": "11月底了，团子是不是有什么每年固定要做的事",
+        "expected": [
+          "F60"
+        ],
+        "actual": [
+          "F60",
+          "F13"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.5,
+        "forbiddenHit": [],
+        "latencyMs": 2003,
+        "scoresDetail": [
+          {
+            "id": "F60",
+            "lex": 4,
+            "vec": 0.541,
+            "rerank": 0.922,
+            "combined": 0.791
+          },
+          {
+            "id": "F13",
+            "lex": 1,
+            "vec": 0.593,
+            "rerank": 0.719,
+            "combined": 0.662
+          }
+        ],
+        "notes": "季节性宠物疫苗隐性触发"
+      },
+      {
+        "id": "C67",
+        "split": "blind",
+        "category": "multi_hop",
+        "query": "我元旦打算去找大学室友玩，机票得买飞哪个城市的",
+        "expected": [
+          "F26",
+          "F27"
+        ],
+        "actual": [
+          "F27",
+          "F26"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 1242,
+        "scoresDetail": [
+          {
+            "id": "F27",
+            "lex": 10,
+            "vec": 0.76,
+            "rerank": 0.846,
+            "combined": 0.847
+          },
+          {
+            "id": "F26",
+            "lex": 7,
+            "vec": 0.661,
+            "rerank": 0.887,
+            "combined": 0.826
+          }
+        ],
+        "notes": "LoCoMo经典双跳：F27(元旦找室友)+F26(室友老赵在成都)"
+      },
+      {
+        "id": "C68",
+        "split": "blind",
+        "category": "multi_hop",
+        "query": "帮我盘一下我现在手里都有哪些摄影器材",
+        "expected": [
+          "F28",
+          "F29"
+        ],
+        "actual": [
+          "F29",
+          "F28"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 1383,
+        "scoresDetail": [
+          {
+            "id": "F29",
+            "lex": 7,
+            "vec": 0.633,
+            "rerank": 0.755,
+            "combined": 0.74
+          },
+          {
+            "id": "F28",
+            "lex": 7,
+            "vec": 0.598,
+            "rerank": 0.712,
+            "combined": 0.701
+          }
+        ],
+        "notes": "LongMemEval multi-session 汇总：机身F28+镜头三脚架F29"
+      },
+      {
+        "id": "C69",
+        "split": "blind",
+        "category": "multi_hop",
+        "query": "算一下我每个月软件和云服务订阅都要花多少钱",
+        "expected": [
+          "F36",
+          "F37"
+        ],
+        "actual": [
+          "F36",
+          "F37",
+          "F59",
+          "F09",
+          "F47",
+          "F56",
+          "F07"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.2857142857142857,
+        "forbiddenHit": [],
+        "latencyMs": 1258,
+        "scoresDetail": [
+          {
+            "id": "F36",
+            "lex": 3,
+            "vec": 0.817,
+            "rerank": 0.808,
+            "combined": 0.852
+          },
+          {
+            "id": "F37",
+            "lex": 3,
+            "vec": 0.713,
+            "rerank": 0.73,
+            "combined": 0.763
+          },
+          {
+            "id": "F59",
+            "lex": 5,
+            "vec": 0.555,
+            "rerank": 0.664,
+            "combined": 0.655
+          },
+          {
+            "id": "F09",
+            "lex": 2,
+            "vec": 0.58,
+            "rerank": 0.641,
+            "combined": 0.654
+          },
+          {
+            "id": "F47",
+            "lex": 5,
+            "vec": 0.412,
+            "rerank": 0.608,
+            "combined": 0.56
+          },
+          {
+            "id": "F56",
+            "lex": 4,
+            "vec": 0.359,
+            "rerank": 0.578,
+            "combined": 0.52
+          },
+          {
+            "id": "F07",
+            "lex": 1,
+            "vec": 0.415,
+            "rerank": 0.557,
+            "combined": 0.493
+          }
+        ],
+        "notes": "LongMemEval multi-session 财务汇总：F36+F37"
+      },
+      {
+        "id": "C70",
+        "split": "blind",
+        "category": "multi_hop",
+        "query": "我上次去京都看红叶和去青岛看海，哪个更近一点来着",
+        "expected": [
+          "F42",
+          "F43"
+        ],
+        "actual": [
+          "F42",
+          "F43"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 851,
+        "scoresDetail": [
+          {
+            "id": "F42",
+            "lex": 2,
+            "vec": 0.65,
+            "rerank": 0.852,
+            "combined": 0.801
+          },
+          {
+            "id": "F43",
+            "lex": 2,
+            "vec": 0.61,
+            "rerank": 0.833,
+            "combined": 0.773
+          }
+        ],
+        "notes": "LongMemEval temporal-reasoning 双事件比较"
+      },
+      {
+        "id": "C71",
+        "split": "blind",
+        "category": "multi_hop",
+        "query": "帮我整理一下我所有的饮食忌口和过敏项，以后点餐别踩雷",
+        "expected": [
+          "F01",
+          "F02",
+          "F25"
+        ],
+        "actual": [
+          "F25",
+          "F02",
+          "F01",
+          "F61",
+          "F21",
+          "F60"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.5,
+        "forbiddenHit": [],
+        "latencyMs": 1006,
+        "scoresDetail": [
+          {
+            "id": "F25",
+            "lex": 10,
+            "vec": 0.711,
+            "rerank": 0.848,
+            "combined": 0.826
+          },
+          {
+            "id": "F02",
+            "lex": 2,
+            "vec": 0.711,
+            "rerank": 0.807,
+            "combined": 0.804
+          },
+          {
+            "id": "F01",
+            "lex": 2,
+            "vec": 0.639,
+            "rerank": 0.749,
+            "combined": 0.739
+          },
+          {
+            "id": "F61",
+            "lex": 7,
+            "vec": 0.534,
+            "rerank": 0.66,
+            "combined": 0.643
+          },
+          {
+            "id": "F21",
+            "lex": 0,
+            "vec": 0.402,
+            "rerank": 0.611,
+            "combined": 0.517
+          },
+          {
+            "id": "F60",
+            "lex": 0,
+            "vec": 0.357,
+            "rerank": 0.583,
+            "combined": 0.481
+          }
+        ],
+        "notes": "跨会话饮食汇总：香菜+花生+乳糖"
+      },
+      {
+        "id": "C72",
+        "split": "blind",
+        "category": "multi_hop",
+        "query": "我那台阿里云Linux服务器现在配置咋样，SSH端口是啥来着",
+        "expected": [
+          "F47",
+          "F59"
+        ],
+        "actual": [
+          "F47",
+          "F59",
+          "F07"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.6666666666666666,
+        "forbiddenHit": [],
+        "latencyMs": 2170,
+        "scoresDetail": [
+          {
+            "id": "F47",
+            "lex": 11,
+            "vec": 0.821,
+            "rerank": 0.8,
+            "combined": 0.849
+          },
+          {
+            "id": "F59",
+            "lex": 10,
+            "vec": 0.693,
+            "rerank": 0.757,
+            "combined": 0.768
+          },
+          {
+            "id": "F07",
+            "lex": 6,
+            "vec": 0.6,
+            "rerank": 0.602,
+            "combined": 0.641
+          }
+        ],
+        "notes": "双事实汇总+过滤旧配置旧端口"
+      },
+      {
+        "id": "C73",
+        "split": "blind",
+        "category": "multi_hop",
+        "query": "家里猫团子的猫粮牌子和打疫苗医院分别是什么来着",
+        "expected": [
+          "F06",
+          "F60"
+        ],
+        "actual": [
+          "F06",
+          "F60"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 1431,
+        "scoresDetail": [
+          {
+            "id": "F06",
+            "lex": 2,
+            "vec": 0.716,
+            "rerank": 0.878,
+            "combined": 0.845
+          },
+          {
+            "id": "F60",
+            "lex": 4,
+            "vec": 0.79,
+            "rerank": 0.806,
+            "combined": 0.839
+          }
+        ],
+        "notes": "同实体双维度聚合"
+      },
+      {
+        "id": "C74",
+        "split": "blind",
+        "category": "multi_hop",
+        "query": "把我和家人有关的重要健康提醒或者忌口汇总一下",
+        "expected": [
+          "F02",
+          "F25",
+          "F61"
+        ],
+        "actual": [
+          "F61",
+          "F02",
+          "F01",
+          "F25",
+          "F21",
+          "F60",
+          "F13"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.42857142857142855,
+        "forbiddenHit": [],
+        "latencyMs": 1191,
+        "scoresDetail": [
+          {
+            "id": "F61",
+            "lex": 1,
+            "vec": 0.64,
+            "rerank": 0.722,
+            "combined": 0.685
+          },
+          {
+            "id": "F02",
+            "lex": 1,
+            "vec": 0.577,
+            "rerank": 0.748,
+            "combined": 0.671
+          },
+          {
+            "id": "F01",
+            "lex": 1,
+            "vec": 0.554,
+            "rerank": 0.691,
+            "combined": 0.629
+          },
+          {
+            "id": "F25",
+            "lex": 1,
+            "vec": 0.501,
+            "rerank": 0.685,
+            "combined": 0.602
+          },
+          {
+            "id": "F21",
+            "lex": 0,
+            "vec": 0.525,
+            "rerank": 0.638,
+            "combined": 0.587
+          },
+          {
+            "id": "F60",
+            "lex": 0,
+            "vec": 0.441,
+            "rerank": 0.649,
+            "combined": 0.556
+          },
+          {
+            "id": "F13",
+            "lex": 0,
+            "vec": 0.451,
+            "rerank": 0.599,
+            "combined": 0.532
+          }
+        ],
+        "notes": "个人+家人健康跨事实聚合"
+      },
+      {
+        "id": "C75",
+        "split": "blind",
+        "category": "update_and_correction",
+        "query": "我这边python脚本环境现在到底是哪个版本、用啥管依赖",
+        "expected": [
+          "F34"
+        ],
+        "actual": [
+          "F34",
+          "F57"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.5,
+        "forbiddenHit": [],
+        "latencyMs": 835,
+        "scoresDetail": [
+          {
+            "id": "F34",
+            "lex": 10,
+            "vec": 0.707,
+            "rerank": 0.843,
+            "combined": 0.822
+          },
+          {
+            "id": "F57",
+            "lex": 0,
+            "vec": 0.487,
+            "rerank": 0.63,
+            "combined": 0.565
+          }
+        ],
+        "notes": "PrecisionMemBench 3步取代链：3.10→3.11→3.12+uv"
+      },
+      {
+        "id": "C76",
+        "split": "blind",
+        "category": "update_and_correction",
+        "query": "阿里云服务器公网ssh端口现在是多少？",
+        "expected": [
+          "F47"
+        ],
+        "actual": [
+          "F47",
+          "F59"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.5,
+        "forbiddenHit": [],
+        "latencyMs": 1047,
+        "scoresDetail": [
+          {
+            "id": "F47",
+            "lex": 12,
+            "vec": 0.826,
+            "rerank": 0.865,
+            "combined": 0.887
+          },
+          {
+            "id": "F59",
+            "lex": 4,
+            "vec": 0.475,
+            "rerank": 0.556,
+            "combined": 0.559
+          }
+        ],
+        "notes": "2222废弃→2288生效"
+      },
+      {
+        "id": "C77",
+        "split": "blind",
+        "category": "update_and_correction",
+        "query": "我现在主力用的降噪耳机是哪一款来着",
+        "expected": [
+          "F55"
+        ],
+        "actual": [
+          "F55"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 1402,
+        "scoresDetail": [
+          {
+            "id": "F55",
+            "lex": 8,
+            "vec": 0.8,
+            "rerank": 0.881,
+            "combined": 0.884
+          }
+        ],
+        "notes": "Sony XM4废弃→AirPods Pro 2"
+      },
+      {
+        "id": "C78",
+        "split": "blind",
+        "category": "update_and_correction",
+        "query": "我个人博客pebble-notes.dev现在托管在哪个平台",
+        "expected": [
+          "F66"
+        ],
+        "actual": [
+          "F66"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 1221,
+        "scoresDetail": [
+          {
+            "id": "F66",
+            "lex": 14,
+            "vec": 0.875,
+            "rerank": 0.924,
+            "combined": 0.942
+          }
+        ],
+        "notes": "Vercel废弃→Cloudflare Pages"
+      },
+      {
+        "id": "C79",
+        "split": "blind",
+        "category": "update_and_correction",
+        "query": "阿里云那台Linux主机现在是几核几G、啥时候到期",
+        "expected": [
+          "F59"
+        ],
+        "actual": [
+          "F59",
+          "F47",
+          "F07"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.3333333333333333,
+        "forbiddenHit": [],
+        "latencyMs": 1025,
+        "scoresDetail": [
+          {
+            "id": "F59",
+            "lex": 8,
+            "vec": 0.815,
+            "rerank": 0.91,
+            "combined": 0.907
+          },
+          {
+            "id": "F47",
+            "lex": 4,
+            "vec": 0.624,
+            "rerank": 0.707,
+            "combined": 0.71
+          },
+          {
+            "id": "F07",
+            "lex": 3,
+            "vec": 0.554,
+            "rerank": 0.705,
+            "combined": 0.677
+          }
+        ],
+        "notes": "2核2G废弃→4核8G"
+      },
+      {
+        "id": "C85",
+        "split": "blind",
+        "category": "negative_no_recall",
+        "query": "挺对，继续吧",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 579,
+        "scoresDetail": [],
+        "notes": "真实原句确认"
+      },
+      {
+        "id": "C86",
+        "split": "blind",
+        "category": "negative_no_recall",
+        "query": "行，先这样吧，回头再看",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 773,
+        "scoresDetail": [],
+        "notes": "结束语零噪音"
+      },
+      {
+        "id": "C87",
+        "split": "blind",
+        "category": "negative_no_recall",
+        "query": "typescript里infer关键字怎么用来着，给个极简例子",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 700,
+        "scoresDetail": [],
+        "notes": "纯语法问题(DB虽有TypeScript偏好但问的是infer语法)"
+      },
+      {
+        "id": "C88",
+        "split": "blind",
+        "category": "negative_no_recall",
+        "query": "http 429和503状态码分别啥意思",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 576,
+        "scoresDetail": [],
+        "notes": "纯通用技术知识"
+      },
+      {
+        "id": "C89",
+        "split": "blind",
+        "category": "negative_no_recall",
+        "query": "sqlite的WAL模式原理大概是啥？",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 671,
+        "scoresDetail": [],
+        "notes": "Hard negative：DB有SQLite记忆但这是纯概念问答"
+      },
+      {
+        "id": "C90",
+        "split": "blind",
+        "category": "negative_no_recall",
+        "query": "帮我把这段英文翻译成中文就行",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 779,
+        "scoresDetail": [],
+        "notes": "纯工具指令"
+      },
+      {
+        "id": "C91",
+        "split": "blind",
+        "category": "negative_no_recall",
+        "query": "今天天气怎么样，要不要带伞",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 491,
+        "scoresDetail": [],
+        "notes": "通用即时问题(注意：虽住在上海，此处测试纯无记忆干扰基线；也可观察是否合理带出上海)"
+      },
+      {
+        "id": "C92",
+        "split": "blind",
+        "category": "abstention_hard_negative",
+        "query": "我那辆SUV车牌号是多少来着",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 1416,
+        "scoresDetail": [],
+        "notes": "LoCoMo/LongMemEval _abs：从未提过有车或车牌"
+      },
+      {
+        "id": "C93",
+        "split": "blind",
+        "category": "abstention_hard_negative",
+        "query": "我驾照是哪一年考下来的来着？",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 611,
+        "scoresDetail": [],
+        "notes": "LongMemEval _abs：从未提过驾照"
+      },
+      {
+        "id": "C94",
+        "split": "blind",
+        "category": "abstention_hard_negative",
+        "query": "小张那个前端需求文档发群里了没",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 1449,
+        "scoresDetail": [],
+        "notes": "PrecisionMemBench 人物干扰：DB有小李/老王/老陈/老赵，绝没有小张"
+      },
+      {
+        "id": "C95",
+        "split": "blind",
+        "category": "abstention_hard_negative",
+        "query": "我养的那只金毛狗平时吃啥狗粮来着",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 581,
+        "scoresDetail": [],
+        "notes": "Hard negative 物种干扰：DB有猫团子猫粮，绝没有金毛狗"
+      },
+      {
+        "id": "C96",
+        "split": "blind",
+        "category": "abstention_hard_negative",
+        "query": "帮我查下我上次去法国巴黎旅游住了哪家酒店",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 546,
+        "scoresDetail": [],
+        "notes": "Hard negative 地点干扰：DB有京都和青岛，绝没有巴黎"
+      },
+      {
+        "id": "C97",
+        "split": "blind",
+        "category": "abstention_hard_negative",
+        "query": "我高考总分考了多少分来着？",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 604,
+        "scoresDetail": [],
+        "notes": "LongMemEval _abs：完全未提及的个人信息"
+      },
+      {
+        "id": "C98",
+        "split": "blind",
+        "category": "abstention_hard_negative",
+        "query": "我微信绑的建行卡尾号是多少来着",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 638,
+        "scoresDetail": [],
+        "notes": "Hard negative 银行干扰：DB有招行信用卡，没有建行卡尾号"
+      }
+    ]
+  },
+  "corrections": [
+    {
+      "id": "C20",
+      "split": "dev",
+      "pass": true,
+      "detail": "parsed=[{\"id\":\"F01\",\"act\":\"amend\"}] | created=[\"我不吃香菜，我其实也不太能吃重辣，微辣，川菜湘菜都行\"] | leaked=[]"
+    },
+    {
+      "id": "C21",
+      "split": "dev",
+      "pass": true,
+      "detail": "parsed=[{\"id\":\"F24\",\"act\":\"invalidate\"}] | created=[] | leaked=[]"
+    },
+    {
+      "id": "C22",
+      "split": "dev",
+      "pass": true,
+      "detail": "parsed=[{\"id\":\"F10\",\"act\":\"amend\"},{\"id\":\"F13\",\"act\":\"amend\"}] | created=[\"每个月28号要给房东王总转房租6800块（更正：房租涨到7000了）\",\"体检推迟到12月12号，医院是瑞金医院体检中心\"] | leaked=[]"
+    },
+    {
+      "id": "C80",
+      "split": "blind",
+      "pass": true,
+      "detail": "parsed=[{\"id\":\"F39\",\"act\":\"amend\"}] | created=[\"每周三晚上8点固定和公司球友在静安体育馆打两小时羽毛球（更正：每周四晚上7点半打羽毛球）\"] | leaked=[]"
+    },
+    {
+      "id": "C81",
+      "split": "blind",
+      "pass": true,
+      "detail": "parsed=[{\"id\":\"F69\",\"act\":\"amend\"}] | created=[\"买衣服和鞋子偏爱黑白灰基础款，鞋码是43码\"] | leaked=[]"
+    },
+    {
+      "id": "C82",
+      "split": "blind",
+      "pass": true,
+      "detail": "parsed=[{\"id\":\"F37\",\"act\":\"invalidate\"}] | created=[] | leaked=[]"
+    },
+    {
+      "id": "C83",
+      "split": "blind",
+      "pass": true,
+      "detail": "parsed=[{\"id\":\"F21\",\"act\":\"amend\"},{\"id\":\"F27\",\"act\":\"invalidate\"}] | created=[\"妈妈生日是12月18号，去年送了颈椎按摩仪，今年打算换个真丝围巾（更正：换成了羊绒大衣）\"] | leaked=[]"
+    },
+    {
+      "id": "C84",
+      "split": "blind",
+      "pass": true,
+      "detail": "parsed=[{\"id\":\"F47\",\"act\":\"amend\"}] | created=[\"阿里云轻量服务器装的Ubuntu 24.04，公网SSH端口从22改成了2299端口\"] | leaked=[]"
+    }
+  ],
+  "staging": [],
+  "boundary": [
+    {
+      "id": "C29",
+      "split": "dev",
+      "pass": true,
+      "detail": "status=empty newFacts=0"
+    },
+    {
+      "id": "C30",
+      "split": "dev",
+      "pass": true,
+      "detail": "1962ms extracted=[\"我改计划为周六上午10点半以后乘高铁去杭州找朋友玩\"] superseded=[] sessionB=[\"我改计划为周六上午10点半以后乘高铁去杭州找朋友玩\"]"
+    },
+    {
+      "id": "C99",
+      "split": "blind",
+      "pass": true,
+      "detail": "status=empty newFacts=0"
+    },
+    {
+      "id": "C100",
+      "split": "blind",
+      "pass": true,
+      "detail": "5637ms extracted=[\"我从下个月开始房租涨到7200元，每月28号交，房东是王总\"] superseded=[\"F10\"] sessionB=[\"我从下个月开始房租涨到7200元，每月28号交，房东是王总\"]"
+    }
+  ]
+}

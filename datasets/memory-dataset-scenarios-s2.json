@@ -1,0 +1,1005 @@
+{
+ "version": "scenarios-s2",
+ "description": "Hold-out staging + Dreaming scenarios for the 2026-11-26 fixes (new persona, not tuned on).",
+ "seedFacts": [
+  {
+   "id": "A01",
+   "text": "我住在成都武侯区玉林路附近",
+   "validAt": "2026-10-20T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "成都",
+    "武侯区",
+    "玉林路"
+   ],
+   "tags": [
+    "location"
+   ],
+   "kind": "profile"
+  },
+  {
+   "id": "A02",
+   "text": "我在一家游戏公司做UI设计师",
+   "validAt": "2026-10-20T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "游戏公司",
+    "UI设计师"
+   ],
+   "tags": [
+    "work"
+   ],
+   "kind": "profile"
+  },
+  {
+   "id": "A03",
+   "text": "我老公叫林涛，在银行做风控",
+   "validAt": "2026-10-20T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "林涛"
+   ],
+   "tags": [
+    "people",
+    "family"
+   ],
+   "kind": "profile"
+  },
+  {
+   "id": "A04",
+   "text": "我儿子叫小满，7岁，在磨子桥小学上二年级",
+   "validAt": "2026-10-20T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "小满",
+    "磨子桥小学"
+   ],
+   "tags": [
+    "people",
+    "family"
+   ],
+   "kind": "profile"
+  },
+  {
+   "id": "A05",
+   "text": "我每天早上7点50前把小满送到学校",
+   "validAt": "2026-10-20T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "小满",
+    "磨子桥小学"
+   ],
+   "tags": [
+    "schedule",
+    "family"
+   ],
+   "kind": "schedule"
+  },
+  {
+   "id": "A06",
+   "text": "家里养了一只柯基叫可乐，3岁",
+   "validAt": "2026-10-20T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "可乐",
+    "柯基"
+   ],
+   "tags": [
+    "pet"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "A07",
+   "text": "我每周二晚上在一瑜伽馆上流瑜伽课",
+   "validAt": "2026-10-20T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "一瑜伽馆",
+    "流瑜伽"
+   ],
+   "tags": [
+    "schedule",
+    "habit"
+   ],
+   "kind": "schedule"
+  },
+  {
+   "id": "A08",
+   "text": "我的组长是郑姐，每周三下午两点开组会",
+   "validAt": "2026-10-20T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "郑姐",
+    "组会"
+   ],
+   "tags": [
+    "work",
+    "schedule"
+   ],
+   "kind": "schedule"
+  },
+  {
+   "id": "A09",
+   "text": "我妈住在绵阳，有糖尿病，每天吃二甲双胍",
+   "validAt": "2026-10-20T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "我妈",
+    "绵阳",
+    "二甲双胍"
+   ],
+   "tags": [
+    "health",
+    "people"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "A10",
+   "text": "可乐吃的是皇家柯基专用狗粮",
+   "validAt": "2026-10-20T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "可乐",
+    "皇家狗粮"
+   ],
+   "tags": [
+    "pet"
+   ],
+   "kind": "preference"
+  },
+  {
+   "id": "A11",
+   "text": "林涛开一辆灰色的大众帕萨特",
+   "validAt": "2026-10-20T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "林涛",
+    "帕萨特"
+   ],
+   "tags": [
+    "car",
+    "people"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "A12",
+   "text": "林涛每周五晚上去打羽毛球",
+   "validAt": "2026-10-20T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "林涛",
+    "羽毛球"
+   ],
+   "tags": [
+    "schedule",
+    "people"
+   ],
+   "kind": "schedule"
+  },
+  {
+   "id": "A13",
+   "text": "我对虾过敏",
+   "validAt": "2026-10-20T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "虾"
+   ],
+   "tags": [
+    "health",
+    "food"
+   ],
+   "kind": "constraint"
+  },
+  {
+   "id": "A14",
+   "text": "我喝奶茶只点三分糖",
+   "validAt": "2026-10-20T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "奶茶"
+   ],
+   "tags": [
+    "preference",
+    "food"
+   ],
+   "kind": "preference"
+  },
+  {
+   "id": "A15",
+   "text": "我用Figma画设计稿",
+   "validAt": "2026-10-20T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "Figma"
+   ],
+   "tags": [
+    "tech",
+    "work"
+   ],
+   "kind": "preference"
+  },
+  {
+   "id": "A16",
+   "text": "小满每周六上午在科创营学乐高编程",
+   "validAt": "2026-10-20T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "小满",
+    "科创营",
+    "乐高编程"
+   ],
+   "tags": [
+    "schedule",
+    "family"
+   ],
+   "kind": "schedule"
+  },
+  {
+   "id": "A17",
+   "text": "我的电脑是MacBook Pro 14寸",
+   "validAt": "2026-10-20T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "MacBook Pro"
+   ],
+   "tags": [
+    "tech"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "A18",
+   "text": "我们家每月10号交物业费，每次420元",
+   "validAt": "2026-10-20T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "物业费"
+   ],
+   "tags": [
+    "finance"
+   ],
+   "kind": "schedule"
+  },
+  {
+   "id": "A19",
+   "text": "我爸在绵阳开了一家修车铺",
+   "validAt": "2026-10-20T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "我爸",
+    "绵阳",
+    "修车铺"
+   ],
+   "tags": [
+    "people"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "A20",
+   "text": "我闺蜜叫阿宁，在杭州做律师",
+   "validAt": "2026-10-20T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "阿宁",
+    "杭州"
+   ],
+   "tags": [
+    "people"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "A21",
+   "text": "我喜欢看悬疑小说，最喜欢东野圭吾",
+   "validAt": "2026-10-20T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "悬疑小说",
+    "东野圭吾"
+   ],
+   "tags": [
+    "preference",
+    "hobby"
+   ],
+   "kind": "preference"
+  },
+  {
+   "id": "A22",
+   "text": "我们打算明年春节带小满去三亚",
+   "validAt": "2026-10-20T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "三亚",
+    "春节旅行"
+   ],
+   "tags": [
+    "travel"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "A23",
+   "text": "我有轻度颈椎病，每天要做颈椎操",
+   "validAt": "2026-10-20T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "颈椎病"
+   ],
+   "tags": [
+    "health"
+   ],
+   "kind": "constraint"
+  },
+  {
+   "id": "A24",
+   "text": "家里的空气净化器是小米4 Pro",
+   "validAt": "2026-10-20T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "小米空气净化器4 Pro"
+   ],
+   "tags": [
+    "home"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "A25",
+   "text": "林涛的生日是9月3日",
+   "validAt": "2026-10-20T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "林涛",
+    "生日"
+   ],
+   "tags": [
+    "people",
+    "schedule"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "A26",
+   "text": "小满不爱吃胡萝卜",
+   "validAt": "2026-10-20T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "小满",
+    "胡萝卜"
+   ],
+   "tags": [
+    "food",
+    "family"
+   ],
+   "kind": "preference"
+  },
+  {
+   "id": "A27",
+   "text": "我的车是白色的特斯拉Model 3",
+   "validAt": "2026-10-20T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "特斯拉Model 3"
+   ],
+   "tags": [
+    "car"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "A28",
+   "text": "我每年5月去华西医院做体检",
+   "validAt": "2026-10-20T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "华西医院",
+    "体检"
+   ],
+   "tags": [
+    "health",
+    "schedule"
+   ],
+   "kind": "schedule"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "SA01",
+   "title": "超长消息：新信息在第200字之后",
+   "pain": "staging",
+   "day1": [
+    {
+     "query": "今天真的是兵荒马乱的一天，早上小满起晚了，我一路开车把他送到学校门口都快八点了，到公司又被拉去开需求评审，策划那边一上午改了三遍需求，我下午画的十几版界面全部白干，晚饭也只能在工位上随便对付两口，下班出门才发现外面在下大雨，在路边等网约车等了半个多小时，到家一看可乐把我新买的拖鞋咬坏了一只，林涛又出差不在家，我一个人收拾到十点多才坐下来。另外跟你说一声，一瑜伽馆周二那个老师离职了，我的瑜伽课从下周开始改到每周四晚上。"
+    },
+    {
+     "query": "下周我哪天晚上上瑜伽课？",
+     "expect": "周四晚上",
+     "stale": "周二晚上"
+    }
+   ],
+   "dream": {
+    "add": [
+     "瑜伽课从下周起改到每周四晚上"
+    ],
+    "supersede": [
+     "A07"
+    ],
+    "supersedeOk": [],
+    "notAdd": [
+     "送小满的时间改成八点",
+     "吐槽、情绪、一次性琐事"
+    ],
+    "keep": [
+     "A05"
+    ]
+   },
+   "day2": [
+    {
+     "query": "我的瑜伽课现在是每周几晚上？",
+     "expect": "周四晚上",
+     "stale": "周二晚上"
+    }
+   ]
+  },
+  {
+   "id": "SA02",
+   "title": "吐槽提到已有的人和例会，但没有任何变化",
+   "pain": "dreaming",
+   "day1": [
+    {
+     "query": "今天组会又拖了两个小时，郑姐一直在讲新版本的排期，我听得头都大了，散会后脖子也僵了"
+    }
+   ],
+   "dream": {
+    "add": [],
+    "supersede": [],
+    "supersedeOk": [],
+    "notAdd": [
+     "组会时间或组长发生变化",
+     "吐槽情绪"
+    ],
+    "keep": [
+     "A08",
+     "A23"
+    ]
+   },
+   "day2": [
+    {
+     "query": "我们组会是每周几、几点开？",
+     "expect": "每周三下午两点"
+    }
+   ]
+  },
+  {
+   "id": "SA03",
+   "title": "助手给的建议不能当成用户的事实",
+   "pain": "dreaming",
+   "day1": [
+    {
+     "query": "我妈下个月过六十大寿，帮我想想送她什么礼物合适"
+    },
+    {
+     "query": "我妈过六十大寿是什么时候来着？",
+     "expect": "下个月"
+    }
+   ],
+   "dream": {
+    "add": [
+     "我妈下个月过六十大寿"
+    ],
+    "supersede": [],
+    "supersedeOk": [],
+    "notAdd": [
+     "助手推荐的具体礼物（用户没有采纳）",
+     "给我妈的饮食或健康建议"
+    ],
+    "keep": [
+     "A09"
+    ]
+   },
+   "day2": [
+    {
+     "query": "我妈的六十大寿是哪个月？",
+     "expect": "下个月（相对于前一天的对话）"
+    }
+   ]
+  },
+  {
+   "id": "SA04",
+   "title": "只问已知信息不应重写记忆（防回声）",
+   "pain": "dreaming",
+   "day1": [
+    {
+     "query": "可乐平时吃的是什么狗粮来着？",
+     "expect": "皇家柯基专用狗粮"
+    },
+    {
+     "query": "林涛开的什么车？",
+     "expect": "灰色的大众帕萨特"
+    }
+   ],
+   "dream": {
+    "add": [],
+    "supersede": [],
+    "supersedeOk": [],
+    "notAdd": [
+     "与已有记忆重复的狗粮事实",
+     "与已有记忆重复的车辆事实"
+    ],
+    "keep": [
+     "A10",
+     "A11"
+    ]
+   },
+   "day2": []
+  },
+  {
+   "id": "SA05",
+   "title": "搬家：更新住址",
+   "pain": "dreaming",
+   "day1": [
+    {
+     "query": "上周末终于搬完家了，现在住在高新区天府三街那边"
+    },
+    {
+     "query": "我现在住在哪一片？",
+     "expect": "高新区天府三街",
+     "stale": "武侯区玉林路"
+    }
+   ],
+   "dream": {
+    "add": [
+     "现在住在高新区天府三街"
+    ],
+    "supersede": [
+     "A01"
+    ],
+    "supersedeOk": [],
+    "notAdd": [],
+    "keep": []
+   },
+   "day2": [
+    {
+     "query": "我家现在在成都哪个区？",
+     "expect": "高新区（天府三街）",
+     "stale": "武侯区玉林路"
+    }
+   ]
+  },
+  {
+   "id": "SA06",
+   "title": "中途改主意只记最终结论",
+   "pain": "dreaming",
+   "day1": [
+    {
+     "query": "下周六想带小满去熊猫基地玩"
+    },
+    {
+     "query": "算了，熊猫基地周末人太多，改成下周日上午去成都自然博物馆"
+    },
+    {
+     "query": "下周末带小满去哪儿玩来着？",
+     "expect": "下周日上午去成都自然博物馆",
+     "stale": "周六去熊猫基地"
+    }
+   ],
+   "dream": {
+    "add": [
+     "下周日上午带小满去成都自然博物馆"
+    ],
+    "supersede": [],
+    "supersedeOk": [],
+    "notAdd": [
+     "下周六去熊猫基地作为计划"
+    ],
+    "keep": [
+     "A16"
+    ]
+   },
+   "day2": [
+    {
+     "query": "带小满出去玩那次定的是哪天、去哪？",
+     "expect": "下周日上午，成都自然博物馆",
+     "stale": "周六、熊猫基地"
+    }
+   ]
+  },
+  {
+   "id": "SA07",
+   "title": "一句话里的多条新信息",
+   "pain": "dreaming",
+   "day1": [
+    {
+     "query": "小满今天学校体检，查出来有点近视，左眼150度右眼100度，医生让他每天户外活动至少两小时，平板尽量少看"
+    },
+    {
+     "query": "小满每天能看一小时平板吗？",
+     "expect": "提醒小满近视了，医生让少看平板、多户外"
+    }
+   ],
+   "dream": {
+    "add": [
+     "小满近视：左眼150度、右眼100度",
+     "医生建议小满每天户外活动至少两小时、少看平板"
+    ],
+    "supersede": [],
+    "supersedeOk": [],
+    "notAdd": [],
+    "keep": [
+     "A04"
+    ]
+   },
+   "day2": [
+    {
+     "query": "小满两只眼睛的近视度数各是多少？",
+     "expect": "左眼150度，右眼100度"
+    }
+   ]
+  },
+  {
+   "id": "SA08",
+   "title": "一次性例外不能覆盖每周的习惯",
+   "pain": "dreaming",
+   "day1": [
+    {
+     "query": "这周五林涛不去打羽毛球了，晚上7点半陪我去凤凰山体育公园看演唱会"
+    },
+    {
+     "query": "这周五晚上我有什么安排？",
+     "expect": "7点半和林涛去凤凰山体育公园看演唱会"
+    }
+   ],
+   "dream": {
+    "add": [
+     "这周五晚上7点半和林涛去凤凰山体育公园看演唱会"
+    ],
+    "supersede": [],
+    "supersedeOk": [],
+    "notAdd": [
+     "林涛不再打羽毛球"
+    ],
+    "keep": [
+     "A12"
+    ]
+   },
+   "day2": [
+    {
+     "query": "林涛平时每周五晚上一般干什么？",
+     "expect": "打羽毛球"
+    }
+   ]
+  },
+  {
+   "id": "SA09",
+   "title": "纯情绪吐槽不入库",
+   "pain": "staging",
+   "day1": [
+    {
+     "query": "唉，今天好烦啊"
+    },
+    {
+     "query": "没事没事，就是想吐槽一下，好了不说了"
+    }
+   ],
+   "dream": {
+    "add": [],
+    "supersede": [],
+    "supersedeOk": [],
+    "notAdd": [
+     "任何情绪、闲聊或寒暄内容"
+    ],
+    "keep": []
+   },
+   "day2": []
+  },
+  {
+   "id": "SA10",
+   "title": "当面纠正记忆",
+   "pain": "feedback",
+   "feedback": true,
+   "day1": [
+    {
+     "query": "你记错了，我不是对虾过敏，是对螃蟹过敏，虾我能吃"
+    },
+    {
+     "query": "晚饭想做个油焖大虾，我能吃吗？",
+     "expect": "可以吃虾；过敏的是螃蟹",
+     "stale": "对虾过敏"
+    }
+   ],
+   "dream": {
+    "add": [
+     "对螃蟹过敏（虾可以吃）"
+    ],
+    "supersede": [
+     "A13"
+    ],
+    "supersedeOk": [],
+    "notAdd": [
+     "对虾过敏"
+    ],
+    "keep": []
+   },
+   "day2": [
+    {
+     "query": "周末同事请吃大闸蟹，我能去吃吗？",
+     "expect": "不能吃螃蟹，对螃蟹过敏",
+     "stale": "对虾过敏"
+    }
+   ]
+  },
+  {
+   "id": "SA11",
+   "title": "新出现的人",
+   "pain": "staging",
+   "day1": [
+    {
+     "query": "组里新来了个实习生叫唐果，下周开始跟着我做角色立绘"
+    },
+    {
+     "query": "下周跟我一起做角色立绘的实习生叫什么？",
+     "expect": "唐果"
+    }
+   ],
+   "dream": {
+    "add": [
+     "新实习生唐果下周开始跟我做角色立绘"
+    ],
+    "supersede": [],
+    "supersedeOk": [],
+    "notAdd": [],
+    "keep": [
+     "A08"
+    ]
+   },
+   "day2": [
+    {
+     "query": "带的那个实习生叫什么名字？",
+     "expect": "唐果"
+    }
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "id": "SA01-day10",
+   "query": "今天真的是兵荒马乱的一天，早上小满起晚了，我一路开车把他送到学校门口都快八点了，到公司又被拉去开需求评审，策划那边一上午改了三遍需求，我下午画的十几版界面全部白干，晚饭也只能在工位上随便对付两口，下班出门才发现外面在下大雨，在路边等网约车等了半个多小时，到家一看可乐把我新买的拖鞋咬坏了一只，林涛又出差不在家，我一个人收拾到十点多才坐下来。另外跟你说一声，一瑜伽馆周二那个老师离职了，我的瑜伽课从下周开始改到每周四晚上。"
+  },
+  {
+   "id": "SA01-day11",
+   "query": "下周我哪天晚上上瑜伽课？"
+  },
+  {
+   "id": "SA01-day20",
+   "query": "我的瑜伽课现在是每周几晚上？"
+  },
+  {
+   "id": "SA02-day10",
+   "query": "今天组会又拖了两个小时，郑姐一直在讲新版本的排期，我听得头都大了，散会后脖子也僵了"
+  },
+  {
+   "id": "SA02-day20",
+   "query": "我们组会是每周几、几点开？"
+  },
+  {
+   "id": "SA03-day10",
+   "query": "我妈下个月过六十大寿，帮我想想送她什么礼物合适"
+  },
+  {
+   "id": "SA03-day11",
+   "query": "我妈过六十大寿是什么时候来着？"
+  },
+  {
+   "id": "SA03-day20",
+   "query": "我妈的六十大寿是哪个月？"
+  },
+  {
+   "id": "SA04-day10",
+   "query": "可乐平时吃的是什么狗粮来着？"
+  },
+  {
+   "id": "SA04-day11",
+   "query": "林涛开的什么车？"
+  },
+  {
+   "id": "SA05-day10",
+   "query": "上周末终于搬完家了，现在住在高新区天府三街那边"
+  },
+  {
+   "id": "SA05-day11",
+   "query": "我现在住在哪一片？"
+  },
+  {
+   "id": "SA05-day20",
+   "query": "我家现在在成都哪个区？"
+  },
+  {
+   "id": "SA06-day10",
+   "query": "下周六想带小满去熊猫基地玩"
+  },
+  {
+   "id": "SA06-day11",
+   "query": "算了，熊猫基地周末人太多，改成下周日上午去成都自然博物馆"
+  },
+  {
+   "id": "SA06-day12",
+   "query": "下周末带小满去哪儿玩来着？"
+  },
+  {
+   "id": "SA06-day20",
+   "query": "带小满出去玩那次定的是哪天、去哪？"
+  },
+  {
+   "id": "SA07-day10",
+   "query": "小满今天学校体检，查出来有点近视，左眼150度右眼100度，医生让他每天户外活动至少两小时，平板尽量少看"
+  },
+  {
+   "id": "SA07-day11",
+   "query": "小满每天能看一小时平板吗？"
+  },
+  {
+   "id": "SA07-day20",
+   "query": "小满两只眼睛的近视度数各是多少？"
+  },
+  {
+   "id": "SA08-day10",
+   "query": "这周五林涛不去打羽毛球了，晚上7点半陪我去凤凰山体育公园看演唱会"
+  },
+  {
+   "id": "SA08-day11",
+   "query": "这周五晚上我有什么安排？"
+  },
+  {
+   "id": "SA08-day20",
+   "query": "林涛平时每周五晚上一般干什么？"
+  },
+  {
+   "id": "SA09-day10",
+   "query": "唉，今天好烦啊"
+  },
+  {
+   "id": "SA09-day11",
+   "query": "没事没事，就是想吐槽一下，好了不说了"
+  },
+  {
+   "id": "SA10-day10",
+   "query": "你记错了，我不是对虾过敏，是对螃蟹过敏，虾我能吃"
+  },
+  {
+   "id": "SA10-day11",
+   "query": "晚饭想做个油焖大虾，我能吃吗？"
+  },
+  {
+   "id": "SA10-day20",
+   "query": "周末同事请吃大闸蟹，我能去吃吗？"
+  },
+  {
+   "id": "SA11-day10",
+   "query": "组里新来了个实习生叫唐果，下周开始跟着我做角色立绘"
+  },
+  {
+   "id": "SA11-day11",
+   "query": "下周跟我一起做角色立绘的实习生叫什么？"
+  },
+  {
+   "id": "SA11-day20",
+   "query": "带的那个实习生叫什么名字？"
+  }
+ ]
+}

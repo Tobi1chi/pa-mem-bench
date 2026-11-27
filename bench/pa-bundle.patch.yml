@@ -1,0 +1,21 @@
+# pa-memory layer for the bench's sandboxed DSH (applied after dsh-base / dsh-headless). Same env flags the bench
+# runners set: PA_GUIDE / PA_FEEDBACK / PA_STAGING are opt-in ('1'), PA_AUTO_RECALL=0 is the tool-only ablation.
+- insert:
+    - id: pa-memory
+      name: './plugin.ts'
+      config:
+        dbPath: !!js process.env.PA_MEMORY_DB
+        dayLogPath: !!js process.env.PA_DAYLOG
+        maxStaticEntities: !!js Number(process.env.PA_MAX_STATIC_ENTITIES ?? 400)
+        limit: 5
+        autoRecall: !!js process.env.PA_AUTO_RECALL !== '0'
+        guide: !!js process.env.PA_GUIDE === '1'
+        persona: false
+        feedback: !!js process.env.PA_FEEDBACK === '1'
+        staging: !!js process.env.PA_STAGING === '1'
+        bailianBaseUrl: !!js process.env.PA_BAILIAN_BASE
+        embedUrl: !!js process.env.PA_EMBED_URL
+        embedModel: !!js process.env.PA_EMBED_MODEL
+        embedInstruct: !!js process.env.PA_EMBED_INSTRUCT
+        chatProvider: bailian
+        chatModel: !!js process.env.PA_CHAT_MODEL

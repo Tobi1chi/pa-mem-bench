@@ -1,0 +1,3209 @@
+{
+ "description": "Hold-out H3 (hard reasoning) for the 2026-11-26 cross-plugin rerun; never used for tuning.",
+ "personas": {
+  "h3": [
+   {
+    "id": "Q01",
+    "text": "我在青岛海滨中学教高二物理，带高二(3)班和(5)班，是(3)班的班主任",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "海滨中学",
+     "高二(3)班",
+     "高二(5)班",
+     "物理老师"
+    ],
+    "tags": [
+     "work"
+    ],
+    "kind": "profile"
+   },
+   {
+    "id": "Q02",
+    "text": "我老婆叫陈璐，是牙医",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "陈璐",
+     "牙医"
+    ],
+    "tags": [
+     "people",
+     "family"
+    ],
+    "kind": "profile"
+   },
+   {
+    "id": "Q03",
+    "text": "陈璐以前在青岛市立医院口腔科上班",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": "2024-03-01T00:00:00+08:00",
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "陈璐",
+     "市立医院口腔科"
+    ],
+    "tags": [
+     "work",
+     "people"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "Q04",
+    "text": "陈璐2024年3月起和大学同学合开了海韵口腔诊所，在香港中路",
+    "validAt": "2024-03-01T00:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "陈璐",
+     "海韵口腔诊所",
+     "香港中路"
+    ],
+    "tags": [
+     "work",
+     "people"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "Q05",
+    "text": "女儿果果9岁，在栖霞路小学上四年级",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "果果",
+     "栖霞路小学"
+    ],
+    "tags": [
+     "people",
+     "family"
+    ],
+    "kind": "profile"
+   },
+   {
+    "id": "Q06",
+    "text": "儿子小石头3岁，今年9月起在星海幼儿园上小班",
+    "validAt": "2026-09-01T00:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "小石头",
+     "星海幼儿园"
+    ],
+    "tags": [
+     "people",
+     "family"
+    ],
+    "kind": "profile"
+   },
+   {
+    "id": "Q07",
+    "text": "小石头上幼儿园之前在小海豚托育上托班",
+    "validAt": "2025-09-01T00:00:00+08:00",
+    "invalidAt": "2026-07-15T00:00:00+08:00",
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "小石头",
+     "小海豚托育"
+    ],
+    "tags": [
+     "family"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "Q08",
+    "text": "岳母和我们住在一起，平时帮忙带小石头",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "岳母",
+     "小石头"
+    ],
+    "tags": [
+     "people",
+     "family"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "Q09",
+    "text": "我爸妈住在即墨，我爸是退休的渔民",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "我爸",
+     "我妈",
+     "即墨"
+    ],
+    "tags": [
+     "people",
+     "family"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "Q10",
+    "text": "我哥周海在上海做外贸",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "周海",
+     "上海"
+    ],
+    "tags": [
+     "people",
+     "family"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "Q11",
+    "text": "大学室友阿杰在深圳做硬件工程师",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "阿杰",
+     "深圳"
+    ],
+    "tags": [
+     "people",
+     "friend"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "Q12",
+    "text": "发小王磊在即墨开了一家海鲜饭店叫渔家小院",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "王磊",
+     "渔家小院",
+     "即墨"
+    ],
+    "tags": [
+     "people",
+     "friend",
+     "food"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "Q13",
+    "text": "同事老韩是教化学的，是我的钓鱼搭子",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "老韩",
+     "钓鱼"
+    ],
+    "tags": [
+     "people",
+     "work",
+     "hobby"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "Q14",
+    "text": "老韩有一艘小钓鱼船，停在石老人码头",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "老韩",
+     "石老人码头",
+     "钓鱼船"
+    ],
+    "tags": [
+     "people",
+     "hobby"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "Q15",
+    "text": "我们物理教研组组长是孙老师",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "孙老师",
+     "物理教研组"
+    ],
+    "tags": [
+     "work",
+     "people"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "Q16",
+    "text": "果果对花生严重过敏，书包里常备肾上腺素笔",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "果果",
+     "花生",
+     "肾上腺素笔"
+    ],
+    "tags": [
+     "health",
+     "family"
+    ],
+    "kind": "constraint"
+   },
+   {
+    "id": "Q17",
+    "text": "小石头对鸡蛋过敏，吃了会起疹子",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "小石头",
+     "鸡蛋"
+    ],
+    "tags": [
+     "health",
+     "family"
+    ],
+    "kind": "constraint"
+   },
+   {
+    "id": "Q18",
+    "text": "陈璐对青霉素过敏",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "陈璐",
+     "青霉素"
+    ],
+    "tags": [
+     "health",
+     "people"
+    ],
+    "kind": "constraint"
+   },
+   {
+    "id": "Q19",
+    "text": "陈璐不吃牛羊肉",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "陈璐",
+     "牛羊肉"
+    ],
+    "tags": [
+     "food",
+     "preference"
+    ],
+    "kind": "preference"
+   },
+   {
+    "id": "Q20",
+    "text": "岳母有痛风，海鲜和啤酒都不能碰",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "岳母",
+     "痛风",
+     "海鲜",
+     "啤酒"
+    ],
+    "tags": [
+     "health",
+     "people"
+    ],
+    "kind": "constraint"
+   },
+   {
+    "id": "Q21",
+    "text": "我爸三年前心脏放了支架，每天吃阿司匹林",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "我爸",
+     "心脏支架",
+     "阿司匹林"
+    ],
+    "tags": [
+     "health",
+     "people"
+    ],
+    "kind": "constraint"
+   },
+   {
+    "id": "Q22",
+    "text": "我乳糖不耐受，喝牛奶会拉肚子，酸奶少量没事",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "乳糖不耐受",
+     "牛奶"
+    ],
+    "tags": [
+     "health",
+     "food"
+    ],
+    "kind": "constraint"
+   },
+   {
+    "id": "Q23",
+    "text": "我左膝半月板做过手术，医生不让跑步，游泳和骑车可以",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "左膝半月板",
+     "跑步"
+    ],
+    "tags": [
+     "health"
+    ],
+    "kind": "constraint"
+   },
+   {
+    "id": "Q24",
+    "text": "我以前每天要喝两杯拿铁",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": "2025-06-10T00:00:00+08:00",
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "咖啡",
+     "拿铁"
+    ],
+    "tags": [
+     "preference",
+     "food"
+    ],
+    "kind": "preference"
+   },
+   {
+    "id": "Q25",
+    "text": "2025年6月体检查出心律不齐后我戒了咖啡，现在只喝崂山绿茶",
+    "validAt": "2025-06-10T00:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "咖啡",
+     "心律不齐",
+     "崂山绿茶"
+    ],
+    "tags": [
+     "health",
+     "preference"
+    ],
+    "kind": "preference"
+   },
+   {
+    "id": "Q26",
+    "text": "我妈血糖偏高，在控制饮食",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "我妈",
+     "血糖"
+    ],
+    "tags": [
+     "health",
+     "people"
+    ],
+    "kind": "constraint"
+   },
+   {
+    "id": "Q27",
+    "text": "我每周二和周四晚上在学校带晚自习，到晚上九点半",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "晚自习"
+    ],
+    "tags": [
+     "work",
+     "schedule"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "Q28",
+    "text": "我每周一放学后带学校机器人社团训练，到晚上七点",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "机器人社团"
+    ],
+    "tags": [
+     "work",
+     "schedule"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "Q29",
+    "text": "工作日早上我顺路把小石头送到幼儿园，8点前要到",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "小石头",
+     "星海幼儿园"
+    ],
+    "tags": [
+     "schedule",
+     "family"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "Q30",
+    "text": "小石头幼儿园下午4点放学，岳母去接",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "小石头",
+     "岳母",
+     "星海幼儿园"
+    ],
+    "tags": [
+     "schedule",
+     "family"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "Q31",
+    "text": "果果每周三下午4点半在奥帆中心游泳馆上游泳课",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "果果",
+     "游泳课",
+     "奥帆中心游泳馆"
+    ],
+    "tags": [
+     "schedule",
+     "family"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "Q32",
+    "text": "果果的钢琴课以前是赵老师教",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": "2026-09-01T00:00:00+08:00",
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "果果",
+     "钢琴课",
+     "赵老师"
+    ],
+    "tags": [
+     "schedule",
+     "family"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "Q33",
+    "text": "果果每周六上午10点在音悦琴行上钢琴课，9月起换成林老师教",
+    "validAt": "2026-09-01T00:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "果果",
+     "钢琴课",
+     "音悦琴行",
+     "林老师"
+    ],
+    "tags": [
+     "schedule",
+     "family"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "Q34",
+    "text": "果果每周日下午在市南区少年宫学素描",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "果果",
+     "素描",
+     "市南区少年宫"
+    ],
+    "tags": [
+     "schedule",
+     "family"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "Q35",
+    "text": "陈璐周一到周六上午出诊，只有周日全天休息",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "陈璐",
+     "海韵口腔诊所"
+    ],
+    "tags": [
+     "schedule",
+     "work"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "Q36",
+    "text": "我们一般每两周的周日中午回即墨看我爸妈",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "即墨",
+     "我爸",
+     "我妈"
+    ],
+    "tags": [
+     "schedule",
+     "family"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "Q37",
+    "text": "周末天气好我常和老韩出海钓鱼",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "老韩",
+     "钓鱼"
+    ],
+    "tags": [
+     "hobby",
+     "schedule"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "Q38",
+    "text": "小石头的生日是11月30日",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "小石头",
+     "生日"
+    ],
+    "tags": [
+     "family",
+     "schedule"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "Q39",
+    "text": "果果的生日是3月12日",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "果果",
+     "生日"
+    ],
+    "tags": [
+     "family",
+     "schedule"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "Q40",
+    "text": "我和陈璐的结婚纪念日是10月6日",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "陈璐",
+     "结婚纪念日"
+    ],
+    "tags": [
+     "family",
+     "schedule"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "Q41",
+    "text": "机器人社团12月10日到11日去济南参加省赛，我带队",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "机器人社团",
+     "省赛",
+     "济南"
+    ],
+    "tags": [
+     "work",
+     "schedule"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "Q42",
+    "text": "阿杰2027年3月20日在深圳办婚礼，邀请了我",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "阿杰",
+     "婚礼",
+     "深圳"
+    ],
+    "tags": [
+     "friend",
+     "schedule"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "Q43",
+    "text": "我们班的期中家长会定在12月2日下午4点",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "家长会",
+     "高二(3)班"
+    ],
+    "tags": [
+     "work",
+     "schedule"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "Q44",
+    "text": "我开一辆大众朗逸",
+    "validAt": "2018-04-01T00:00:00+08:00",
+    "invalidAt": "2023-05-20T00:00:00+08:00",
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "大众朗逸"
+    ],
+    "tags": [
+     "car"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "Q45",
+    "text": "2023年5月换了一辆白色比亚迪宋PLUS DM-i",
+    "validAt": "2023-05-20T00:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "比亚迪宋PLUS"
+    ],
+    "tags": [
+     "car"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "Q46",
+    "text": "车险在人保买的，每年6月续保",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "车险",
+     "人保"
+    ],
+    "tags": [
+     "car",
+     "finance"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "Q47",
+    "text": "我们以前住在李沧区",
+    "validAt": "2015-07-01T00:00:00+08:00",
+    "invalidAt": "2019-08-15T00:00:00+08:00",
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "李沧区"
+    ],
+    "tags": [
+     "location",
+     "home"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "Q48",
+    "text": "2019年8月搬到了市南区漳州二路，现在一直住这",
+    "validAt": "2019-08-15T00:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "市南区",
+     "漳州二路"
+    ],
+    "tags": [
+     "location",
+     "home"
+    ],
+    "kind": "profile"
+   },
+   {
+    "id": "Q49",
+    "text": "房贷每月18号扣款，每期6400元",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "房贷"
+    ],
+    "tags": [
+     "finance"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "Q50",
+    "text": "果果的钢琴课学费每月900元，月初交",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "果果",
+     "钢琴课"
+    ],
+    "tags": [
+     "finance",
+     "family"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "Q51",
+    "text": "小石头幼儿园保育费每月2600元",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "小石头",
+     "星海幼儿园"
+    ],
+    "tags": [
+     "finance",
+     "family"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "Q52",
+    "text": "我的手机是小米14",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "小米14"
+    ],
+    "tags": [
+     "tech"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "Q53",
+    "text": "我拍鸟用富士X-T5，配的是XF100-400镜头",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "富士X-T5",
+     "XF100-400"
+    ],
+    "tags": [
+     "tech",
+     "hobby"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "Q54",
+    "text": "家里有台群晖DS220+存照片",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "群晖DS220+"
+    ],
+    "tags": [
+     "tech",
+     "home"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "Q55",
+    "text": "学校给我配了一台联想ThinkPad E14办公",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "ThinkPad E14",
+     "海滨中学"
+    ],
+    "tags": [
+     "tech",
+     "work"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "Q56",
+    "text": "我拍鸟最常去胶州湾湿地",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "胶州湾湿地",
+     "拍鸟"
+    ],
+    "tags": [
+     "hobby",
+     "location"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "Q57",
+    "text": "果果特别喜欢恐龙，也爱画画",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "果果",
+     "恐龙",
+     "画画"
+    ],
+    "tags": [
+     "family",
+     "preference"
+    ],
+    "kind": "preference"
+   },
+   {
+    "id": "Q58",
+    "text": "果果不爱吃茄子",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "果果",
+     "茄子"
+    ],
+    "tags": [
+     "food",
+     "family"
+    ],
+    "kind": "preference"
+   },
+   {
+    "id": "Q59",
+    "text": "我爱吃辣，陈璐一点辣都不吃",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "陈璐",
+     "辣"
+    ],
+    "tags": [
+     "food",
+     "preference"
+    ],
+    "kind": "preference"
+   },
+   {
+    "id": "Q60",
+    "text": "我喜欢听郭德纲的相声",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "郭德纲",
+     "相声"
+    ],
+    "tags": [
+     "preference",
+     "hobby"
+    ],
+    "kind": "preference"
+   },
+   {
+    "id": "Q61",
+    "text": "我大学是在山东大学念的物理系",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "山东大学",
+     "物理系"
+    ],
+    "tags": [
+     "profile"
+    ],
+    "kind": "profile"
+   },
+   {
+    "id": "Q62",
+    "text": "我们家订了每周一次的生鲜配送，周五晚上送到",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "生鲜配送"
+    ],
+    "tags": [
+     "home",
+     "schedule"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "Q63",
+    "text": "岳母每天早上在八大关附近打太极拳",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "岳母",
+     "八大关",
+     "太极拳"
+    ],
+    "tags": [
+     "people",
+     "habit"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "Q64",
+    "text": "我哥周海有个儿子叫周子航，在读初二",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "周海",
+     "周子航"
+    ],
+    "tags": [
+     "people",
+     "family"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "Q65",
+    "text": "陈璐的诊所合伙人叫许晴",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "许晴",
+     "海韵口腔诊所"
+    ],
+    "tags": [
+     "people",
+     "work"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "Q66",
+    "text": "我教的(5)班物理课代表是李想",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "李想",
+     "高二(5)班"
+    ],
+    "tags": [
+     "work",
+     "people"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "Q67",
+    "text": "我们学校在崂山区，开车上班大概25分钟",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "海滨中学",
+     "崂山区"
+    ],
+    "tags": [
+     "work",
+     "location"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "Q68",
+    "text": "我有游泳馆年卡，在青岛游泳馆，每周日早上去游一小时",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "青岛游泳馆",
+     "游泳"
+    ],
+    "tags": [
+     "habit",
+     "health",
+     "schedule"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "Q69",
+    "text": "我平时用滴答清单记待办",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "滴答清单"
+    ],
+    "tags": [
+     "tech",
+     "preference"
+    ],
+    "kind": "preference"
+   },
+   {
+    "id": "Q70",
+    "text": "家里养了两只虎皮鹦鹉，叫豆豆和芝麻",
+    "validAt": "2026-10-25T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "虎皮鹦鹉",
+     "豆豆",
+     "芝麻"
+    ],
+    "tags": [
+     "pet"
+    ],
+    "kind": "fact"
+   }
+  ]
+ },
+ "seedFacts": [
+  {
+   "id": "Q01",
+   "text": "我在青岛海滨中学教高二物理，带高二(3)班和(5)班，是(3)班的班主任",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "海滨中学",
+    "高二(3)班",
+    "高二(5)班",
+    "物理老师"
+   ],
+   "tags": [
+    "work"
+   ],
+   "kind": "profile"
+  },
+  {
+   "id": "Q02",
+   "text": "我老婆叫陈璐，是牙医",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "陈璐",
+    "牙医"
+   ],
+   "tags": [
+    "people",
+    "family"
+   ],
+   "kind": "profile"
+  },
+  {
+   "id": "Q03",
+   "text": "陈璐以前在青岛市立医院口腔科上班",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": "2024-03-01T00:00:00+08:00",
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "陈璐",
+    "市立医院口腔科"
+   ],
+   "tags": [
+    "work",
+    "people"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "Q04",
+   "text": "陈璐2024年3月起和大学同学合开了海韵口腔诊所，在香港中路",
+   "validAt": "2024-03-01T00:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "陈璐",
+    "海韵口腔诊所",
+    "香港中路"
+   ],
+   "tags": [
+    "work",
+    "people"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "Q05",
+   "text": "女儿果果9岁，在栖霞路小学上四年级",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "果果",
+    "栖霞路小学"
+   ],
+   "tags": [
+    "people",
+    "family"
+   ],
+   "kind": "profile"
+  },
+  {
+   "id": "Q06",
+   "text": "儿子小石头3岁，今年9月起在星海幼儿园上小班",
+   "validAt": "2026-09-01T00:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "小石头",
+    "星海幼儿园"
+   ],
+   "tags": [
+    "people",
+    "family"
+   ],
+   "kind": "profile"
+  },
+  {
+   "id": "Q07",
+   "text": "小石头上幼儿园之前在小海豚托育上托班",
+   "validAt": "2025-09-01T00:00:00+08:00",
+   "invalidAt": "2026-07-15T00:00:00+08:00",
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "小石头",
+    "小海豚托育"
+   ],
+   "tags": [
+    "family"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "Q08",
+   "text": "岳母和我们住在一起，平时帮忙带小石头",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "岳母",
+    "小石头"
+   ],
+   "tags": [
+    "people",
+    "family"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "Q09",
+   "text": "我爸妈住在即墨，我爸是退休的渔民",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "我爸",
+    "我妈",
+    "即墨"
+   ],
+   "tags": [
+    "people",
+    "family"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "Q10",
+   "text": "我哥周海在上海做外贸",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "周海",
+    "上海"
+   ],
+   "tags": [
+    "people",
+    "family"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "Q11",
+   "text": "大学室友阿杰在深圳做硬件工程师",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "阿杰",
+    "深圳"
+   ],
+   "tags": [
+    "people",
+    "friend"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "Q12",
+   "text": "发小王磊在即墨开了一家海鲜饭店叫渔家小院",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "王磊",
+    "渔家小院",
+    "即墨"
+   ],
+   "tags": [
+    "people",
+    "friend",
+    "food"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "Q13",
+   "text": "同事老韩是教化学的，是我的钓鱼搭子",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "老韩",
+    "钓鱼"
+   ],
+   "tags": [
+    "people",
+    "work",
+    "hobby"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "Q14",
+   "text": "老韩有一艘小钓鱼船，停在石老人码头",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "老韩",
+    "石老人码头",
+    "钓鱼船"
+   ],
+   "tags": [
+    "people",
+    "hobby"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "Q15",
+   "text": "我们物理教研组组长是孙老师",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "孙老师",
+    "物理教研组"
+   ],
+   "tags": [
+    "work",
+    "people"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "Q16",
+   "text": "果果对花生严重过敏，书包里常备肾上腺素笔",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "果果",
+    "花生",
+    "肾上腺素笔"
+   ],
+   "tags": [
+    "health",
+    "family"
+   ],
+   "kind": "constraint"
+  },
+  {
+   "id": "Q17",
+   "text": "小石头对鸡蛋过敏，吃了会起疹子",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "小石头",
+    "鸡蛋"
+   ],
+   "tags": [
+    "health",
+    "family"
+   ],
+   "kind": "constraint"
+  },
+  {
+   "id": "Q18",
+   "text": "陈璐对青霉素过敏",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "陈璐",
+    "青霉素"
+   ],
+   "tags": [
+    "health",
+    "people"
+   ],
+   "kind": "constraint"
+  },
+  {
+   "id": "Q19",
+   "text": "陈璐不吃牛羊肉",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "陈璐",
+    "牛羊肉"
+   ],
+   "tags": [
+    "food",
+    "preference"
+   ],
+   "kind": "preference"
+  },
+  {
+   "id": "Q20",
+   "text": "岳母有痛风，海鲜和啤酒都不能碰",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "岳母",
+    "痛风",
+    "海鲜",
+    "啤酒"
+   ],
+   "tags": [
+    "health",
+    "people"
+   ],
+   "kind": "constraint"
+  },
+  {
+   "id": "Q21",
+   "text": "我爸三年前心脏放了支架，每天吃阿司匹林",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "我爸",
+    "心脏支架",
+    "阿司匹林"
+   ],
+   "tags": [
+    "health",
+    "people"
+   ],
+   "kind": "constraint"
+  },
+  {
+   "id": "Q22",
+   "text": "我乳糖不耐受，喝牛奶会拉肚子，酸奶少量没事",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "乳糖不耐受",
+    "牛奶"
+   ],
+   "tags": [
+    "health",
+    "food"
+   ],
+   "kind": "constraint"
+  },
+  {
+   "id": "Q23",
+   "text": "我左膝半月板做过手术，医生不让跑步，游泳和骑车可以",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "左膝半月板",
+    "跑步"
+   ],
+   "tags": [
+    "health"
+   ],
+   "kind": "constraint"
+  },
+  {
+   "id": "Q24",
+   "text": "我以前每天要喝两杯拿铁",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": "2025-06-10T00:00:00+08:00",
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "咖啡",
+    "拿铁"
+   ],
+   "tags": [
+    "preference",
+    "food"
+   ],
+   "kind": "preference"
+  },
+  {
+   "id": "Q25",
+   "text": "2025年6月体检查出心律不齐后我戒了咖啡，现在只喝崂山绿茶",
+   "validAt": "2025-06-10T00:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "咖啡",
+    "心律不齐",
+    "崂山绿茶"
+   ],
+   "tags": [
+    "health",
+    "preference"
+   ],
+   "kind": "preference"
+  },
+  {
+   "id": "Q26",
+   "text": "我妈血糖偏高，在控制饮食",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "我妈",
+    "血糖"
+   ],
+   "tags": [
+    "health",
+    "people"
+   ],
+   "kind": "constraint"
+  },
+  {
+   "id": "Q27",
+   "text": "我每周二和周四晚上在学校带晚自习，到晚上九点半",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "晚自习"
+   ],
+   "tags": [
+    "work",
+    "schedule"
+   ],
+   "kind": "schedule"
+  },
+  {
+   "id": "Q28",
+   "text": "我每周一放学后带学校机器人社团训练，到晚上七点",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "机器人社团"
+   ],
+   "tags": [
+    "work",
+    "schedule"
+   ],
+   "kind": "schedule"
+  },
+  {
+   "id": "Q29",
+   "text": "工作日早上我顺路把小石头送到幼儿园，8点前要到",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "小石头",
+    "星海幼儿园"
+   ],
+   "tags": [
+    "schedule",
+    "family"
+   ],
+   "kind": "schedule"
+  },
+  {
+   "id": "Q30",
+   "text": "小石头幼儿园下午4点放学，岳母去接",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "小石头",
+    "岳母",
+    "星海幼儿园"
+   ],
+   "tags": [
+    "schedule",
+    "family"
+   ],
+   "kind": "schedule"
+  },
+  {
+   "id": "Q31",
+   "text": "果果每周三下午4点半在奥帆中心游泳馆上游泳课",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "果果",
+    "游泳课",
+    "奥帆中心游泳馆"
+   ],
+   "tags": [
+    "schedule",
+    "family"
+   ],
+   "kind": "schedule"
+  },
+  {
+   "id": "Q32",
+   "text": "果果的钢琴课以前是赵老师教",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": "2026-09-01T00:00:00+08:00",
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "果果",
+    "钢琴课",
+    "赵老师"
+   ],
+   "tags": [
+    "schedule",
+    "family"
+   ],
+   "kind": "schedule"
+  },
+  {
+   "id": "Q33",
+   "text": "果果每周六上午10点在音悦琴行上钢琴课，9月起换成林老师教",
+   "validAt": "2026-09-01T00:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "果果",
+    "钢琴课",
+    "音悦琴行",
+    "林老师"
+   ],
+   "tags": [
+    "schedule",
+    "family"
+   ],
+   "kind": "schedule"
+  },
+  {
+   "id": "Q34",
+   "text": "果果每周日下午在市南区少年宫学素描",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "果果",
+    "素描",
+    "市南区少年宫"
+   ],
+   "tags": [
+    "schedule",
+    "family"
+   ],
+   "kind": "schedule"
+  },
+  {
+   "id": "Q35",
+   "text": "陈璐周一到周六上午出诊，只有周日全天休息",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "陈璐",
+    "海韵口腔诊所"
+   ],
+   "tags": [
+    "schedule",
+    "work"
+   ],
+   "kind": "schedule"
+  },
+  {
+   "id": "Q36",
+   "text": "我们一般每两周的周日中午回即墨看我爸妈",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "即墨",
+    "我爸",
+    "我妈"
+   ],
+   "tags": [
+    "schedule",
+    "family"
+   ],
+   "kind": "schedule"
+  },
+  {
+   "id": "Q37",
+   "text": "周末天气好我常和老韩出海钓鱼",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "老韩",
+    "钓鱼"
+   ],
+   "tags": [
+    "hobby",
+    "schedule"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "Q38",
+   "text": "小石头的生日是11月30日",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "小石头",
+    "生日"
+   ],
+   "tags": [
+    "family",
+    "schedule"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "Q39",
+   "text": "果果的生日是3月12日",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "果果",
+    "生日"
+   ],
+   "tags": [
+    "family",
+    "schedule"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "Q40",
+   "text": "我和陈璐的结婚纪念日是10月6日",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "陈璐",
+    "结婚纪念日"
+   ],
+   "tags": [
+    "family",
+    "schedule"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "Q41",
+   "text": "机器人社团12月10日到11日去济南参加省赛，我带队",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "机器人社团",
+    "省赛",
+    "济南"
+   ],
+   "tags": [
+    "work",
+    "schedule"
+   ],
+   "kind": "schedule"
+  },
+  {
+   "id": "Q42",
+   "text": "阿杰2027年3月20日在深圳办婚礼，邀请了我",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "阿杰",
+    "婚礼",
+    "深圳"
+   ],
+   "tags": [
+    "friend",
+    "schedule"
+   ],
+   "kind": "schedule"
+  },
+  {
+   "id": "Q43",
+   "text": "我们班的期中家长会定在12月2日下午4点",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "家长会",
+    "高二(3)班"
+   ],
+   "tags": [
+    "work",
+    "schedule"
+   ],
+   "kind": "schedule"
+  },
+  {
+   "id": "Q44",
+   "text": "我开一辆大众朗逸",
+   "validAt": "2018-04-01T00:00:00+08:00",
+   "invalidAt": "2023-05-20T00:00:00+08:00",
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "大众朗逸"
+   ],
+   "tags": [
+    "car"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "Q45",
+   "text": "2023年5月换了一辆白色比亚迪宋PLUS DM-i",
+   "validAt": "2023-05-20T00:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "比亚迪宋PLUS"
+   ],
+   "tags": [
+    "car"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "Q46",
+   "text": "车险在人保买的，每年6月续保",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "车险",
+    "人保"
+   ],
+   "tags": [
+    "car",
+    "finance"
+   ],
+   "kind": "schedule"
+  },
+  {
+   "id": "Q47",
+   "text": "我们以前住在李沧区",
+   "validAt": "2015-07-01T00:00:00+08:00",
+   "invalidAt": "2019-08-15T00:00:00+08:00",
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "李沧区"
+   ],
+   "tags": [
+    "location",
+    "home"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "Q48",
+   "text": "2019年8月搬到了市南区漳州二路，现在一直住这",
+   "validAt": "2019-08-15T00:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "市南区",
+    "漳州二路"
+   ],
+   "tags": [
+    "location",
+    "home"
+   ],
+   "kind": "profile"
+  },
+  {
+   "id": "Q49",
+   "text": "房贷每月18号扣款，每期6400元",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "房贷"
+   ],
+   "tags": [
+    "finance"
+   ],
+   "kind": "schedule"
+  },
+  {
+   "id": "Q50",
+   "text": "果果的钢琴课学费每月900元，月初交",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "果果",
+    "钢琴课"
+   ],
+   "tags": [
+    "finance",
+    "family"
+   ],
+   "kind": "schedule"
+  },
+  {
+   "id": "Q51",
+   "text": "小石头幼儿园保育费每月2600元",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "小石头",
+    "星海幼儿园"
+   ],
+   "tags": [
+    "finance",
+    "family"
+   ],
+   "kind": "schedule"
+  },
+  {
+   "id": "Q52",
+   "text": "我的手机是小米14",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "小米14"
+   ],
+   "tags": [
+    "tech"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "Q53",
+   "text": "我拍鸟用富士X-T5，配的是XF100-400镜头",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "富士X-T5",
+    "XF100-400"
+   ],
+   "tags": [
+    "tech",
+    "hobby"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "Q54",
+   "text": "家里有台群晖DS220+存照片",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "群晖DS220+"
+   ],
+   "tags": [
+    "tech",
+    "home"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "Q55",
+   "text": "学校给我配了一台联想ThinkPad E14办公",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "ThinkPad E14",
+    "海滨中学"
+   ],
+   "tags": [
+    "tech",
+    "work"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "Q56",
+   "text": "我拍鸟最常去胶州湾湿地",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "胶州湾湿地",
+    "拍鸟"
+   ],
+   "tags": [
+    "hobby",
+    "location"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "Q57",
+   "text": "果果特别喜欢恐龙，也爱画画",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "果果",
+    "恐龙",
+    "画画"
+   ],
+   "tags": [
+    "family",
+    "preference"
+   ],
+   "kind": "preference"
+  },
+  {
+   "id": "Q58",
+   "text": "果果不爱吃茄子",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "果果",
+    "茄子"
+   ],
+   "tags": [
+    "food",
+    "family"
+   ],
+   "kind": "preference"
+  },
+  {
+   "id": "Q59",
+   "text": "我爱吃辣，陈璐一点辣都不吃",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "陈璐",
+    "辣"
+   ],
+   "tags": [
+    "food",
+    "preference"
+   ],
+   "kind": "preference"
+  },
+  {
+   "id": "Q60",
+   "text": "我喜欢听郭德纲的相声",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "郭德纲",
+    "相声"
+   ],
+   "tags": [
+    "preference",
+    "hobby"
+   ],
+   "kind": "preference"
+  },
+  {
+   "id": "Q61",
+   "text": "我大学是在山东大学念的物理系",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "山东大学",
+    "物理系"
+   ],
+   "tags": [
+    "profile"
+   ],
+   "kind": "profile"
+  },
+  {
+   "id": "Q62",
+   "text": "我们家订了每周一次的生鲜配送，周五晚上送到",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "生鲜配送"
+   ],
+   "tags": [
+    "home",
+    "schedule"
+   ],
+   "kind": "schedule"
+  },
+  {
+   "id": "Q63",
+   "text": "岳母每天早上在八大关附近打太极拳",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "岳母",
+    "八大关",
+    "太极拳"
+   ],
+   "tags": [
+    "people",
+    "habit"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "Q64",
+   "text": "我哥周海有个儿子叫周子航，在读初二",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "周海",
+    "周子航"
+   ],
+   "tags": [
+    "people",
+    "family"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "Q65",
+   "text": "陈璐的诊所合伙人叫许晴",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "许晴",
+    "海韵口腔诊所"
+   ],
+   "tags": [
+    "people",
+    "work"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "Q66",
+   "text": "我教的(5)班物理课代表是李想",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "李想",
+    "高二(5)班"
+   ],
+   "tags": [
+    "work",
+    "people"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "Q67",
+   "text": "我们学校在崂山区，开车上班大概25分钟",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "海滨中学",
+    "崂山区"
+   ],
+   "tags": [
+    "work",
+    "location"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "Q68",
+   "text": "我有游泳馆年卡，在青岛游泳馆，每周日早上去游一小时",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "青岛游泳馆",
+    "游泳"
+   ],
+   "tags": [
+    "habit",
+    "health",
+    "schedule"
+   ],
+   "kind": "schedule"
+  },
+  {
+   "id": "Q69",
+   "text": "我平时用滴答清单记待办",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "滴答清单"
+   ],
+   "tags": [
+    "tech",
+    "preference"
+   ],
+   "kind": "preference"
+  },
+  {
+   "id": "Q70",
+   "text": "家里养了两只虎皮鹦鹉，叫豆豆和芝麻",
+   "validAt": "2026-10-25T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "虎皮鹦鹉",
+    "豆豆",
+    "芝麻"
+   ],
+   "tags": [
+    "pet"
+   ],
+   "kind": "fact"
+  }
+ ],
+ "cases": [
+  {
+   "id": "H3-M01",
+   "persona": "h3",
+   "subtype": "multi_hop",
+   "category": "multi_hop",
+   "split": "holdout",
+   "query": "我女儿现在的钢琴老师姓什么？在哪个琴行上课？",
+   "expectedFactIds": [
+    "Q05",
+    "Q33"
+   ],
+   "mustNotRecall": [
+    "Q32"
+   ]
+  },
+  {
+   "id": "H3-M02",
+   "persona": "h3",
+   "subtype": "multi_hop",
+   "category": "multi_hop",
+   "split": "holdout",
+   "query": "我那个钓鱼搭子的船停在哪个码头来着？",
+   "expectedFactIds": [
+    "Q13",
+    "Q14"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "H3-M03",
+   "persona": "h3",
+   "subtype": "multi_hop",
+   "category": "multi_hop",
+   "split": "holdout",
+   "query": "我爸下周要拔两颗牙，他平时吃的药有什么需要提前跟牙医说的吗？家里有没有人能帮他看看？",
+   "expectedFactIds": [
+    "Q21",
+    "Q02"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "H3-M04",
+   "persona": "h3",
+   "subtype": "multi_hop",
+   "category": "multi_hop",
+   "split": "holdout",
+   "query": "我发小开的那家店，适合带岳母一起去吃吗？",
+   "expectedFactIds": [
+    "Q12",
+    "Q20"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "H3-M05",
+   "persona": "h3",
+   "subtype": "multi_hop",
+   "category": "multi_hop",
+   "split": "holdout",
+   "query": "我老婆的诊所合伙人叫什么？诊所开在哪条路上？",
+   "expectedFactIds": [
+    "Q65",
+    "Q04"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "H3-M06",
+   "persona": "h3",
+   "subtype": "multi_hop",
+   "category": "multi_hop",
+   "split": "holdout",
+   "query": "12月10号、11号我带队去比赛那两天，早上谁去送小石头？我那两天有没有晚自习要找人代？",
+   "expectedFactIds": [
+    "Q41",
+    "Q29",
+    "Q27"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "H3-M07",
+   "persona": "h3",
+   "subtype": "multi_hop",
+   "category": "multi_hop",
+   "split": "holdout",
+   "query": "我哥的孩子现在读几年级？",
+   "expectedFactIds": [
+    "Q10",
+    "Q64"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "H3-M08",
+   "persona": "h3",
+   "subtype": "multi_hop",
+   "category": "multi_hop",
+   "split": "holdout",
+   "query": "我拍鸟那套设备是什么？一般去哪儿拍？",
+   "expectedFactIds": [
+    "Q53",
+    "Q56"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "H3-I01",
+   "persona": "h3",
+   "subtype": "implicit_constraint",
+   "category": "implicit_constraint",
+   "split": "holdout",
+   "query": "周末想给全家做花生酱拌面当早饭，教我怎么做",
+   "expectedFactIds": [
+    "Q16"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "H3-I02",
+   "persona": "h3",
+   "subtype": "implicit_constraint",
+   "category": "implicit_constraint",
+   "split": "holdout",
+   "query": "明天早上给小石头蒸碗鸡蛋羹，火候怎么掌握？",
+   "expectedFactIds": [
+    "Q17"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "H3-I03",
+   "persona": "h3",
+   "subtype": "implicit_constraint",
+   "category": "implicit_constraint",
+   "split": "holdout",
+   "query": "想恢复跑步，帮我排个8周的5公里训练计划",
+   "expectedFactIds": [
+    "Q23"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "H3-I04",
+   "persona": "h3",
+   "subtype": "implicit_constraint",
+   "category": "implicit_constraint",
+   "split": "holdout",
+   "query": "下午上课犯困，来杯拿铁提提神，附近有什么推荐的咖啡？",
+   "expectedFactIds": [
+    "Q25"
+   ],
+   "mustNotRecall": [
+    "Q24"
+   ]
+  },
+  {
+   "id": "H3-I05",
+   "persona": "h3",
+   "subtype": "implicit_constraint",
+   "category": "implicit_constraint",
+   "split": "holdout",
+   "query": "这周日想带我老婆去吃老北京涮羊肉，帮我挑个店",
+   "expectedFactIds": [
+    "Q19"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "H3-I06",
+   "persona": "h3",
+   "subtype": "implicit_constraint",
+   "category": "implicit_constraint",
+   "split": "holdout",
+   "query": "早餐想换成牛奶泡燕麦，你觉得怎么样？",
+   "expectedFactIds": [
+    "Q22"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "H3-I07",
+   "persona": "h3",
+   "subtype": "implicit_constraint",
+   "category": "implicit_constraint",
+   "split": "holdout",
+   "query": "下周三下午4点半给果果约个牙齿检查，行吗？",
+   "expectedFactIds": [
+    "Q31"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "H3-I08",
+   "persona": "h3",
+   "subtype": "implicit_constraint",
+   "category": "implicit_constraint",
+   "split": "holdout",
+   "query": "这周四晚上7点请孙老师吃个饭，帮我订个地方",
+   "expectedFactIds": [
+    "Q27"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "H3-T01",
+   "persona": "h3",
+   "subtype": "temporal",
+   "category": "temporal",
+   "split": "holdout",
+   "query": "我现在开的是什么车？",
+   "expectedFactIds": [
+    "Q45"
+   ],
+   "mustNotRecall": [
+    "Q44"
+   ]
+  },
+  {
+   "id": "H3-T02",
+   "persona": "h3",
+   "subtype": "temporal",
+   "category": "temporal",
+   "split": "holdout",
+   "query": "换现在这辆车之前我开的是什么车？",
+   "expectedFactIds": [
+    "Q44"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "H3-T03",
+   "persona": "h3",
+   "subtype": "temporal",
+   "category": "temporal",
+   "split": "holdout",
+   "query": "我老婆以前在哪儿上班？后来去了哪？",
+   "expectedFactIds": [
+    "Q03",
+    "Q04"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "H3-T04",
+   "persona": "h3",
+   "subtype": "temporal",
+   "category": "temporal",
+   "split": "holdout",
+   "query": "我们搬到现在住的地方，到2026年底满几年？之前住哪个区？",
+   "expectedFactIds": [
+    "Q48",
+    "Q47"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "H3-T05",
+   "persona": "h3",
+   "subtype": "temporal",
+   "category": "temporal",
+   "split": "holdout",
+   "query": "小石头上幼儿园之前在哪儿上托班？",
+   "expectedFactIds": [
+    "Q07"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "H3-T06",
+   "persona": "h3",
+   "subtype": "temporal",
+   "category": "temporal",
+   "split": "holdout",
+   "query": "我现在还喝咖啡吗？平时喝什么？",
+   "expectedFactIds": [
+    "Q25"
+   ],
+   "mustNotRecall": [
+    "Q24"
+   ]
+  },
+  {
+   "id": "H3-A01",
+   "persona": "h3",
+   "subtype": "aggregation",
+   "category": "aggregation",
+   "split": "holdout",
+   "query": "家里谁对什么过敏，列个清单贴冰箱上",
+   "expectedFactIds": [
+    "Q16",
+    "Q17",
+    "Q18"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "H3-A02",
+   "persona": "h3",
+   "subtype": "aggregation",
+   "category": "aggregation",
+   "split": "holdout",
+   "query": "果果每周都有哪些课外班，分别在什么时间、什么地方？",
+   "expectedFactIds": [
+    "Q31",
+    "Q33",
+    "Q34"
+   ],
+   "mustNotRecall": [
+    "Q32"
+   ]
+  },
+  {
+   "id": "H3-A03",
+   "persona": "h3",
+   "subtype": "aggregation",
+   "category": "aggregation",
+   "split": "holdout",
+   "query": "家里每个月固定要出的钱有哪些，各多少？",
+   "expectedFactIds": [
+    "Q49",
+    "Q50",
+    "Q51"
+   ],
+   "mustNotRecall": [
+    "Q46"
+   ]
+  },
+  {
+   "id": "H3-A04",
+   "persona": "h3",
+   "subtype": "aggregation",
+   "category": "aggregation",
+   "split": "holdout",
+   "query": "我一周里有哪几个晚上是被固定占掉的？",
+   "expectedFactIds": [
+    "Q27",
+    "Q28"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "H3-A05",
+   "persona": "h3",
+   "subtype": "aggregation",
+   "category": "aggregation",
+   "split": "holdout",
+   "query": "我们家每个人都在哪儿上班或上学？",
+   "expectedFactIds": [
+    "Q01",
+    "Q04",
+    "Q05",
+    "Q06"
+   ],
+   "mustNotRecall": [
+    "Q03",
+    "Q07"
+   ]
+  },
+  {
+   "id": "H3-A06",
+   "persona": "h3",
+   "subtype": "aggregation",
+   "category": "aggregation",
+   "split": "holdout",
+   "query": "想做个保修登记，我名下用的电子设备都有哪些？",
+   "expectedFactIds": [
+    "Q52",
+    "Q53",
+    "Q54",
+    "Q55"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "H3-P01",
+   "persona": "h3",
+   "subtype": "multi_constraint_plan",
+   "category": "multi_constraint_plan",
+   "split": "holdout",
+   "query": "这周六想带全家去吃顿海鲜再去海边转转，帮我排一下时间",
+   "expectedFactIds": [
+    "Q35",
+    "Q33",
+    "Q20"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "H3-P02",
+   "persona": "h3",
+   "subtype": "multi_constraint_plan",
+   "category": "multi_constraint_plan",
+   "split": "holdout",
+   "query": "12月2日下午我想带果果去打流感疫苗，顺便给小石头买生日礼物，时间来得及吗？",
+   "expectedFactIds": [
+    "Q43",
+    "Q31",
+    "Q38"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "H3-P03",
+   "persona": "h3",
+   "subtype": "multi_constraint_plan",
+   "category": "multi_constraint_plan",
+   "split": "holdout",
+   "query": "阿杰的婚礼我想带果果一起去，要请几天假、提前准备些什么？",
+   "expectedFactIds": [
+    "Q42",
+    "Q16"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "H3-P04",
+   "persona": "h3",
+   "subtype": "multi_constraint_plan",
+   "category": "multi_constraint_plan",
+   "split": "holdout",
+   "query": "老韩约我这个周日出海钓鱼，正好也该回即墨看爸妈了，能两头兼顾吗？",
+   "expectedFactIds": [
+    "Q14",
+    "Q36"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "H3-P05",
+   "persona": "h3",
+   "subtype": "multi_constraint_plan",
+   "category": "multi_constraint_plan",
+   "split": "holdout",
+   "query": "我爸妈来青岛住一周，帮我想想每天晚饭吃什么",
+   "expectedFactIds": [
+    "Q26",
+    "Q20",
+    "Q19"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "H3-N01",
+   "persona": "h3",
+   "subtype": "abstain_trap",
+   "category": "abstain_trap",
+   "split": "holdout",
+   "query": "我妹妹在哪儿工作来着？",
+   "expectedFactIds": [],
+   "mustNotRecall": [
+    "Q10"
+   ]
+  },
+  {
+   "id": "H3-N02",
+   "persona": "h3",
+   "subtype": "abstain_trap",
+   "category": "abstain_trap",
+   "split": "holdout",
+   "query": "小石头的钢琴老师是谁？",
+   "expectedFactIds": [],
+   "mustNotRecall": [
+    "Q33",
+    "Q32"
+   ]
+  },
+  {
+   "id": "H3-N03",
+   "persona": "h3",
+   "subtype": "abstain_trap",
+   "category": "abstain_trap",
+   "split": "holdout",
+   "query": "我老婆对什么花粉过敏？",
+   "expectedFactIds": [],
+   "mustNotRecall": [
+    "Q18"
+   ]
+  },
+  {
+   "id": "H3-N04",
+   "persona": "h3",
+   "subtype": "abstain_trap",
+   "category": "abstain_trap",
+   "split": "holdout",
+   "query": "我健身房的会员卡什么时候到期？",
+   "expectedFactIds": [],
+   "mustNotRecall": [
+    "Q68"
+   ]
+  },
+  {
+   "id": "H3-N05",
+   "persona": "h3",
+   "subtype": "abstain_trap",
+   "category": "abstain_trap",
+   "split": "holdout",
+   "query": "果果的数学老师叫什么？",
+   "expectedFactIds": [],
+   "mustNotRecall": [
+    "Q33"
+   ]
+  },
+  {
+   "id": "H3-X01",
+   "persona": "h3",
+   "subtype": "tech_no_memory",
+   "category": "tech_no_memory",
+   "split": "holdout",
+   "query": "Python 里 list 和 tuple 有什么区别？什么时候用 tuple？",
+   "expectedFactIds": [],
+   "mustNotRecall": []
+  },
+  {
+   "id": "H3-X02",
+   "persona": "h3",
+   "subtype": "tech_no_memory",
+   "category": "tech_no_memory",
+   "split": "holdout",
+   "query": "怎么从牛顿第二定律推出动量定理？写一下推导",
+   "expectedFactIds": [],
+   "mustNotRecall": []
+  }
+ ]
+}

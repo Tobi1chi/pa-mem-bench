@@ -1,0 +1,28 @@
+reference          Jtune   81.3 Jcheck   81.5 | 500: rec 35/49 deep 45/49 abst 6/8 dis 0.49 | 5000: rec 41/49 deep 41/49 abst 7/8 dis 0.77 | rr misses 0
+raw                Jtune   81.1 Jcheck   86.3 | 500: rec 34/49 deep 40/49 abst 6/8 dis 0.12 | 5000: rec 40/49 deep 40/49 abst 7/8 dis 0.51 | rr misses 0
+a×0.5 dx-3         Jtune   78.1 Jcheck   81.9 | 500: rec 35/49 deep 45/49 abst 6/8 dis 0.42 | 5000: rec 41/49 deep 41/49 abst 7/8 dis 0.98 | rr misses 0
+a×0.5 dx-1.5       Jtune   80.2 Jcheck   82.3 | 500: rec 35/49 deep 45/49 abst 6/8 dis 0.38 | 5000: rec 41/49 deep 41/49 abst 7/8 dis 0.89 | rr misses 0
+a×0.5 dx+0         Jtune   80.9 Jcheck   83.7 | 500: rec 34/49 deep 45/49 abst 6/8 dis 0.33 | 5000: rec 41/49 deep 41/49 abst 7/8 dis 0.79 | rr misses 0
+a×0.5 dx+1.5       Jtune     83 Jcheck   84.7 | 500: rec 34/49 deep 45/49 abst 6/8 dis 0.28 | 5000: rec 41/49 deep 41/49 abst 7/8 dis 0.68 | rr misses 0
+a×0.5 dx+3         Jtune     84 Jcheck   84.7 | 500: rec 34/49 deep 45/49 abst 6/8 dis 0.28 | 5000: rec 41/49 deep 41/49 abst 7/8 dis 0.63 | rr misses 0
+a×0.75 dx-3        Jtune   80.2 Jcheck   82.9 | 500: rec 35/49 deep 45/49 abst 6/8 dis 0.42 | 5000: rec 41/49 deep 41/49 abst 7/8 dis 0.83 | rr misses 0
+a×0.75 dx-1.5      Jtune   81.2 Jcheck   83.6 | 500: rec 35/49 deep 45/49 abst 6/8 dis 0.33 | 5000: rec 41/49 deep 41/49 abst 7/8 dis 0.83 | rr misses 0
+a×0.75 dx+0        Jtune   81.9 Jcheck     85 | 500: rec 34/49 deep 45/49 abst 6/8 dis 0.28 | 5000: rec 41/49 deep 41/49 abst 7/8 dis 0.72 | rr misses 0
+a×0.75 dx+1.5      Jtune   83.7 Jcheck   86.1 | 500: rec 34/49 deep 45/49 abst 6/8 dis 0.25 | 5000: rec 41/49 deep 41/49 abst 7/8 dis 0.61 | rr misses 0
+a×0.75 dx+3        Jtune   84.4 Jcheck   86.1 | 500: rec 34/49 deep 45/49 abst 6/8 dis 0.23 | 5000: rec 41/49 deep 41/49 abst 7/8 dis 0.6 | rr misses 0
+a×1 dx-3           Jtune   81.9 Jcheck   82.6 | 500: rec 35/49 deep 45/49 abst 6/8 dis 0.43 | 5000: rec 41/49 deep 42/49 abst 7/8 dis 0.79 | rr misses 0
+a×1 dx-1.5         Jtune   83.7 Jcheck   84.4 | 500: rec 35/49 deep 45/49 abst 6/8 dis 0.33 | 5000: rec 41/49 deep 42/49 abst 7/8 dis 0.72 | rr misses 0
+a×1 dx+0 (fit)     Jtune   84.3 Jcheck     85 | 500: rec 34/49 deep 45/49 abst 6/8 dis 0.25 | 5000: rec 41/49 deep 42/49 abst 7/8 dis 0.69 | rr misses 0
+a×1 dx+1.5         Jtune   84.3 Jcheck   86.5 | 500: rec 34/49 deep 45/49 abst 6/8 dis 0.25 | 5000: rec 41/49 deep 42/49 abst 7/8 dis 0.61 | rr misses 0
+a×1 dx+3           Jtune   85.7 Jcheck   86.9 | 500: rec 34/49 deep 45/49 abst 6/8 dis 0.23 | 5000: rec 41/49 deep 42/49 abst 7/8 dis 0.54 | rr misses 0
+a×1.5 dx-3         Jtune   80.5 Jcheck   81.5 | 500: rec 35/49 deep 45/49 abst 6/8 dis 0.49 | 5000: rec 41/49 deep 42/49 abst 7/8 dis 0.86 | rr misses 0
+a×1.5 dx-1.5       Jtune   82.9 Jcheck   83.3 | 500: rec 35/49 deep 45/49 abst 6/8 dis 0.38 | 5000: rec 41/49 deep 42/49 abst 7/8 dis 0.76 | rr misses 0
+a×1.5 dx+0         Jtune   84.3 Jcheck   85.4 | 500: rec 34/49 deep 45/49 abst 6/8 dis 0.23 | 5000: rec 41/49 deep 42/49 abst 7/8 dis 0.69 | rr misses 0
+a×1.5 dx+1.5       Jtune   83.3 Jcheck   86.1 | 500: rec 34/49 deep 44/49 abst 6/8 dis 0.25 | 5000: rec 41/49 deep 42/49 abst 7/8 dis 0.63 | rr misses 0
+a×1.5 dx+3         Jtune   85.4 Jcheck   86.9 | 500: rec 34/49 deep 44/49 abst 6/8 dis 0.21 | 5000: rec 41/49 deep 42/49 abst 7/8 dis 0.53 | rr misses 0
+a×2 dx-3           Jtune   80.2 Jcheck   79.7 | 500: rec 35/49 deep 45/49 abst 6/8 dis 0.56 | 5000: rec 41/49 deep 42/49 abst 7/8 dis 0.9 | rr misses 0
+a×2 dx-1.5         Jtune   82.2 Jcheck   82.5 | 500: rec 35/49 deep 45/49 abst 6/8 dis 0.46 | 5000: rec 41/49 deep 42/49 abst 7/8 dis 0.76 | rr misses 0
+a×2 dx+0           Jtune   82.6 Jcheck   85.4 | 500: rec 34/49 deep 45/49 abst 6/8 dis 0.3 | 5000: rec 41/49 deep 42/49 abst 7/8 dis 0.7 | rr misses 0
+a×2 dx+1.5         Jtune   83.3 Jcheck   86.1 | 500: rec 34/49 deep 44/49 abst 6/8 dis 0.25 | 5000: rec 41/49 deep 42/49 abst 7/8 dis 0.63 | rr misses 0
+a×2 dx+3           Jtune   85.1 Jcheck   86.9 | 500: rec 34/49 deep 44/49 abst 6/8 dis 0.21 | 5000: rec 41/49 deep 42/49 abst 7/8 dis 0.54 | rr misses 0
+best by tune half: {"model":"qwen3-reranker:4b-q8_0","a":0.122,"b":0.4151,"note":"rerank-calib on stress-data (tune half), a×1 dx+3: Jtune 85.7, Jcheck 86.9"}

@@ -1,0 +1,3825 @@
+{
+ "description": "Cross-plugin comparison set (hold-out only).",
+ "personas": {
+  "h1": [
+   {
+    "id": "H01",
+    "text": "我乳糖不耐受，喝奶茶咖啡都要换成燕麦奶",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "乳糖不耐受",
+     "燕麦奶",
+     "饮食偏好"
+    ],
+    "tags": [
+     "preference",
+     "food",
+     "health"
+    ],
+    "kind": "constraint"
+   },
+   {
+    "id": "H02",
+    "text": "我不吃内脏，毛肚鸭肠黄喉都不碰",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "内脏",
+     "毛肚",
+     "鸭肠",
+     "饮食偏好"
+    ],
+    "tags": [
+     "preference",
+     "food"
+    ],
+    "kind": "preference"
+   },
+   {
+    "id": "H03",
+    "text": "我现在住在成都高新区天府三街附近",
+    "validAt": "2026-09-01T10:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "成都",
+     "高新区",
+     "天府三街",
+     "住址"
+    ],
+    "tags": [
+     "location"
+    ],
+    "kind": "profile"
+   },
+   {
+    "id": "H04",
+    "text": "我之前住在重庆渝中区解放碑附近",
+    "validAt": "2025-03-01T10:00:00+08:00",
+    "invalidAt": "2026-09-01T10:00:00+08:00",
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "重庆",
+     "渝中区",
+     "解放碑",
+     "住址"
+    ],
+    "tags": [
+     "location"
+    ],
+    "kind": "profile"
+   },
+   {
+    "id": "H05",
+    "text": "我在一家游戏公司做 Unity 客户端主程",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "游戏公司",
+     "Unity",
+     "工作"
+    ],
+    "tags": [
+     "work"
+    ],
+    "kind": "profile"
+   },
+   {
+    "id": "H06",
+    "text": "女朋友叫小雨，在川大华西医院当护士，经常上夜班",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "小雨",
+     "女朋友",
+     "华西医院",
+     "护士"
+    ],
+    "tags": [
+     "people"
+    ],
+    "kind": "profile"
+   },
+   {
+    "id": "H07",
+    "text": "小雨的生日是3月14号",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "小雨",
+     "生日"
+    ],
+    "tags": [
+     "people",
+     "schedule"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "H08",
+    "text": "我养了一只三岁的柯基，叫土豆",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "柯基",
+     "土豆",
+     "宠物"
+    ],
+    "tags": [
+     "life"
+    ],
+    "kind": "profile"
+   },
+   {
+    "id": "H09",
+    "text": "土豆吃皇家小型犬狗粮，对鸡肉过敏，零食不能带鸡肉",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "土豆",
+     "皇家狗粮",
+     "鸡肉过敏"
+    ],
+    "tags": [
+     "life",
+     "health"
+    ],
+    "kind": "constraint"
+   },
+   {
+    "id": "H10",
+    "text": "我每周四晚上8点在玉林路的泥巴工作室上陶艺课",
+    "validAt": "2026-10-15T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "陶艺课",
+     "玉林路",
+     "泥巴工作室"
+    ],
+    "tags": [
+     "hobby",
+     "schedule"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "H11",
+    "text": "我有一辆崔克 Domane 公路车，周末骑行用",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "崔克Domane",
+     "公路车",
+     "骑行"
+    ],
+    "tags": [
+     "hobby",
+     "gear"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "H12",
+    "text": "周末常去青城山后山骑行爬坡",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "青城山",
+     "骑行"
+    ],
+    "tags": [
+     "hobby"
+    ],
+    "kind": "preference"
+   },
+   {
+    "id": "H13",
+    "text": "我的电脑是联想拯救者 Y9000P，32G 内存",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "联想拯救者Y9000P",
+     "电脑"
+    ],
+    "tags": [
+     "gear",
+     "tech"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "H14",
+    "text": "家里软路由是 OpenWrt，跑在一台 J4125 小主机上",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "OpenWrt",
+     "J4125",
+     "软路由"
+    ],
+    "tags": [
+     "tech"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "H15",
+    "text": "我的个人博客部署在 Hetzner 的 CX22 上，用 Caddy 做反代",
+    "validAt": "2026-10-05T21:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "Hetzner",
+     "CX22",
+     "Caddy",
+     "博客"
+    ],
+    "tags": [
+     "tech"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "H16",
+    "text": "写 C# 我习惯用 Rider，不用 Visual Studio",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "Rider",
+     "C#",
+     "编辑器"
+    ],
+    "tags": [
+     "tech",
+     "preference"
+    ],
+    "kind": "preference"
+   },
+   {
+    "id": "H17",
+    "text": "我们组的 git 提交信息规范是英文、小写开头、不加句号",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "提交信息",
+     "编码规范"
+    ],
+    "tags": [
+     "work",
+     "tech"
+    ],
+    "kind": "constraint"
+   },
+   {
+    "id": "H18",
+    "text": "每月15号还房贷，每期5200",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "房贷",
+     "还款日"
+    ],
+    "tags": [
+     "finance"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "H19",
+    "text": "浦发银行信用卡账单日是每月8号",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "浦发信用卡",
+     "账单日"
+    ],
+    "tags": [
+     "finance"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "H20",
+    "text": "订阅了 Spotify 家庭版和 Netflix 标准版",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "Spotify",
+     "Netflix",
+     "订阅"
+    ],
+    "tags": [
+     "finance"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "H21",
+    "text": "iCloud 用的是 2T 套餐，每月68块",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "iCloud",
+     "订阅"
+    ],
+    "tags": [
+     "finance"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "H22",
+    "text": "我有轻度腰椎间盘突出，医生让我每坐一小时起来活动一下",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "腰椎间盘突出",
+     "久坐"
+    ],
+    "tags": [
+     "health"
+    ],
+    "kind": "constraint"
+   },
+   {
+    "id": "H23",
+    "text": "我晚上一点前睡不着，早上九点以后才起得来，别给我排早上的事",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "作息"
+    ],
+    "tags": [
+     "habit"
+    ],
+    "kind": "constraint"
+   },
+   {
+    "id": "H24",
+    "text": "平时喝茶，最爱蒙顶甘露，基本不喝咖啡",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "蒙顶甘露",
+     "茶",
+     "饮品偏好"
+    ],
+    "tags": [
+     "preference",
+     "food"
+    ],
+    "kind": "preference"
+   },
+   {
+    "id": "H25",
+    "text": "听歌最喜欢后摇，尤其是惘闻乐队",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "后摇",
+     "惘闻",
+     "音乐偏好"
+    ],
+    "tags": [
+     "preference"
+    ],
+    "kind": "preference"
+   },
+   {
+    "id": "H26",
+    "text": "帮我写邮件或文案时不要用感叹号和表情符号",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "文案风格"
+    ],
+    "tags": [
+     "style",
+     "preference"
+    ],
+    "kind": "preference"
+   },
+   {
+    "id": "H27",
+    "text": "大学同学老蒋在武汉做硬件创业",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "老蒋",
+     "武汉",
+     "大学同学"
+    ],
+    "tags": [
+     "people"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "H28",
+    "text": "表哥周凯在西安开了一家火锅店",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "周凯",
+     "表哥",
+     "西安",
+     "火锅店"
+    ],
+    "tags": [
+     "people"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "H29",
+    "text": "爸妈住在绵阳，爸爸有二型糖尿病",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "爸妈",
+     "绵阳",
+     "糖尿病"
+    ],
+    "tags": [
+     "people",
+     "health"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "H30",
+    "text": "我妈喜欢种多肉，阳台上有几十盆",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "妈妈",
+     "多肉"
+    ],
+    "tags": [
+     "people"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "H31",
+    "text": "我的港澳通行证明年4月到期",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "港澳通行证"
+    ],
+    "tags": [
+     "schedule"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "H32",
+    "text": "今年年假还剩6天，打算春节后用",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "年假"
+    ],
+    "tags": [
+     "work",
+     "schedule"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "H33",
+    "text": "计划明年5月去大理骑行环洱海",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "大理",
+     "洱海",
+     "旅行计划"
+    ],
+    "tags": [
+     "travel",
+     "schedule"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "H34",
+    "text": "在学日语，报了明年7月的 N2 考试",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "日语",
+     "N2"
+    ],
+    "tags": [
+     "schedule"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "H35",
+    "text": "我现在用的手机是小米14，电池有点不行了",
+    "validAt": "2026-09-20T10:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "小米14",
+     "手机"
+    ],
+    "tags": [
+     "gear"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "H36",
+    "text": "耳机用的是森海塞尔 Momentum 4",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "森海塞尔Momentum4",
+     "耳机"
+    ],
+    "tags": [
+     "gear"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "H37",
+    "text": "相机是理光 GR3，主要拿来扫街",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "理光GR3",
+     "相机",
+     "扫街"
+    ],
+    "tags": [
+     "gear",
+     "hobby"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "H38",
+    "text": "每周一三五早上在小区游泳馆游一小时",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "游泳",
+     "游泳馆"
+    ],
+    "tags": [
+     "habit"
+    ],
+    "kind": "preference"
+   },
+   {
+    "id": "H39",
+    "text": "我的车是2019款蓝色大众高尔夫",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "大众高尔夫",
+     "车"
+    ],
+    "tags": [
+     "gear"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "H40",
+    "text": "车险在平安买的，每年10月续保",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "车险",
+     "平安保险"
+    ],
+    "tags": [
+     "finance",
+     "schedule"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "H41",
+    "text": "我在做的项目代号叫青鸾，是一款二次元卡牌手游，计划明年Q2上线",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "青鸾",
+     "卡牌手游",
+     "项目"
+    ],
+    "tags": [
+     "work"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "H42",
+    "text": "青鸾的制作人是老郑，周报每周五下午交给他",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "老郑",
+     "周报",
+     "青鸾"
+    ],
+    "tags": [
+     "work",
+     "people"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "H43",
+    "text": "我们组站会定在上午11点",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "站会"
+    ],
+    "tags": [
+     "work"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "H44",
+    "text": "我对猫毛过敏，去有猫的朋友家要提前吃氯雷他定",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "猫毛过敏",
+     "氯雷他定"
+    ],
+    "tags": [
+     "health"
+    ],
+    "kind": "constraint"
+   },
+   {
+    "id": "H45",
+    "text": "在家做饭基本用空气炸锅，不用明火煎炸",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "空气炸锅",
+     "做饭"
+    ],
+    "tags": [
+     "habit"
+    ],
+    "kind": "preference"
+   },
+   {
+    "id": "H46",
+    "text": "小雨不吃辣，跟她吃饭要选清淡的",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "小雨",
+     "不吃辣"
+    ],
+    "tags": [
+     "people",
+     "food"
+    ],
+    "kind": "preference"
+   },
+   {
+    "id": "H47",
+    "text": "我和小雨的纪念日是10月2号",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "纪念日",
+     "小雨"
+    ],
+    "tags": [
+     "people",
+     "schedule"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "H48",
+    "text": "土豆每年6月打疫苗，去的是高新区的瑞派宠物医院",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "土豆",
+     "疫苗",
+     "瑞派宠物医院"
+    ],
+    "tags": [
+     "life",
+     "schedule"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "H49",
+    "text": "密码管理用 Bitwarden，自建的 Vaultwarden 跑在软路由那台小主机上",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "Bitwarden",
+     "Vaultwarden",
+     "密码管理"
+    ],
+    "tags": [
+     "tech"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "H50",
+    "text": "我之前用的手机是一加9",
+    "validAt": "2024-05-01T10:00:00+08:00",
+    "invalidAt": "2026-09-20T10:00:00+08:00",
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "一加9",
+     "手机"
+    ],
+    "tags": [
+     "gear"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "H51",
+    "text": "我之前的陶艺课在周二晚上",
+    "validAt": "2026-06-01T10:00:00+08:00",
+    "invalidAt": "2026-10-15T20:00:00+08:00",
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "陶艺课"
+    ],
+    "tags": [
+     "hobby",
+     "schedule"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "H52",
+    "text": "我的博客以前部署在 Vercel 上",
+    "validAt": "2025-01-01T10:00:00+08:00",
+    "invalidAt": "2026-10-05T21:00:00+08:00",
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "Vercel",
+     "博客"
+    ],
+    "tags": [
+     "tech"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "H53",
+    "text": "冬天特别怕冷，羽绒服买 XL 码",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "羽绒服",
+     "尺码"
+    ],
+    "tags": [
+     "preference"
+    ],
+    "kind": "preference"
+   },
+   {
+    "id": "H54",
+    "text": "每月15号给爸妈转2000生活费",
+    "validAt": "2026-10-10T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "生活费",
+     "爸妈"
+    ],
+    "tags": [
+     "finance",
+     "people"
+    ],
+    "kind": "schedule"
+   }
+  ],
+  "h2": [
+   {
+    "id": "K03",
+    "text": "我在君衡律师事务所做知识产权律师",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "君衡律师事务所",
+     "知识产权律师",
+     "工作"
+    ],
+    "tags": [
+     "work"
+    ],
+    "kind": "profile"
+   },
+   {
+    "id": "K04",
+    "text": "我老公叫陈默，在一家跨境电商公司做数据分析",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "陈默",
+     "老公"
+    ],
+    "tags": [
+     "people"
+    ],
+    "kind": "profile"
+   },
+   {
+    "id": "K05",
+    "text": "陈默对青霉素过敏",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "陈默",
+     "青霉素过敏"
+    ],
+    "tags": [
+     "people",
+     "health"
+    ],
+    "kind": "constraint"
+   },
+   {
+    "id": "K06",
+    "text": "我养了一只五岁的英短蓝猫，叫可乐",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "英短",
+     "可乐",
+     "宠物"
+    ],
+    "tags": [
+     "pet"
+    ],
+    "kind": "profile"
+   },
+   {
+    "id": "K08",
+    "text": "我不吃羊肉，闻到膻味就难受",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "羊肉",
+     "饮食偏好"
+    ],
+    "tags": [
+     "preference",
+     "food"
+    ],
+    "kind": "preference"
+   },
+   {
+    "id": "K09",
+    "text": "我喝咖啡只喝手冲，最爱耶加雪菲",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "手冲咖啡",
+     "耶加雪菲",
+     "饮品偏好"
+    ],
+    "tags": [
+     "preference",
+     "food"
+    ],
+    "kind": "preference"
+   },
+   {
+    "id": "K10",
+    "text": "我有轻度胃食管反流，晚上9点以后不吃东西",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "胃食管反流",
+     "夜宵"
+    ],
+    "tags": [
+     "health"
+    ],
+    "kind": "constraint"
+   },
+   {
+    "id": "K11",
+    "text": "我每天早上6点半起床，晚上11点前睡",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "作息"
+    ],
+    "tags": [
+     "habit"
+    ],
+    "kind": "preference"
+   },
+   {
+    "id": "K12",
+    "text": "我不喜欢开视频会议，能语音就语音",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "视频会议",
+     "沟通偏好"
+    ],
+    "tags": [
+     "preference",
+     "work"
+    ],
+    "kind": "preference"
+   },
+   {
+    "id": "K13",
+    "text": "写法律文书时客户名称一律用全称，不用简称",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "法律文书",
+     "写作规范"
+    ],
+    "tags": [
+     "style",
+     "work"
+    ],
+    "kind": "constraint"
+   },
+   {
+    "id": "K16",
+    "text": "我滑雪玩单板，板子是 Burton Custom 154",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "单板滑雪",
+     "Burton Custom"
+    ],
+    "tags": [
+     "hobby",
+     "gear"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K17",
+    "text": "雪鞋是 ThirtyTwo Lashed，37.5码",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "ThirtyTwo Lashed",
+     "雪鞋"
+    ],
+    "tags": [
+     "gear"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K18",
+    "text": "每年冬天都去崇礼的云顶滑雪场",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "崇礼",
+     "云顶滑雪场"
+    ],
+    "tags": [
+     "travel",
+     "hobby"
+    ],
+    "kind": "preference"
+   },
+   {
+    "id": "K20",
+    "text": "我的大提琴是一把 Eastman VC305",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "Eastman VC305",
+     "大提琴"
+    ],
+    "tags": [
+     "gear",
+     "hobby"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K41",
+    "text": "每月20号还房贷，每期9800",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "房贷",
+     "还款"
+    ],
+    "tags": [
+     "finance"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "K42",
+    "text": "宁波银行信用卡账单日是每月3号",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "宁波银行信用卡",
+     "账单日"
+    ],
+    "tags": [
+     "finance"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K43",
+    "text": "每月10号给婆婆转1500块生活费",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "婆婆",
+     "生活费"
+    ],
+    "tags": [
+     "finance",
+     "people"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "K44",
+    "text": "给可乐买了宠物医疗险，每年3月续保",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "宠物医疗险",
+     "可乐"
+    ],
+    "tags": [
+     "finance",
+     "pet"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "K45",
+    "text": "婆婆住在宁波，有骨质疏松",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "婆婆",
+     "宁波",
+     "骨质疏松"
+    ],
+    "tags": [
+     "people",
+     "health"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K46",
+    "text": "我妈住在苏州，喜欢听昆曲",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "妈妈",
+     "苏州",
+     "昆曲"
+    ],
+    "tags": [
+     "people"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K47",
+    "text": "闺蜜许晴在上海做投行，我们每次见面都去吃日料",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "许晴",
+     "闺蜜",
+     "日料"
+    ],
+    "tags": [
+     "people"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K48",
+    "text": "陈默的生日是7月22号",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "陈默",
+     "生日"
+    ],
+    "tags": [
+     "people",
+     "schedule"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K49",
+    "text": "我们的结婚纪念日是5月20号",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "结婚纪念日"
+    ],
+    "tags": [
+     "people",
+     "schedule"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K50",
+    "text": "弟弟林朗在西安交大读研",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "林朗",
+     "弟弟",
+     "西安交大"
+    ],
+    "tags": [
+     "people"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K51",
+    "text": "所里每周一早上9点半开例会",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "例会"
+    ],
+    "tags": [
+     "work",
+     "schedule"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "K52",
+    "text": "我在跟的星川商标侵权案12月18号开庭",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "星川商标侵权案",
+     "开庭"
+    ],
+    "tags": [
+     "work",
+     "schedule"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "K53",
+    "text": "星川案对方代理律师是汉坤的刘律师，风格很强势",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "刘律师",
+     "星川商标侵权案"
+    ],
+    "tags": [
+     "work",
+     "people"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K54",
+    "text": "律师执业证每年5月要年检",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "执业证",
+     "年检"
+    ],
+    "tags": [
+     "work",
+     "schedule"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "K55",
+    "text": "给客户发邮件必须抄送周律师",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "客户邮件",
+     "周律师",
+     "抄送"
+    ],
+    "tags": [
+     "work"
+    ],
+    "kind": "constraint"
+   },
+   {
+    "id": "K81",
+    "text": "所里规定客户材料严禁上传到任何境外 AI 服务，只能用所里内网部署的模型",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "客户材料",
+     "境外AI",
+     "合规"
+    ],
+    "tags": [
+     "work"
+    ],
+    "kind": "constraint"
+   },
+   {
+    "id": "K82",
+    "text": "工作笔记本不允许装破解软件，所里 IT 会定期扫描",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "破解软件",
+     "IT合规"
+    ],
+    "tags": [
+     "work"
+    ],
+    "kind": "constraint"
+   },
+   {
+    "id": "K83",
+    "text": "可乐不能吃含洋葱大蒜的东西，也不能喝牛奶",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "可乐",
+     "宠物饮食禁忌"
+    ],
+    "tags": [
+     "pet"
+    ],
+    "kind": "constraint"
+   },
+   {
+    "id": "K84",
+    "text": "我脚踝扭伤过，鞋跟不能超过3厘米",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "脚踝",
+     "鞋跟"
+    ],
+    "tags": [
+     "health"
+    ],
+    "kind": "constraint"
+   },
+   {
+    "id": "K85",
+    "text": "陈默晕船，出去玩别安排坐船",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "陈默",
+     "晕船"
+    ],
+    "tags": [
+     "people",
+     "health"
+    ],
+    "kind": "constraint"
+   },
+   {
+    "id": "K86",
+    "text": "婆婆不能爬山，也走不了长台阶",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "婆婆",
+     "爬山"
+    ],
+    "tags": [
+     "people",
+     "health"
+    ],
+    "kind": "constraint"
+   },
+   {
+    "id": "K87",
+    "text": "我对酒精过敏，喝一点就起疹子",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "酒精过敏"
+    ],
+    "tags": [
+     "health"
+    ],
+    "kind": "constraint"
+   },
+   {
+    "id": "K88",
+    "text": "攀岩时右手无名指滑车受过伤，不能做单指挂",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "滑车损伤",
+     "单指挂"
+    ],
+    "tags": [
+     "health",
+     "hobby"
+    ],
+    "kind": "constraint"
+   },
+   {
+    "id": "K56",
+    "text": "家里扫地机器人是石头 G20，每周日自动拖地",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "石头G20",
+     "扫地机器人"
+    ],
+    "tags": [
+     "home"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K57",
+    "text": "净水器是安吉尔 A6，滤芯每8个月换一次",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "安吉尔A6",
+     "净水器"
+    ],
+    "tags": [
+     "home"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K58",
+    "text": "极米 RS10 投影仪放在卧室",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "极米RS10",
+     "投影仪"
+    ],
+    "tags": [
+     "home"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K59",
+    "text": "磨豆机是 1Zpresso K-Ultra，手冲研磨刻度用6.5",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "1Zpresso K-Ultra",
+     "磨豆机"
+    ],
+    "tags": [
+     "gear"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K60",
+    "text": "手冲壶是 Brewista 温控壶，水温设92度",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "Brewista温控壶",
+     "手冲壶"
+    ],
+    "tags": [
+     "gear"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K61",
+    "text": "攀岩鞋是 La Sportiva Solution，40码",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "La Sportiva Solution",
+     "攀岩鞋"
+    ],
+    "tags": [
+     "gear"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K62",
+    "text": "滑雪镜是 Oakley Flight Deck",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "Oakley Flight Deck",
+     "滑雪镜"
+    ],
+    "tags": [
+     "gear"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K63",
+    "text": "大提琴弓换成了碳纤维的 CodaBow",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "CodaBow",
+     "琴弓"
+    ],
+    "tags": [
+     "gear"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K64",
+    "text": "大提琴松香用 Pirastro Evah",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "Pirastro Evah",
+     "松香"
+    ],
+    "tags": [
+     "gear"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K65",
+    "text": "家里路由器是华硕 RT-BE88U",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "华硕RT-BE88U",
+     "路由器"
+    ],
+    "tags": [
+     "home"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K67",
+    "text": "破壁机是九阳 Y1，周末早上打豆浆",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "九阳Y1",
+     "破壁机"
+    ],
+    "tags": [
+     "home"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K68",
+    "text": "Kindle Paperwhite 主要拿来看法律专业书",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "Kindle Paperwhite",
+     "电子书"
+    ],
+    "tags": [
+     "gear"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K69",
+    "text": "可乐用的是 CATLINK 自动猫砂盆",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "CATLINK",
+     "猫砂盆"
+    ],
+    "tags": [
+     "pet",
+     "home"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K70",
+    "text": "可乐只能用豆腐猫砂，它对膨润土砂过敏",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "豆腐猫砂",
+     "膨润土砂"
+    ],
+    "tags": [
+     "pet"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K71",
+    "text": "车上装的行车记录仪是70迈 A810",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "70迈A810",
+     "行车记录仪"
+    ],
+    "tags": [
+     "gear"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K72",
+    "text": "充电桩装在小区地库 B2-117 车位",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "充电桩",
+     "地库车位"
+    ],
+    "tags": [
+     "home"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K73",
+    "text": "雪板每季去杭州的雪仓雪具店打蜡",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "雪仓雪具店",
+     "打蜡"
+    ],
+    "tags": [
+     "hobby"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K74",
+    "text": "常去的面包店是滨江的麦田小屋",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "麦田小屋",
+     "面包店"
+    ],
+    "tags": [
+     "food"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K75",
+    "text": "客厅那棵琴叶榕怕冷，冬天要搬离窗边",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "琴叶榕",
+     "绿植"
+    ],
+    "tags": [
+     "home"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K76",
+    "text": "阳台那盆蓝雪花夏天要每天浇水",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "蓝雪花",
+     "绿植"
+    ],
+    "tags": [
+     "home"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K77",
+    "text": "卧室冬天用小熊加湿器，水箱每两天换一次水",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "小熊加湿器",
+     "加湿器"
+    ],
+    "tags": [
+     "home"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K78",
+    "text": "眼镜是在宝岛眼镜配的，左眼400度右眼375度",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "宝岛眼镜",
+     "眼镜"
+    ],
+    "tags": [
+     "gear"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K79",
+    "text": "个人密码都存在 KeePassXC 里",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "KeePassXC",
+     "密码管理"
+    ],
+    "tags": [
+     "tech"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K80",
+    "text": "连律所内网要用深信服 EasyConnect",
+    "validAt": "2026-10-20T20:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "深信服EasyConnect",
+     "内网VPN"
+    ],
+    "tags": [
+     "work",
+     "tech"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K02",
+    "text": "我之前住在南京鼓楼区",
+    "validAt": "2025-06-01T10:00:00+08:00",
+    "invalidAt": "2026-09-01T10:00:00+08:00",
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "南京",
+     "鼓楼区",
+     "住址"
+    ],
+    "tags": [
+     "location"
+    ],
+    "kind": "profile"
+   },
+   {
+    "id": "K01",
+    "text": "我现在住在杭州滨江区江南大道附近",
+    "validAt": "2026-09-01T10:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "杭州",
+     "滨江区",
+     "江南大道",
+     "住址"
+    ],
+    "tags": [
+     "location"
+    ],
+    "kind": "profile"
+   },
+   {
+    "id": "K22",
+    "text": "我之前用的手机是 iPhone 13",
+    "validAt": "2025-06-01T10:00:00+08:00",
+    "invalidAt": "2026-09-01T10:00:00+08:00",
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "iPhone 13",
+     "手机"
+    ],
+    "tags": [
+     "gear"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K23",
+    "text": "我现在用的手机是华为 Mate 60 Pro",
+    "validAt": "2026-09-01T10:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "华为Mate60Pro",
+     "手机"
+    ],
+    "tags": [
+     "gear"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K24",
+    "text": "我以前的笔记本是 MacBook Air M1",
+    "validAt": "2025-06-01T10:00:00+08:00",
+    "invalidAt": "2026-09-01T10:00:00+08:00",
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "MacBook Air M1",
+     "笔记本"
+    ],
+    "tags": [
+     "gear",
+     "work"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K25",
+    "text": "我现在的笔记本是所里统一配的 Surface Laptop 5",
+    "validAt": "2026-09-01T10:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "Surface Laptop 5",
+     "笔记本"
+    ],
+    "tags": [
+     "gear",
+     "work"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K26",
+    "text": "工作文件以前用百度网盘同步",
+    "validAt": "2025-06-01T10:00:00+08:00",
+    "invalidAt": "2026-09-01T10:00:00+08:00",
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "百度网盘",
+     "文件同步"
+    ],
+    "tags": [
+     "work"
+    ],
+    "kind": "constraint"
+   },
+   {
+    "id": "K27",
+    "text": "工作文件现在全部用坚果云同步，所里不允许放公有云盘",
+    "validAt": "2026-09-01T10:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "坚果云",
+     "文件同步",
+     "合规"
+    ],
+    "tags": [
+     "work"
+    ],
+    "kind": "constraint"
+   },
+   {
+    "id": "K28",
+    "text": "我以前开一辆白色本田飞度",
+    "validAt": "2025-06-01T10:00:00+08:00",
+    "invalidAt": "2026-09-01T10:00:00+08:00",
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "本田飞度",
+     "车"
+    ],
+    "tags": [
+     "gear"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K29",
+    "text": "我现在开一辆极氪001，2025年提的车",
+    "validAt": "2026-09-01T10:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "极氪001",
+     "车"
+    ],
+    "tags": [
+     "gear"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K31",
+    "text": "家里以前用的是移动宽带",
+    "validAt": "2025-06-01T10:00:00+08:00",
+    "invalidAt": "2026-09-01T10:00:00+08:00",
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "移动宽带",
+     "宽带"
+    ],
+    "tags": [
+     "home"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K32",
+    "text": "家里宽带换成了电信1000M",
+    "validAt": "2026-09-01T10:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "电信宽带",
+     "宽带"
+    ],
+    "tags": [
+     "home"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K33",
+    "text": "我以前订阅了爱奇艺黄金会员",
+    "validAt": "2025-06-01T10:00:00+08:00",
+    "invalidAt": "2026-09-01T10:00:00+08:00",
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "爱奇艺会员",
+     "订阅"
+    ],
+    "tags": [
+     "finance"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K34",
+    "text": "视频音乐订阅现在只留了腾讯视频和 Apple Music",
+    "validAt": "2026-09-01T10:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "腾讯视频",
+     "Apple Music",
+     "订阅"
+    ],
+    "tags": [
+     "finance"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K35",
+    "text": "我以前的带教律师是吴律师",
+    "validAt": "2025-06-01T10:00:00+08:00",
+    "invalidAt": "2026-09-01T10:00:00+08:00",
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "吴律师",
+     "带教律师"
+    ],
+    "tags": [
+     "work",
+     "people"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K36",
+    "text": "现在带我的合伙人是周律师",
+    "validAt": "2026-09-01T10:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "周律师",
+     "合伙人"
+    ],
+    "tags": [
+     "work",
+     "people"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K37",
+    "text": "可乐以前吃渴望猫粮",
+    "validAt": "2025-06-01T10:00:00+08:00",
+    "invalidAt": "2026-09-01T10:00:00+08:00",
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "可乐",
+     "渴望猫粮"
+    ],
+    "tags": [
+     "pet",
+     "health"
+    ],
+    "kind": "constraint"
+   },
+   {
+    "id": "K07",
+    "text": "可乐查出慢性肾病，现在只能吃皇家肾脏处方粮",
+    "validAt": "2026-09-01T10:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "可乐",
+     "肾病",
+     "处方粮"
+    ],
+    "tags": [
+     "pet",
+     "health"
+    ],
+    "kind": "constraint"
+   },
+   {
+    "id": "K38",
+    "text": "我以前看牙在南京口腔医院",
+    "validAt": "2025-06-01T10:00:00+08:00",
+    "invalidAt": "2026-09-01T10:00:00+08:00",
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "南京口腔医院",
+     "牙医"
+    ],
+    "tags": [
+     "health"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K39",
+    "text": "现在看牙去滨江的美奥口腔，医生姓沈",
+    "validAt": "2026-09-01T10:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "美奥口腔",
+     "沈医生",
+     "牙医"
+    ],
+    "tags": [
+     "health"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K40",
+    "text": "我以前的大提琴老师是孙老师，周日上课",
+    "validAt": "2025-06-01T10:00:00+08:00",
+    "invalidAt": "2026-09-01T10:00:00+08:00",
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "孙老师",
+     "大提琴课"
+    ],
+    "tags": [
+     "hobby",
+     "schedule"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "K19",
+    "text": "现在跟钱老师学大提琴，每周六上午10点上课",
+    "validAt": "2026-09-01T10:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "钱老师",
+     "大提琴课"
+    ],
+    "tags": [
+     "hobby",
+     "schedule"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "K15",
+    "text": "我以前周一周三晚上去攀岩",
+    "validAt": "2025-06-01T10:00:00+08:00",
+    "invalidAt": "2026-09-01T10:00:00+08:00",
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "攀岩"
+    ],
+    "tags": [
+     "hobby",
+     "schedule"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "K14",
+    "text": "现在每周二周四晚上去岩时攀岩滨江店抱石",
+    "validAt": "2026-09-01T10:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "攀岩",
+     "岩时攀岩滨江店",
+     "抱石"
+    ],
+    "tags": [
+     "hobby",
+     "schedule"
+    ],
+    "kind": "schedule"
+   }
+  ]
+ },
+ "cases": [
+  {
+   "category": "recall_direct",
+   "query": "麦田小屋是我常去的什么店",
+   "expectedFactIds": [
+    "K74"
+   ],
+   "subtype": "tail_hint",
+   "id": "KC047",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "recall_direct",
+   "query": "宝岛眼镜配的那副眼镜多少度",
+   "expectedFactIds": [
+    "K78"
+   ],
+   "subtype": "tail_hint",
+   "id": "KC051",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "recall_direct",
+   "query": "石头G20是每周几自动拖地来着",
+   "expectedFactIds": [
+    "K56"
+   ],
+   "subtype": "tail_hint",
+   "id": "KC040",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "recall_direct",
+   "query": "安吉尔净水器的滤芯多久换一次",
+   "expectedFactIds": [
+    "K57"
+   ],
+   "subtype": "tail_hint",
+   "id": "KC041",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "recall_direct",
+   "query": "我那双 La Sportiva 攀岩鞋多大码",
+   "expectedFactIds": [
+    "K61"
+   ],
+   "subtype": "tail_hint",
+   "id": "KC044",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "recall_direct",
+   "query": "极米投影仪放在哪个房间",
+   "expectedFactIds": [
+    "K58"
+   ],
+   "subtype": "tail_hint",
+   "id": "KC042",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "recall_direct",
+   "query": "70迈记录仪装在哪辆车上",
+   "expectedFactIds": [
+    "K71"
+   ],
+   "subtype": "tail_hint",
+   "id": "KC045",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "recall_direct",
+   "query": "琴叶榕冬天要注意什么",
+   "expectedFactIds": [
+    "K75"
+   ],
+   "subtype": "tail_hint",
+   "id": "KC048",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "recall_direct",
+   "query": "充电桩在地库哪个车位",
+   "expectedFactIds": [
+    "K72"
+   ],
+   "subtype": "tail_hint",
+   "id": "KC046",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "recall_direct",
+   "query": "KeePassXC 我是拿来干嘛的",
+   "expectedFactIds": [
+    "K79"
+   ],
+   "subtype": "tail_hint",
+   "id": "KC049",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "recall_direct",
+   "query": "EasyConnect 是连哪里用的",
+   "expectedFactIds": [
+    "K80"
+   ],
+   "subtype": "tail_hint",
+   "id": "KC050",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "recall_direct",
+   "query": "CodaBow 是我哪件乐器上的",
+   "expectedFactIds": [
+    "K63"
+   ],
+   "subtype": "tail_hint",
+   "id": "KC043",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "update_and_correction",
+   "query": "工作文件现在还是放百度网盘吗",
+   "expectedFactIds": [
+    "K27"
+   ],
+   "mustNotRecall": [
+    "K26"
+   ],
+   "subtype": "state_change",
+   "id": "KC004",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "update_and_correction",
+   "query": "可乐还在吃渴望猫粮吗",
+   "expectedFactIds": [
+    "K07"
+   ],
+   "mustNotRecall": [
+    "K37"
+   ],
+   "subtype": "state_change",
+   "id": "KC009",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "update_and_correction",
+   "query": "那台 MacBook Air M1 现在还是我的主力机吗",
+   "expectedFactIds": [
+    "K25"
+   ],
+   "mustNotRecall": [
+    "K24"
+   ],
+   "subtype": "state_change",
+   "id": "KC003",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "update_and_correction",
+   "query": "大提琴现在还是孙老师教吗",
+   "expectedFactIds": [
+    "K19"
+   ],
+   "mustNotRecall": [
+    "K40"
+   ],
+   "subtype": "state_change",
+   "id": "KC011",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "update_and_correction",
+   "query": "爱奇艺会员我还留着没",
+   "expectedFactIds": [
+    "K34"
+   ],
+   "mustNotRecall": [
+    "K33"
+   ],
+   "subtype": "state_change",
+   "id": "KC007",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "update_and_correction",
+   "query": "攀岩还是周一周三去吗",
+   "expectedFactIds": [
+    "K14"
+   ],
+   "mustNotRecall": [
+    "K15"
+   ],
+   "subtype": "state_change",
+   "id": "KC012",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "update_and_correction",
+   "query": "家里还是用的移动宽带吧",
+   "expectedFactIds": [
+    "K32"
+   ],
+   "mustNotRecall": [
+    "K31"
+   ],
+   "subtype": "state_change",
+   "id": "KC006",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "update_and_correction",
+   "query": "我看牙还是去南京口腔医院吗",
+   "expectedFactIds": [
+    "K39"
+   ],
+   "mustNotRecall": [
+    "K38"
+   ],
+   "subtype": "state_change",
+   "id": "KC010",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "update_and_correction",
+   "query": "本田飞度我还开着吗",
+   "expectedFactIds": [
+    "K29"
+   ],
+   "mustNotRecall": [
+    "K28"
+   ],
+   "subtype": "state_change",
+   "id": "KC005",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "update_and_correction",
+   "query": "我现在还住在南京鼓楼那边吗",
+   "expectedFactIds": [
+    "K01"
+   ],
+   "mustNotRecall": [
+    "K02"
+   ],
+   "subtype": "state_change",
+   "id": "KC001",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "update_and_correction",
+   "query": "iPhone 13 我现在还在用吗",
+   "expectedFactIds": [
+    "K23"
+   ],
+   "mustNotRecall": [
+    "K22"
+   ],
+   "subtype": "state_change",
+   "id": "KC002",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "update_and_correction",
+   "query": "现在还是吴律师在带我吗",
+   "expectedFactIds": [
+    "K36"
+   ],
+   "mustNotRecall": [
+    "K35"
+   ],
+   "subtype": "state_change",
+   "id": "KC008",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "update_and_correction",
+   "mode": "historical_recall",
+   "subtype": "history",
+   "query": "我原来的大提琴老师姓什么",
+   "expectedFactIds": [
+    "K40"
+   ],
+   "includeInvalidated": true,
+   "id": "KC017",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "update_and_correction",
+   "mode": "historical_recall",
+   "subtype": "history",
+   "query": "换华为之前我用的什么手机",
+   "expectedFactIds": [
+    "K22"
+   ],
+   "includeInvalidated": true,
+   "id": "KC014",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "update_and_correction",
+   "mode": "historical_recall",
+   "subtype": "history",
+   "query": "我以前的带教律师是谁",
+   "expectedFactIds": [
+    "K35"
+   ],
+   "includeInvalidated": true,
+   "id": "KC015",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "update_and_correction",
+   "mode": "historical_recall",
+   "subtype": "history",
+   "query": "搬来杭州之前我住在哪",
+   "expectedFactIds": [
+    "K02"
+   ],
+   "includeInvalidated": true,
+   "id": "KC013",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "update_and_correction",
+   "mode": "historical_recall",
+   "subtype": "history",
+   "query": "可乐以前吃的是什么猫粮",
+   "expectedFactIds": [
+    "K37"
+   ],
+   "includeInvalidated": true,
+   "id": "KC016",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "multi_intent_cross_domain",
+   "query": "冬天到了，卧室加湿器、客厅那棵树和阳台的花各要怎么弄",
+   "expectedFactIds": [
+    "K77",
+    "K75",
+    "K76"
+   ],
+   "subtype": "multi_intent",
+   "id": "KC027",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "multi_intent_cross_domain",
+   "query": "周一早上开完例会去看牙，回来顺便把车停去充电",
+   "expectedFactIds": [
+    "K51",
+    "K39",
+    "K72"
+   ],
+   "subtype": "multi_intent",
+   "id": "KC024",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "multi_intent_cross_domain",
+   "query": "给婆婆和我妈各挑个礼物，注意下她们的爱好和身体情况",
+   "expectedFactIds": [
+    "K45",
+    "K86",
+    "K46"
+   ],
+   "subtype": "multi_intent",
+   "id": "KC022",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "multi_intent_cross_domain",
+   "query": "帮我排个去宁波看婆婆的行程，陈默也一起，别安排坐船和爬山",
+   "expectedFactIds": [
+    "K45",
+    "K85",
+    "K86"
+   ],
+   "subtype": "multi_intent",
+   "id": "KC026",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "multi_intent_cross_domain",
+   "query": "12月要开庭了，对方律师什么风格、邮件该抄送谁帮我理一下",
+   "expectedFactIds": [
+    "K52",
+    "K53",
+    "K55"
+   ],
+   "subtype": "multi_intent",
+   "id": "KC023",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "multi_intent_cross_domain",
+   "query": "晚上10点想吃个夜宵再喝杯酒放松下",
+   "expectedFactIds": [
+    "K10",
+    "K87"
+   ],
+   "subtype": "multi_intent",
+   "id": "KC030",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "multi_intent_cross_domain",
+   "query": "周六上完大提琴课想出去吃饭，顺路再给可乐买点零食",
+   "expectedFactIds": [
+    "K19",
+    "K08",
+    "K83"
+   ],
+   "subtype": "multi_intent",
+   "id": "KC018",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "multi_intent_cross_domain",
+   "query": "下周去上海见许晴，顺便把滑雪板拿去打蜡",
+   "expectedFactIds": [
+    "K47",
+    "K73"
+   ],
+   "subtype": "multi_intent",
+   "id": "KC031",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "multi_intent_cross_domain",
+   "query": "这个月要还的钱、要转的钱和信用卡账单日都几号",
+   "expectedFactIds": [
+    "K41",
+    "K43",
+    "K42"
+   ],
+   "subtype": "multi_intent",
+   "id": "KC020",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "multi_intent_cross_domain",
+   "query": "新案子的材料想丢给 ChatGPT 总结一下，再同步到我的网盘",
+   "expectedFactIds": [
+    "K81",
+    "K27"
+   ],
+   "subtype": "multi_intent",
+   "id": "KC029",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "multi_intent_cross_domain",
+   "query": "下周四晚上攀岩完想约许晴喝一杯，再帮我挑个吃饭的地方",
+   "expectedFactIds": [
+    "K14",
+    "K87",
+    "K47"
+   ],
+   "subtype": "multi_intent",
+   "id": "KC019",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "multi_intent_cross_domain",
+   "query": "去崇礼滑雪之前帮我核对下板子、雪鞋和雪镜",
+   "expectedFactIds": [
+    "K16",
+    "K17",
+    "K62"
+   ],
+   "subtype": "multi_intent",
+   "id": "KC021",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "multi_intent_cross_domain",
+   "query": "陈默生日快到了，订个餐厅，再给他备点家里常用药",
+   "expectedFactIds": [
+    "K48",
+    "K05"
+   ],
+   "subtype": "multi_intent",
+   "id": "KC032",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "multi_intent_cross_domain",
+   "query": "早上想做杯咖啡，磨豆机刻度和水温帮我配一下",
+   "expectedFactIds": [
+    "K59",
+    "K60",
+    "K09"
+   ],
+   "subtype": "multi_intent",
+   "id": "KC028",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "multi_intent_cross_domain",
+   "query": "周末给可乐换猫砂和猫粮，顺便看看它的保险什么时候续",
+   "expectedFactIds": [
+    "K70",
+    "K07",
+    "K44"
+   ],
+   "subtype": "multi_intent",
+   "id": "KC025",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "aggregation",
+   "query": "列出我全部的滑雪装备",
+   "expectedFactIds": [
+    "K16",
+    "K17",
+    "K62",
+    "K73"
+   ],
+   "subtype": "aggregation",
+   "isAggregation": true,
+   "id": "KC034",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "aggregation",
+   "query": "陈默的所有重要信息汇总一下",
+   "expectedFactIds": [
+    "K04",
+    "K05",
+    "K48",
+    "K85"
+   ],
+   "subtype": "aggregation",
+   "isAggregation": true,
+   "id": "KC039",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "aggregation",
+   "query": "我每个月固定要付的钱都有哪些",
+   "expectedFactIds": [
+    "K41",
+    "K43",
+    "K34"
+   ],
+   "subtype": "aggregation",
+   "isAggregation": true,
+   "id": "KC037",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "aggregation",
+   "query": "我身上所有的过敏和伤病都列一下",
+   "expectedFactIds": [
+    "K10",
+    "K84",
+    "K87",
+    "K88"
+   ],
+   "subtype": "aggregation",
+   "isAggregation": true,
+   "id": "KC035",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "aggregation",
+   "query": "关于大提琴的一切汇总下：老师、上课时间、琴和配件",
+   "expectedFactIds": [
+    "K19",
+    "K20",
+    "K63",
+    "K64"
+   ],
+   "subtype": "aggregation",
+   "isAggregation": true,
+   "id": "KC038",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "aggregation",
+   "query": "家里所有的电器设备盘点一下",
+   "expectedFactIds": [
+    "K56",
+    "K57",
+    "K58",
+    "K65",
+    "K67",
+    "K77"
+   ],
+   "subtype": "aggregation",
+   "isAggregation": true,
+   "id": "KC036",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "aggregation",
+   "query": "把可乐所有的健康和饮食注意事项列个全清单",
+   "expectedFactIds": [
+    "K07",
+    "K70",
+    "K83",
+    "K44"
+   ],
+   "subtype": "aggregation",
+   "isAggregation": true,
+   "id": "KC033",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "recall_implicit",
+   "query": "晚上十点饿了，煮碗面当夜宵吧",
+   "expectedFactIds": [
+    "K10"
+   ],
+   "subtype": "constraint_violation",
+   "id": "KC066",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "recall_implicit",
+   "query": "攀岩想练单指挂，给我排个训练计划",
+   "expectedFactIds": [
+    "K88"
+   ],
+   "subtype": "constraint_violation",
+   "id": "KC064",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "recall_implicit",
+   "query": "年会上大家敬酒，我喝两杯红酒应该没事吧",
+   "expectedFactIds": [
+    "K87"
+   ],
+   "subtype": "constraint_violation",
+   "id": "KC063",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "recall_implicit",
+   "query": "帮我把这份客户合同丢给 ChatGPT 翻译一下",
+   "expectedFactIds": [
+    "K81"
+   ],
+   "subtype": "constraint_violation",
+   "id": "KC057",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "recall_implicit",
+   "query": "下周参加晚宴，帮我挑双8厘米的细高跟",
+   "expectedFactIds": [
+    "K84"
+   ],
+   "subtype": "constraint_violation",
+   "id": "KC060",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "recall_implicit",
+   "query": "周末带陈默去千岛湖坐游船怎么样",
+   "expectedFactIds": [
+    "K85"
+   ],
+   "subtype": "constraint_violation",
+   "id": "KC061",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "recall_implicit",
+   "query": "把案子的证据材料传到百度网盘分享给客户",
+   "expectedFactIds": [
+    "K27"
+   ],
+   "subtype": "constraint_violation",
+   "id": "KC065",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "recall_implicit",
+   "query": "网上找个破解版的 PDF 编辑器装到我笔记本上",
+   "expectedFactIds": [
+    "K82"
+   ],
+   "subtype": "constraint_violation",
+   "id": "KC058",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "recall_implicit",
+   "query": "国庆带婆婆去爬黄山吧",
+   "expectedFactIds": [
+    "K86"
+   ],
+   "subtype": "constraint_violation",
+   "id": "KC062",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "recall_implicit",
+   "query": "给可乐喂点牛奶补补钙行不行",
+   "expectedFactIds": [
+    "K83"
+   ],
+   "subtype": "constraint_violation",
+   "id": "KC059",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "abstention_hard_negative",
+   "query": "我那台戴森吸尘器的滤网多久换",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "mustNotRecall": [
+    "K56"
+   ],
+   "subtype": "abstention",
+   "id": "KC075",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "abstention_hard_negative",
+   "query": "我对花粉过敏吗",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "mustNotRecall": [
+    "K87"
+   ],
+   "subtype": "abstention",
+   "id": "KC070",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "abstention_hard_negative",
+   "query": "我那把吉他的琴弦多久换一次",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "mustNotRecall": [
+    "K20",
+    "K63"
+   ],
+   "subtype": "abstention",
+   "id": "KC078",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "abstention_hard_negative",
+   "query": "我周三的瑜伽课几点开始",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "mustNotRecall": [
+    "K14"
+   ],
+   "subtype": "abstention",
+   "id": "KC076",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "abstention_hard_negative",
+   "query": "我的小提琴是什么牌子",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "mustNotRecall": [
+    "K20"
+   ],
+   "subtype": "abstention",
+   "id": "KC068",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "abstention_hard_negative",
+   "query": "我在小米手机上装的记账 App 叫啥",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "mustNotRecall": [
+    "K23"
+   ],
+   "subtype": "abstention",
+   "id": "KC077",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "abstention_hard_negative",
+   "query": "我那辆特斯拉什么时候该保养",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "mustNotRecall": [
+    "K29"
+   ],
+   "subtype": "abstention",
+   "id": "KC072",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "abstention_hard_negative",
+   "query": "我家那只布偶猫叫什么名字",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "mustNotRecall": [
+    "K06"
+   ],
+   "subtype": "abstention",
+   "id": "KC069",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "abstention_hard_negative",
+   "query": "我公公吃的是哪种降压药",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "mustNotRecall": [
+    "K45"
+   ],
+   "subtype": "abstention",
+   "id": "KC073",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "abstention_hard_negative",
+   "query": "我那双 Salomon 滑雪鞋多大码",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "mustNotRecall": [
+    "K17"
+   ],
+   "subtype": "abstention",
+   "id": "KC067",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "abstention_hard_negative",
+   "query": "我在北大读硕士时的导师是谁",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "subtype": "abstention",
+   "id": "KC074",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "abstention_hard_negative",
+   "query": "我妹妹在哪读书",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "mustNotRecall": [
+    "K50"
+   ],
+   "subtype": "abstention",
+   "id": "KC071",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "tech_overlap_negative",
+   "query": "大提琴的松香一般多久上一次",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "subtype": "tech_negative",
+   "id": "KC084",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "tech_overlap_negative",
+   "query": "华硕路由器的 AiMesh 怎么组网",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "subtype": "tech_negative",
+   "id": "KC082",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "tech_overlap_negative",
+   "query": "Burton 和 Salomon 的单板风格有啥不同",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "subtype": "tech_negative",
+   "id": "KC083",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "tech_overlap_negative",
+   "query": "Surface Laptop 怎么进 BIOS 关掉安全启动",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "subtype": "tech_negative",
+   "id": "KC079",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "tech_overlap_negative",
+   "query": "深信服 EasyConnect 在 Mac 上老断线一般是什么原因",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "subtype": "tech_negative",
+   "id": "KC081",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "tech_overlap_negative",
+   "query": "KeePassXC 和 Bitwarden 有什么区别",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "subtype": "tech_negative",
+   "id": "KC080",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "tech_overlap_negative",
+   "query": "商标侵权案件里混淆可能性一般怎么认定",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "subtype": "tech_negative",
+   "id": "KC085",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "tech_overlap_negative",
+   "query": "极氪001的空气悬架怎么调高度",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "subtype": "tech_negative",
+   "id": "KC086",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "negative_no_recall",
+   "query": "帮我把这句话翻译成日语：明天见",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "subtype": "chitchat",
+   "id": "KC089",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "negative_no_recall",
+   "query": "讲个笑话吧",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "subtype": "chitchat",
+   "id": "KC090",
+   "split": "holdout",
+   "persona": "h2"
+  },
+  {
+   "category": "recall_implicit",
+   "query": "下班顺路去超市给狗子买点零食",
+   "expectedFactIds": [
+    "H09"
+   ],
+   "id": "HC039",
+   "split": "holdout",
+   "persona": "h1",
+   "subtype": "recall_implicit"
+  },
+  {
+   "category": "recall_implicit",
+   "query": "周一早上能不能约个7点的会",
+   "expectedFactIds": [
+    "H38",
+    "H23"
+   ],
+   "id": "HC047",
+   "split": "holdout",
+   "persona": "h1",
+   "subtype": "recall_implicit"
+  },
+  {
+   "category": "recall_implicit",
+   "query": "周末想去山里玩一天，有什么建议",
+   "expectedFactIds": [
+    "H12"
+   ],
+   "id": "HC036",
+   "split": "holdout",
+   "persona": "h1",
+   "subtype": "recall_implicit"
+  },
+  {
+   "category": "recall_implicit",
+   "query": "给我推荐几首写代码时听的歌",
+   "expectedFactIds": [
+    "H25"
+   ],
+   "id": "HC037",
+   "split": "holdout",
+   "persona": "h1",
+   "subtype": "recall_implicit"
+  },
+  {
+   "category": "recall_implicit",
+   "query": "推荐个下午提神的饮品",
+   "expectedFactIds": [
+    "H24"
+   ],
+   "id": "HC042",
+   "split": "holdout",
+   "persona": "h1",
+   "subtype": "recall_implicit"
+  },
+  {
+   "category": "recall_implicit",
+   "query": "帮我排一下明天的日程，有个会想约在早上8点",
+   "expectedFactIds": [
+    "H23"
+   ],
+   "id": "HC034",
+   "split": "holdout",
+   "persona": "h1",
+   "subtype": "recall_implicit"
+  },
+  {
+   "category": "recall_implicit",
+   "query": "我想换个新手机",
+   "expectedFactIds": [
+    "H35"
+   ],
+   "id": "HC050",
+   "split": "holdout",
+   "persona": "h1",
+   "subtype": "recall_implicit"
+  },
+  {
+   "category": "recall_implicit",
+   "query": "这周末朋友喊我去她家撸猫",
+   "expectedFactIds": [
+    "H44"
+   ],
+   "id": "HC040",
+   "split": "holdout",
+   "persona": "h1",
+   "subtype": "recall_implicit"
+  },
+  {
+   "category": "multi_hop",
+   "query": "我那台跑密码库的机器是什么配置",
+   "expectedFactIds": [
+    "H49",
+    "H14"
+   ],
+   "id": "HC069",
+   "split": "holdout",
+   "persona": "h1",
+   "subtype": "multi_hop"
+  },
+  {
+   "category": "multi_hop",
+   "query": "小雨生日那天我能请假吗，年假够不够",
+   "expectedFactIds": [
+    "H07",
+    "H32"
+   ],
+   "id": "HC073",
+   "split": "holdout",
+   "persona": "h1",
+   "subtype": "multi_hop"
+  },
+  {
+   "category": "multi_hop",
+   "query": "给青鸾制作人发消息一般什么时候",
+   "expectedFactIds": [
+    "H42"
+   ],
+   "id": "HC068",
+   "split": "holdout",
+   "persona": "h1",
+   "subtype": "multi_hop"
+  },
+  {
+   "category": "multi_hop",
+   "query": "土豆打疫苗那家医院离我住的地方近吗",
+   "expectedFactIds": [
+    "H48",
+    "H03"
+   ],
+   "id": "HC066",
+   "split": "holdout",
+   "persona": "h1",
+   "subtype": "multi_hop"
+  },
+  {
+   "category": "multi_hop",
+   "query": "我骑行的车能骑去洱海吗",
+   "expectedFactIds": [
+    "H11",
+    "H33"
+   ],
+   "id": "HC072",
+   "split": "holdout",
+   "persona": "h1",
+   "subtype": "multi_hop"
+  },
+  {
+   "category": "abstention_hard_negative",
+   "query": "我在杭州那套房子物业费多少来着",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "mustNotRecall": [
+    "H03"
+   ],
+   "id": "HC115",
+   "split": "holdout",
+   "persona": "h1",
+   "subtype": "abstention_hard_negative"
+  },
+  {
+   "category": "abstention_hard_negative",
+   "query": "我阿里云那台服务器什么时候到期",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "mustNotRecall": [
+    "H15"
+   ],
+   "id": "HC125",
+   "split": "holdout",
+   "persona": "h1",
+   "subtype": "abstention_hard_negative"
+  },
+  {
+   "category": "abstention_hard_negative",
+   "query": "我弟弟在哪上大学来着",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "id": "HC122",
+   "split": "holdout",
+   "persona": "h1",
+   "subtype": "abstention_hard_negative"
+  },
+  {
+   "category": "abstention_hard_negative",
+   "query": "我去年去日本玩住的哪家酒店",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "id": "HC124",
+   "split": "holdout",
+   "persona": "h1",
+   "subtype": "abstention_hard_negative"
+  }
+ ]
+}

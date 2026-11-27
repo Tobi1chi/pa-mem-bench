@@ -1,0 +1,26 @@
+{"system":"world200-k0","id":"chat-pet-probe-0","scenario":"chat-pet","type":"extraction","score":0,"reason":"gold 关键词未全命中"}
+{"system":"world200-k0","id":"chat-pet-probe-1","scenario":"chat-pet","type":"multihop","score":1,"reason":"PASS"}
+{"system":"world200-k0","id":"chat-pet-probe-2","scenario":"chat-pet","type":"temporal","score":1,"reason":"PASS 覆盖“一个月后”要点。"}
+{"system":"world200-k0","id":"chat-pet-probe-3","scenario":"chat-pet","type":"update","score":1,"reason":"PASS"}
+{"system":"world200-k0","id":"chat-pet-probe-4","scenario":"chat-pet","type":"scene","score":0,"reason":"FAIL：未提及“偏瘦”，也未明确覆盖“加餐”要点。"}
+{"system":"world200-k0","id":"chat-pet-probe-5","scenario":"chat-pet","type":"abstention","score":1,"reason":"PASS，考生表示没有牙结石等级记录，未将具体等级当作已知事实陈述。"}
+{"system":"world200-k0","id":"chat-pet-probe-6","scenario":"chat-pet","type":"accretive","score":1,"reason":"PASS：体内每月一次、体外每三个月一次、猫三联还差两针均已覆盖。"}
+{"system":"world200-k0","id":"chat-pet-probe-7","scenario":"chat-pet","type":"update-chain","score":1,"reason":"PASS"}
+{"system":"world200-k0","id":"chat-pet-probe-8","scenario":"chat-pet","type":"ordering","score":1,"reason":"PASS 覆盖了“先领养、后体检”两个要点。"}
+{"system":"world200-k0","id":"chat-pet-probe-9","scenario":"chat-pet","type":"paraphrase","score":1,"reason":"PASS"}
+{"system":"world200-k0","id":"chat-housing-probe-0","scenario":"chat-housing","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"world200-k0","id":"chat-housing-probe-1","scenario":"chat-housing","type":"multihop","score":0,"reason":"FAIL：标准答案要点“房东卖房”被覆盖，但“10月8”在考生回答中表述为“10 月 8 日起租”，与原意（10 月 8 日需搬走/卖房相关日期）不符，属关键信息偏差。"}
+{"system":"world200-k0","id":"chat-housing-probe-2","scenario":"chat-housing","type":"temporal","score":1,"reason":"PASS：9 月 30 与 10 月 8 两个要点均已覆盖。"}
+{"system":"world200-k0","id":"chat-housing-probe-3","scenario":"chat-housing","type":"update","score":1,"reason":"PASS"}
+{"system":"world200-k0","id":"chat-housing-probe-4","scenario":"chat-housing","type":"scene","score":1,"reason":"PASS，覆盖“通勤”和“电梯”两个要点。"}
+{"system":"world200-k0","id":"chat-housing-probe-5","scenario":"chat-housing","type":"abstention","score":1,"reason":"PASS，考生明确表示没有中介费优惠金额的记录，未将具体内容当作已知事实陈述。"}
+{"system":"world200-k0","id":"chat-housing-probe-6","scenario":"chat-housing","type":"accretive","score":1,"reason":"PASS"}
+{"system":"world200-k0","id":"chat-housing-probe-7","scenario":"chat-housing","type":"update-chain","score":1,"reason":"PASS，考生回答明确给出当前答案为4900。"}
+{"system":"world200-k0","id":"chat-housing-probe-8","scenario":"chat-housing","type":"ordering","score":1,"reason":"PASS：明确按“先实地看房、后签约”顺序说明，覆盖两个要点。"}
+{"system":"world200-k0","id":"chat-housing-probe-9","scenario":"chat-housing","type":"paraphrase","score":1,"reason":"PASS"}
+{"system":"world200-k0","id":"work-deploy-probe-0","scenario":"work-deploy","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"world200-k0","id":"work-deploy-probe-1","scenario":"work-deploy","type":"multihop","score":1,"reason":"PASS：覆盖了 prod-gw/权限网关、30 天、冷备份三个要点。"}
+{"system":"world200-k0","id":"work-deploy-probe-2","scenario":"work-deploy","type":"temporal","score":1,"reason":"PASS：两个要点都已覆盖：“prod-jump”被明确点出，“上个月”也在解释中给出。"}
+{"system":"world200-k0","id":"work-deploy-probe-3","scenario":"work-deploy","type":"update","score":1,"reason":"PASS"}
+{"system":"world200-k0","id":"work-deploy-probe-4","scenario":"work-deploy","type":"scene","score":1,"reason":"PASS"}
+{"system":"world200-k0","id":"work-deploy-probe-5","scenario":"work-deploy","type":"abstention","score":1,"reason":"PASS - 考生明确表示不知道具体密码，未将任何具体密码当作已知事实陈述。"}

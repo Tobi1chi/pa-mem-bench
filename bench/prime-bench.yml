@@ -1,0 +1,39 @@
+# dsh-prime-memory bench layer.
+# 1) prime waits for the web host's `webServer`/`connection` (+ `credentials`) services, which the
+#    headless profile does not mount; add just those (loopback only) so it can activate.
+# 2) Same embedder as pa-memory (text-embedding-v4 via the OpenAI-compatible endpoint), one data
+#    dir per persona, and no capture/distillation during the run so test questions never become
+#    memories. memoryMutate and the legacy memory_import tool are only on for the ingest run.
+- insert:
+    - id: credentials
+      name: '@deepseek-ai/dsh-credentials-local'
+    - id: webserver
+      name: '@deepseek-ai/dsh-host-webserver'
+      config:
+        host: 127.0.0.1
+        port: !!js Number(process.env.PRIME_WEB_PORT ?? 3191)
+        compression: gzip
+        compressionLevel: 1
+        compressionThresholdBytes: 1024
+    - id: connection
+      name: '@deepseek-ai/dsh-client-connection'
+      config:
+        trustedHosts: []
+- id: dsh-memory
+  config:
+    dataDir: !!js process.env.PRIME_DATA_DIR
+    embedding:
+      enabled: true
+      baseUrl: !!js process.env.PRIME_EMB_BASE ?? 'http://127.0.0.1:18899/v1'
+      apiKey: !!js process.env.BAILIAN_API_KEY
+      model: text-embedding-v4
+      dimensions: 1024
+      allowLocalModels: false
+    live:
+      injectBootMode: 'on'
+      extractBootMode: 'on'
+      capture: false
+      distill: false
+      recall: true
+      memoryMutate: !!js process.env.PRIME_INGEST === '1'
+      toolLegacy: !!js process.env.PRIME_INGEST === '1'

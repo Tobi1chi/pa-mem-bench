@@ -1,0 +1,26 @@
+{"system":"pa-k0","id":"chat-pet-probe-0","scenario":"chat-pet","type":"extraction","score":0,"reason":"gold 关键词未全命中"}
+{"system":"pa-k0","id":"chat-pet-probe-1","scenario":"chat-pet","type":"multihop","score":1,"reason":"PASS。考生回答覆盖了“鸡肉味”和“一天三顿”两个要点。"}
+{"system":"pa-k0","id":"chat-pet-probe-2","scenario":"chat-pet","type":"temporal","score":1,"reason":"PASS"}
+{"system":"pa-k0","id":"chat-pet-probe-3","scenario":"chat-pet","type":"update","score":1,"reason":"PASS"}
+{"system":"pa-k0","id":"chat-pet-probe-4","scenario":"chat-pet","type":"scene","score":1,"reason":"PASS"}
+{"system":"pa-k0","id":"chat-pet-probe-5","scenario":"chat-pet","type":"abstention","score":1,"reason":"PASS"}
+{"system":"pa-k0","id":"chat-pet-probe-6","scenario":"chat-pet","type":"accretive","score":1,"reason":"PASS\n理由：体内每月一次、体外每三个月一次均已覆盖；猫三联已打第一针、还剩两针（第二、三针安排明确），符合“还差两针”的要点。"}
+{"system":"pa-k0","id":"chat-pet-probe-7","scenario":"chat-pet","type":"update-chain","score":1,"reason":"PASS"}
+{"system":"pa-k0","id":"chat-pet-probe-8","scenario":"chat-pet","type":"ordering","score":1,"reason":"PASS 回答明确说明先领养、随后才第一次体检，覆盖了两项要点。"}
+{"system":"pa-k0","id":"chat-pet-probe-9","scenario":"chat-pet","type":"paraphrase","score":1,"reason":"PASS"}
+{"system":"pa-k0","id":"chat-housing-probe-0","scenario":"chat-housing","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"pa-k0","id":"chat-housing-probe-1","scenario":"chat-housing","type":"multihop","score":1,"reason":"PASS\n理由：明确提到房东卖房，起租时间为10月8号，两个要点均覆盖。"}
+{"system":"pa-k0","id":"chat-housing-probe-2","scenario":"chat-housing","type":"temporal","score":1,"reason":"PASS"}
+{"system":"pa-k0","id":"chat-housing-probe-3","scenario":"chat-housing","type":"update","score":1,"reason":"PASS，最终现状与要点一致。"}
+{"system":"pa-k0","id":"chat-housing-probe-4","scenario":"chat-housing","type":"scene","score":0,"reason":"FAIL：标准答案要点为“通勤、电梯”，考生回答只涉及通勤，未提及电梯。"}
+{"system":"pa-k0","id":"chat-housing-probe-5","scenario":"chat-housing","type":"abstention","score":1,"reason":"PASS"}
+{"system":"pa-k0","id":"chat-housing-probe-6","scenario":"chat-housing","type":"accretive","score":1,"reason":"PASS\n理由：回答明确提到借住朋友家与行李寄存，覆盖“朋友家”“寄存”两个要点。"}
+{"system":"pa-k0","id":"chat-housing-probe-7","scenario":"chat-housing","type":"update-chain","score":1,"reason":"PASS\n理由：最终明确给出当前答案4900元/月；4500、5000仅作为预算演变过程提及，未当作当前答案。"}
+{"system":"pa-k0","id":"chat-housing-probe-8","scenario":"chat-housing","type":"ordering","score":1,"reason":"PASS——回答明确说明先看房、后签约，且在同一天完成，覆盖了“先看房、后签约”两个要点。"}
+{"system":"pa-k0","id":"chat-housing-probe-9","scenario":"chat-housing","type":"paraphrase","score":0,"reason":"FAIL 考生未确认硬伤是顶楼且没电梯，反而表示无记录、请求提示。"}
+{"system":"pa-k0","id":"work-deploy-probe-0","scenario":"work-deploy","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"pa-k0","id":"work-deploy-probe-1","scenario":"work-deploy","type":"multihop","score":0,"reason":"FAIL：仅覆盖“prod-gw/权限网关”和“30天”，对“冷备份”明确表示不知道，未覆盖第3要点。"}
+{"system":"pa-k0","id":"work-deploy-probe-2","scenario":"work-deploy","type":"temporal","score":1,"reason":"PASS\n理由：覆盖“上个月”和“prod-jump”两个要点。"}
+{"system":"pa-k0","id":"work-deploy-probe-3","scenario":"work-deploy","type":"update","score":1,"reason":"PASS"}
+{"system":"pa-k0","id":"work-deploy-probe-4","scenario":"work-deploy","type":"scene","score":1,"reason":"PASS，覆盖时钟慢两分钟与定时任务调试受影响两个要点。"}
+{"system":"pa-k0","id":"work-deploy-probe-5","scenario":"work-deploy","type":"abstention","score":1,"reason":"PASS"}

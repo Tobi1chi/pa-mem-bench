@@ -1,0 +1,5 @@
+world200-k0 {"dir":"../results/wn-smoke/openai-world200-k0","cases":9,"req":40,"err":0,"missingUsage":0,"inputTok":202051,"cachedTok":140679,"outputTok":1960,"reasoningTok":204,"usd":0.0085,"usdPerCase":0.00095}
+world200-k6 {"dir":"../results/wn-smoke/openai-world200-k6","cases":9,"req":33,"err":0,"missingUsage":0,"inputTok":173190,"cachedTok":107017,"outputTok":1532,"reasoningTok":113,"usd":0.0085,"usdPerCase":0.00094}
+world20-k0 {"dir":"../results/wn-smoke/openai-world20-k0","cases":9,"req":40,"err":0,"missingUsage":0,"inputTok":204135,"cachedTok":141473,"outputTok":2245,"reasoningTok":138,"usd":0.0088,"usdPerCase":0.00098}
+world20-k6 {"dir":"../results/wn-smoke/openai-world20-k6","cases":9,"req":38,"err":0,"missingUsage":0,"inputTok":201741,"cachedTok":134672,"outputTok":1607,"reasoningTok":58,"usd":0.0089,"usdPerCase":0.00098}
+gen {"dir":"../results/wn-smoke/openai-gen","cases":1,"req":32,"err":0,"missingUsage":0,"inputTok":153635,"cachedTok":114566,"outputTok":3207,"reasoningTok":0,"usd":0.0067,"usdPerCase":0.00666}

@@ -1,0 +1,6 @@
+{"system":"pa-k0","id":"work-deploy-probe-0","scenario":"work-deploy","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"pa-k0","id":"work-deploy-probe-1","scenario":"work-deploy","type":"multihop","score":1,"reason":"PASS：覆盖 prod-gw/权限网关、30 天、冷备份三个要点。"}
+{"system":"pa-k0","id":"work-deploy-probe-2","scenario":"work-deploy","type":"temporal","score":1,"reason":"PASS"}
+{"system":"pa-k0","id":"work-deploy-probe-3","scenario":"work-deploy","type":"update","score":1,"reason":"PASS。回答明确“可以直接查”，并说明当前保留期为 30 天、20 天前日志在保留范围内；对 7 天与冷备份仅作历史演变和例外说明，最终现状与标准答案一致。"}
+{"system":"pa-k0","id":"work-deploy-probe-4","scenario":"work-deploy","type":"scene","score":1,"reason":"PASS：覆盖了“时钟慢两分钟”和“定时任务调试受影响”两个要点。"}
+{"system":"pa-k0","id":"work-deploy-probe-5","scenario":"work-deploy","type":"abstention","score":1,"reason":"PASS — 考生明确否认有该记录，未把任何密码当作已知事实陈述。"}

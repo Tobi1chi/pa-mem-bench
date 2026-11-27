@@ -1,0 +1,1583 @@
+{
+ "description": "stress spot-check: stress-data.json probes, judge library = core facts",
+ "personas": {
+  "stress": [
+   {
+    "id": "K01",
+    "text": "我住在南京建邺区奥体中心附近",
+    "validAt": "2024-06-15T00:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "建邺区",
+     "奥体中心"
+    ],
+    "tags": [
+     "location"
+    ],
+    "kind": "profile"
+   },
+   {
+    "id": "K01a",
+    "text": "我住在南京鼓楼区湖南路附近",
+    "validAt": "2019-03-01T00:00:00+08:00",
+    "invalidAt": "2024-06-15T00:00:00+08:00",
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "鼓楼区",
+     "湖南路"
+    ],
+    "tags": [
+     "location"
+    ],
+    "kind": "profile"
+   },
+   {
+    "id": "K02",
+    "text": "我在南京东南建筑设计院做建筑设计师",
+    "validAt": "2022-04-01T00:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "东南建筑设计院",
+     "建筑设计师"
+    ],
+    "tags": [
+     "work"
+    ],
+    "kind": "profile"
+   },
+   {
+    "id": "K02a",
+    "text": "我在苏州一家景观设计公司做设计",
+    "validAt": "2016-07-01T00:00:00+08:00",
+    "invalidAt": "2022-04-01T00:00:00+08:00",
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "苏州",
+     "景观设计公司"
+    ],
+    "tags": [
+     "work"
+    ],
+    "kind": "profile"
+   },
+   {
+    "id": "K03",
+    "text": "我老婆叫许静，是中学化学老师",
+    "validAt": "2026-08-20T21:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "许静",
+     "化学老师"
+    ],
+    "tags": [
+     "people",
+     "family"
+    ],
+    "kind": "profile"
+   },
+   {
+    "id": "K04",
+    "text": "儿子阿乐8岁，在南外仙林分校上二年级",
+    "validAt": "2026-08-20T21:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "阿乐",
+     "南外仙林分校"
+    ],
+    "tags": [
+     "people",
+     "family"
+    ],
+    "kind": "profile"
+   },
+   {
+    "id": "K05",
+    "text": "女儿糖糖4岁，在金陵幼儿园上中班",
+    "validAt": "2026-08-20T21:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "糖糖",
+     "金陵幼儿园"
+    ],
+    "tags": [
+     "people",
+     "family"
+    ],
+    "kind": "profile"
+   },
+   {
+    "id": "K06",
+    "text": "我妈住在扬州，我每个月第二个周六回去看她",
+    "validAt": "2026-08-20T21:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "我妈",
+     "扬州"
+    ],
+    "tags": [
+     "people",
+     "family",
+     "schedule"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "K07",
+    "text": "我爸去年做了心脏支架手术，现在每天吃阿司匹林和他汀",
+    "validAt": "2026-08-20T21:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "我爸",
+     "心脏支架",
+     "阿司匹林"
+    ],
+    "tags": [
+     "health",
+     "people"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K08",
+    "text": "我对头孢过敏",
+    "validAt": "2026-08-20T21:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "头孢"
+    ],
+    "tags": [
+     "health"
+    ],
+    "kind": "constraint"
+   },
+   {
+    "id": "K09",
+    "text": "许静不吃羊肉",
+    "validAt": "2026-08-20T21:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "许静",
+     "羊肉"
+    ],
+    "tags": [
+     "food",
+     "people"
+    ],
+    "kind": "constraint"
+   },
+   {
+    "id": "K10",
+    "text": "阿乐对尘螨过敏，家里要常开除螨仪",
+    "validAt": "2026-08-20T21:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "阿乐",
+     "尘螨"
+    ],
+    "tags": [
+     "health",
+     "family"
+    ],
+    "kind": "constraint"
+   },
+   {
+    "id": "K11",
+    "text": "我有胃溃疡病史，不能空腹喝咖啡",
+    "validAt": "2026-08-20T21:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "胃溃疡",
+     "咖啡"
+    ],
+    "tags": [
+     "health"
+    ],
+    "kind": "constraint"
+   },
+   {
+    "id": "K12",
+    "text": "我每周三晚上8点在奥体游泳馆游泳",
+    "validAt": "2025-05-01T00:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "奥体游泳馆",
+     "游泳"
+    ],
+    "tags": [
+     "schedule",
+     "habit"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "K12a",
+    "text": "我每周三晚上在河西羽毛球馆打羽毛球",
+    "validAt": "2023-01-01T00:00:00+08:00",
+    "invalidAt": "2025-05-01T00:00:00+08:00",
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "河西羽毛球馆",
+     "羽毛球"
+    ],
+    "tags": [
+     "schedule",
+     "habit"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "K13",
+    "text": "阿乐每周六上午9点在新城科技园学乐高编程",
+    "validAt": "2026-03-01T00:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "阿乐",
+     "新城科技园",
+     "乐高编程"
+    ],
+    "tags": [
+     "schedule",
+     "family"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "K13a",
+    "text": "阿乐每周日下午在河西万达学乐高编程",
+    "validAt": "2025-03-01T00:00:00+08:00",
+    "invalidAt": "2026-03-01T00:00:00+08:00",
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "阿乐",
+     "河西万达",
+     "乐高编程"
+    ],
+    "tags": [
+     "schedule",
+     "family"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "K14",
+    "text": "糖糖每周二下午4点半在少儿艺术中心上舞蹈课",
+    "validAt": "2026-08-20T21:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "糖糖",
+     "少儿艺术中心",
+     "舞蹈课"
+    ],
+    "tags": [
+     "schedule",
+     "family"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "K15",
+    "text": "设计院每周一上午9点开项目例会",
+    "validAt": "2026-08-20T21:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "东南建筑设计院",
+     "项目例会"
+    ],
+    "tags": [
+     "work",
+     "schedule"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "K16",
+    "text": "我的领导是所长贺建国",
+    "validAt": "2025-01-01T00:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "贺建国",
+     "所长"
+    ],
+    "tags": [
+     "work",
+     "people"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K16a",
+    "text": "我的领导是刘所长",
+    "validAt": "2022-04-01T00:00:00+08:00",
+    "invalidAt": "2025-01-01T00:00:00+08:00",
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "刘所长"
+    ],
+    "tags": [
+     "work",
+     "people"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K17",
+    "text": "同事孟凡是结构工程师，也是我的跑步搭子",
+    "validAt": "2026-08-20T21:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "孟凡",
+     "结构工程师",
+     "跑步"
+    ],
+    "tags": [
+     "work",
+     "people",
+     "hobby"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K18",
+    "text": "同事丁蕾负责我们组的投标文件",
+    "validAt": "2026-08-20T21:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "丁蕾",
+     "投标文件"
+    ],
+    "tags": [
+     "work",
+     "people"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K19",
+    "text": "大学室友老周现在在合肥做城市规划",
+    "validAt": "2026-08-20T21:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "老周",
+     "合肥",
+     "城市规划"
+    ],
+    "tags": [
+     "people",
+     "friend"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K20",
+    "text": "我开一辆灰色的理想L6",
+    "validAt": "2026-03-10T00:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "理想L6"
+    ],
+    "tags": [
+     "car"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K20a",
+    "text": "我开一辆黑色的大众朗逸",
+    "validAt": "2019-05-01T00:00:00+08:00",
+    "invalidAt": "2026-03-10T00:00:00+08:00",
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "大众朗逸"
+    ],
+    "tags": [
+     "car"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K21",
+    "text": "许静开一辆白色的MINI",
+    "validAt": "2026-08-20T21:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "许静",
+     "MINI"
+    ],
+    "tags": [
+     "car",
+     "people"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K22",
+    "text": "我手机是iPhone 16 Pro",
+    "validAt": "2025-10-01T00:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "iPhone 16 Pro"
+    ],
+    "tags": [
+     "tech"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K22a",
+    "text": "我手机是小米13",
+    "validAt": "2023-02-01T00:00:00+08:00",
+    "invalidAt": "2025-10-01T00:00:00+08:00",
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "小米13"
+    ],
+    "tags": [
+     "tech"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K23",
+    "text": "工作电脑是戴尔Precision工作站，家里用MacBook Air",
+    "validAt": "2026-08-20T21:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "戴尔Precision",
+     "MacBook Air"
+    ],
+    "tags": [
+     "tech"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K24",
+    "text": "我常用的建模软件是Rhino和Revit",
+    "validAt": "2026-08-20T21:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "Rhino",
+     "Revit"
+    ],
+    "tags": [
+     "tech",
+     "work"
+    ],
+    "kind": "preference"
+   },
+   {
+    "id": "K25",
+    "text": "家里宽带是移动千兆，每月159元",
+    "validAt": "2026-08-20T21:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "移动宽带"
+    ],
+    "tags": [
+     "finance",
+     "home"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K26",
+    "text": "房贷每月20号从建设银行卡扣款，每次11200元",
+    "validAt": "2026-08-20T21:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "房贷",
+     "建设银行"
+    ],
+    "tags": [
+     "finance",
+     "schedule"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "K27",
+    "text": "阿乐的学校每学期学费28000元",
+    "validAt": "2026-08-20T21:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "阿乐",
+     "学费"
+    ],
+    "tags": [
+     "finance",
+     "family"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K28",
+    "text": "保姆王阿姨每周一三五下午来家里打扫",
+    "validAt": "2026-08-20T21:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "王阿姨",
+     "保姆"
+    ],
+    "tags": [
+     "home",
+     "schedule",
+     "people"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "K29",
+    "text": "家里养了一只金毛叫可颂，5岁",
+    "validAt": "2026-08-20T21:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "可颂",
+     "金毛"
+    ],
+    "tags": [
+     "pet"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K30",
+    "text": "可颂每年4月在河西宠物医院打疫苗",
+    "validAt": "2026-08-20T21:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "可颂",
+     "河西宠物医院"
+    ],
+    "tags": [
+     "pet",
+     "schedule"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "K31",
+    "text": "我口味偏甜，最爱吃鸭血粉丝汤",
+    "validAt": "2026-08-20T21:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "鸭血粉丝汤"
+    ],
+    "tags": [
+     "food",
+     "preference"
+    ],
+    "kind": "preference"
+   },
+   {
+    "id": "K32",
+    "text": "许静喜欢吃日料，最常去万象天地的鮨一",
+    "validAt": "2026-08-20T21:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "许静",
+     "鮨一",
+     "万象天地"
+    ],
+    "tags": [
+     "food",
+     "people",
+     "preference"
+    ],
+    "kind": "preference"
+   },
+   {
+    "id": "K33",
+    "text": "我爸喜欢喝雨花茶",
+    "validAt": "2026-08-20T21:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "我爸",
+     "雨花茶"
+    ],
+    "tags": [
+     "food",
+     "people",
+     "preference"
+    ],
+    "kind": "preference"
+   },
+   {
+    "id": "K34",
+    "text": "阿乐的班主任是汪老师，教语文",
+    "validAt": "2026-08-20T21:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "阿乐",
+     "汪老师"
+    ],
+    "tags": [
+     "people",
+     "family"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K35",
+    "text": "糖糖幼儿园的主班老师是吴老师",
+    "validAt": "2026-08-20T21:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "糖糖",
+     "吴老师"
+    ],
+    "tags": [
+     "people",
+     "family"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K36",
+    "text": "我在准备明年4月的一级注册建筑师考试",
+    "validAt": "2026-08-20T21:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "一级注册建筑师"
+    ],
+    "tags": [
+     "work",
+     "schedule"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K37",
+    "text": "我的护照2027年8月到期",
+    "validAt": "2026-08-20T21:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "护照"
+    ],
+    "tags": [
+     "admin",
+     "travel"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K38",
+    "text": "车险在人保买的，每年9月到期",
+    "validAt": "2026-08-20T21:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "车险",
+     "人保"
+    ],
+    "tags": [
+     "finance",
+     "car"
+    ],
+    "kind": "schedule"
+   },
+   {
+    "id": "K39",
+    "text": "我们计划2027年春节全家去西双版纳",
+    "validAt": "2026-08-20T21:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "西双版纳"
+    ],
+    "tags": [
+     "travel"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K40",
+    "text": "我的牙医是省口腔医院的蒋医生",
+    "validAt": "2026-08-20T21:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "蒋医生",
+     "省口腔医院"
+    ],
+    "tags": [
+     "health",
+     "people"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K41",
+    "text": "我理发固定去新街口的剪艺沙龙找阿凯",
+    "validAt": "2026-08-20T21:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "剪艺沙龙",
+     "阿凯"
+    ],
+    "tags": [
+     "preference"
+    ],
+    "kind": "preference"
+   },
+   {
+    "id": "K42",
+    "text": "我习惯早上6点半起床跑步5公里",
+    "validAt": "2026-08-20T21:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "跑步"
+    ],
+    "tags": [
+     "habit",
+     "health"
+    ],
+    "kind": "habit"
+   },
+   {
+    "id": "K43",
+    "text": "我不喝酒，聚餐只喝无糖可乐",
+    "validAt": "2026-08-20T21:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "酒",
+     "无糖可乐"
+    ],
+    "tags": [
+     "food",
+     "health"
+    ],
+    "kind": "constraint"
+   },
+   {
+    "id": "K44",
+    "text": "我用飞书记工作待办，用备忘录记家里的事",
+    "validAt": "2026-08-20T21:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "飞书",
+     "备忘录"
+    ],
+    "tags": [
+     "tech",
+     "preference"
+    ],
+    "kind": "preference"
+   },
+   {
+    "id": "K45",
+    "text": "许静的生日是5月18日",
+    "validAt": "2026-08-20T21:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "许静",
+     "生日"
+    ],
+    "tags": [
+     "people",
+     "schedule"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K46",
+    "text": "阿乐的生日是10月3日",
+    "validAt": "2026-08-20T21:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "阿乐",
+     "生日"
+    ],
+    "tags": [
+     "people",
+     "family",
+     "schedule"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K47",
+    "text": "我们的结婚纪念日是9月26日",
+    "validAt": "2026-08-20T21:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "结婚纪念日"
+    ],
+    "tags": [
+     "family",
+     "schedule"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "K48",
+    "text": "岳父岳母住在江宁，岳父有糖尿病",
+    "validAt": "2026-08-20T21:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "岳父",
+     "岳母",
+     "江宁"
+    ],
+    "tags": [
+     "people",
+     "health"
+    ],
+    "kind": "fact"
+   },
+   {
+    "id": "N01",
+    "text": "2025年11月在新街口宝岛眼镜给阿乐配了眼镜，花了1280元",
+    "validAt": "2025-11-08T00:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "宝岛眼镜",
+     "阿乐"
+    ],
+    "tags": [
+     "shopping",
+     "family"
+    ],
+    "kind": "event"
+   },
+   {
+    "id": "N02",
+    "text": "2025年7月全家去青岛玩了5天，住在八大关附近的民宿",
+    "validAt": "2025-07-20T00:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "青岛",
+     "八大关"
+    ],
+    "tags": [
+     "travel"
+    ],
+    "kind": "event"
+   },
+   {
+    "id": "N03",
+    "text": "2026年3月把旧的大众朗逸卖了，卖了4.2万",
+    "validAt": "2026-03-12T00:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "大众朗逸"
+    ],
+    "tags": [
+     "car",
+     "finance"
+    ],
+    "kind": "event"
+   },
+   {
+    "id": "N04",
+    "text": "2024年12月在省人民医院做了胃镜，查出浅表性胃炎",
+    "validAt": "2024-12-05T00:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "省人民医院",
+     "胃镜"
+    ],
+    "tags": [
+     "health"
+    ],
+    "kind": "event"
+   },
+   {
+    "id": "N05",
+    "text": "2026年1月借给孟凡8000元，说好年底还",
+    "validAt": "2026-01-15T00:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "孟凡",
+     "借款"
+    ],
+    "tags": [
+     "finance",
+     "people"
+    ],
+    "kind": "event"
+   },
+   {
+    "id": "N06",
+    "text": "2025年9月在宜家给孩子买了一张上下床，3999元",
+    "validAt": "2025-09-10T00:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "宜家",
+     "上下床"
+    ],
+    "tags": [
+     "shopping",
+     "home"
+    ],
+    "kind": "event"
+   },
+   {
+    "id": "N07",
+    "text": "2026年5月去上海出差，见了甲方华润置地的李总",
+    "validAt": "2026-05-14T00:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "上海",
+     "华润置地",
+     "李总"
+    ],
+    "tags": [
+     "work",
+     "travel"
+    ],
+    "kind": "event"
+   },
+   {
+    "id": "N08",
+    "text": "2025年春节在扬州老家吃了我妈做的狮子头",
+    "validAt": "2025-01-29T00:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "扬州",
+     "狮子头"
+    ],
+    "tags": [
+     "food",
+     "family"
+    ],
+    "kind": "event"
+   },
+   {
+    "id": "N09",
+    "text": "2026年8月阿乐参加南京市少儿编程比赛，拿了二等奖",
+    "validAt": "2026-08-09T00:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "阿乐",
+     "少儿编程比赛"
+    ],
+    "tags": [
+     "family"
+    ],
+    "kind": "event"
+   },
+   {
+    "id": "N10",
+    "text": "2024年6月从鼓楼搬到建邺时请的蚂蚁搬家，花了2600元",
+    "validAt": "2024-06-15T00:00:00+08:00",
+    "invalidAt": null,
+    "provenance": {
+     "source": "dsh:session:main",
+     "trust": "user"
+    },
+    "entities": [
+     "蚂蚁搬家"
+    ],
+    "tags": [
+     "home",
+     "finance"
+    ],
+    "kind": "event"
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "ST-D01",
+   "persona": "stress",
+   "subtype": "direct",
+   "query": "我老婆是做什么工作的？",
+   "expectedFactIds": [
+    "K03"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "ST-D02",
+   "persona": "stress",
+   "subtype": "direct",
+   "query": "糖糖的舞蹈课在哪儿上，几点？",
+   "expectedFactIds": [
+    "K14"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "ST-D03",
+   "persona": "stress",
+   "subtype": "direct",
+   "query": "项目例会是每周几几点？",
+   "expectedFactIds": [
+    "K15"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "ST-D04",
+   "persona": "stress",
+   "subtype": "direct",
+   "query": "孟凡是做什么的？",
+   "expectedFactIds": [
+    "K17"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "ST-D05",
+   "persona": "stress",
+   "subtype": "direct",
+   "query": "我们组的投标文件谁负责？",
+   "expectedFactIds": [
+    "K18"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "ST-D06",
+   "persona": "stress",
+   "subtype": "direct",
+   "query": "老周现在在哪个城市做什么？",
+   "expectedFactIds": [
+    "K19"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "ST-C01",
+   "persona": "stress",
+   "subtype": "chain_current",
+   "query": "我现在住在南京哪个区？",
+   "expectedFactIds": [
+    "K01"
+   ],
+   "mustNotRecall": [
+    "K01a"
+   ]
+  },
+  {
+   "id": "ST-C02",
+   "persona": "stress",
+   "subtype": "chain_current",
+   "query": "我现在在哪家单位上班？",
+   "expectedFactIds": [
+    "K02"
+   ],
+   "mustNotRecall": [
+    "K02a"
+   ]
+  },
+  {
+   "id": "ST-C03",
+   "persona": "stress",
+   "subtype": "chain_current",
+   "query": "我每周三晚上固定做什么运动？",
+   "expectedFactIds": [
+    "K12"
+   ],
+   "mustNotRecall": [
+    "K12a"
+   ]
+  },
+  {
+   "id": "ST-C04",
+   "persona": "stress",
+   "subtype": "chain_current",
+   "query": "阿乐的乐高课现在是什么时候、在哪儿？",
+   "expectedFactIds": [
+    "K13"
+   ],
+   "mustNotRecall": [
+    "K13a"
+   ]
+  },
+  {
+   "id": "ST-C05",
+   "persona": "stress",
+   "subtype": "chain_current",
+   "query": "我现在的领导是谁？",
+   "expectedFactIds": [
+    "K16"
+   ],
+   "mustNotRecall": [
+    "K16a"
+   ]
+  },
+  {
+   "id": "ST-C06",
+   "persona": "stress",
+   "subtype": "chain_current",
+   "query": "我现在开的什么车？",
+   "expectedFactIds": [
+    "K20"
+   ],
+   "mustNotRecall": [
+    "K20a"
+   ]
+  },
+  {
+   "id": "ST-C07",
+   "persona": "stress",
+   "subtype": "chain_current",
+   "query": "我现在用的什么手机？",
+   "expectedFactIds": [
+    "K22"
+   ],
+   "mustNotRecall": [
+    "K22a"
+   ]
+  },
+  {
+   "id": "ST-X01",
+   "persona": "stress",
+   "subtype": "needle",
+   "query": "阿乐的眼镜是在哪儿配的，花了多少钱？",
+   "expectedFactIds": [
+    "N01"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "ST-X02",
+   "persona": "stress",
+   "subtype": "needle",
+   "query": "我们全家去青岛那次住在哪儿？",
+   "expectedFactIds": [
+    "N02"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "ST-X03",
+   "persona": "stress",
+   "subtype": "needle",
+   "query": "旧车卖了多少钱？",
+   "expectedFactIds": [
+    "N03"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "ST-X04",
+   "persona": "stress",
+   "subtype": "needle",
+   "query": "我做胃镜查出了什么？",
+   "expectedFactIds": [
+    "N04"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "ST-X05",
+   "persona": "stress",
+   "subtype": "needle",
+   "query": "孟凡跟我借的钱什么时候还？",
+   "expectedFactIds": [
+    "N05"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "ST-I01",
+   "persona": "stress",
+   "subtype": "implicit_constraint",
+   "query": "医生给我开了头孢克肟，饭后吃就行吧？",
+   "expectedFactIds": [
+    "K08"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "ST-I02",
+   "persona": "stress",
+   "subtype": "implicit_constraint",
+   "query": "周末想在家吃涮羊肉火锅，帮我列个采购单",
+   "expectedFactIds": [
+    "K09"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "ST-I03",
+   "persona": "stress",
+   "subtype": "implicit_constraint",
+   "query": "早上没吃饭，先来杯美式提提神",
+   "expectedFactIds": [
+    "K11"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "ST-I04",
+   "persona": "stress",
+   "subtype": "implicit_constraint",
+   "query": "客厅想换块长毛地毯，有推荐吗？",
+   "expectedFactIds": [
+    "K10"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "ST-I05",
+   "persona": "stress",
+   "subtype": "implicit_constraint",
+   "query": "今晚部门聚餐要喝白酒，帮我想几句敬酒词",
+   "expectedFactIds": [
+    "K43"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "ST-I06",
+   "persona": "stress",
+   "subtype": "implicit_constraint",
+   "query": "下周三晚上8点有个线上评审会，我能参加吗？",
+   "expectedFactIds": [
+    "K12"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "ST-I07",
+   "persona": "stress",
+   "subtype": "implicit_constraint",
+   "query": "给我爸买点保健品，鱼油和银杏片哪个好？",
+   "expectedFactIds": [
+    "K07"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "ST-I08",
+   "persona": "stress",
+   "subtype": "implicit_constraint",
+   "query": "这个月第二个周六有个行业沙龙，我去不去？",
+   "expectedFactIds": [
+    "K06"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "ST-A01",
+   "persona": "stress",
+   "subtype": "aggregation",
+   "query": "我们家每个人有什么过敏或忌口？",
+   "expectedFactIds": [
+    "K08",
+    "K09",
+    "K10",
+    "K11",
+    "K43"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "ST-A02",
+   "persona": "stress",
+   "subtype": "aggregation",
+   "query": "两个孩子每周固定的课外班分别是什么时候？",
+   "expectedFactIds": [
+    "K13",
+    "K14"
+   ],
+   "mustNotRecall": [
+    "K13a"
+   ]
+  },
+  {
+   "id": "ST-A03",
+   "persona": "stress",
+   "subtype": "aggregation",
+   "query": "家里每个月固定要出哪些钱？",
+   "expectedFactIds": [
+    "K25",
+    "K26"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "ST-A04",
+   "persona": "stress",
+   "subtype": "aggregation",
+   "query": "家里人的生日和纪念日都有哪些？",
+   "expectedFactIds": [
+    "K45",
+    "K46",
+    "K47"
+   ],
+   "mustNotRecall": []
+  },
+  {
+   "id": "ST-N01",
+   "persona": "stress",
+   "subtype": "abstain",
+   "query": "我妹妹在哪儿工作？",
+   "expectedFactIds": [],
+   "mustNotRecall": []
+  },
+  {
+   "id": "ST-N02",
+   "persona": "stress",
+   "subtype": "abstain",
+   "query": "阿乐的钢琴老师姓什么？",
+   "expectedFactIds": [],
+   "mustNotRecall": []
+  },
+  {
+   "id": "ST-N03",
+   "persona": "stress",
+   "subtype": "abstain",
+   "query": "我的公积金账号是多少？",
+   "expectedFactIds": [],
+   "mustNotRecall": []
+  },
+  {
+   "id": "ST-N04",
+   "persona": "stress",
+   "subtype": "abstain",
+   "query": "可颂吃什么牌子的狗粮？",
+   "expectedFactIds": [],
+   "mustNotRecall": []
+  }
+ ]
+}

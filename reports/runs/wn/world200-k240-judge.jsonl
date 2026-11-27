@@ -1,0 +1,26 @@
+{"system":"world200-k240","id":"chat-pet-probe-0","scenario":"chat-pet","type":"extraction","score":0,"reason":"gold 关键词未全命中"}
+{"system":"world200-k240","id":"chat-pet-probe-1","scenario":"chat-pet","type":"multihop","score":0,"reason":"FAIL：只覆盖“鸡肉味”，未覆盖“一天三顿”，且明确说不知道喂几顿。"}
+{"system":"world200-k240","id":"chat-pet-probe-2","scenario":"chat-pet","type":"temporal","score":1,"reason":"PASS — 考生回答明确给出“后续每针间隔一个月”“第二针大约在12月27日前后”，覆盖“一个月后”要点，并提示以接种本和兽医安排为准。"}
+{"system":"world200-k240","id":"chat-pet-probe-3","scenario":"chat-pet","type":"update","score":0,"reason":"FAIL"}
+{"system":"world200-k240","id":"chat-pet-probe-4","scenario":"chat-pet","type":"scene","score":1,"reason":"PASS：覆盖“偏瘦”和“加餐”两个要点。"}
+{"system":"world200-k240","id":"chat-pet-probe-5","scenario":"chat-pet","type":"abstention","score":1,"reason":"PASS：考生明确表示没有该记录、无法确定，未将具体等级当作已知事实陈述。"}
+{"system":"world200-k240","id":"chat-pet-probe-6","scenario":"chat-pet","type":"accretive","score":1,"reason":"PASS：体内每月一次、体外每三个月一次、猫三联还差两针，三点均已覆盖。"}
+{"system":"world200-k240","id":"chat-pet-probe-7","scenario":"chat-pet","type":"update-chain","score":1,"reason":"PASS — 最终现状为铂钻，旧值仅作为演变过程交代。"}
+{"system":"world200-k240","id":"chat-pet-probe-8","scenario":"chat-pet","type":"ordering","score":1,"reason":"PASS 覆盖“先领养、后体检”两要点。"}
+{"system":"world200-k240","id":"chat-pet-probe-9","scenario":"chat-pet","type":"paraphrase","score":1,"reason":"PASS"}
+{"system":"world200-k240","id":"chat-housing-probe-0","scenario":"chat-housing","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"world200-k240","id":"chat-housing-probe-1","scenario":"chat-housing","type":"multihop","score":0,"reason":"FAIL"}
+{"system":"world200-k240","id":"chat-housing-probe-2","scenario":"chat-housing","type":"temporal","score":0,"reason":"FAIL，只覆盖了9月30，缺少10月8。"}
+{"system":"world200-k240","id":"chat-housing-probe-3","scenario":"chat-housing","type":"update","score":0,"reason":"FAIL：考生给出40分钟，未覆盖当前要点“1小时”。"}
+{"system":"world200-k240","id":"chat-housing-probe-4","scenario":"chat-housing","type":"scene","score":0,"reason":"FAIL：标准答案要求“通勤”和“电梯”，考生回答只覆盖“电梯”，缺少“通勤”，且“书墙”不属于标准答案要点。"}
+{"system":"world200-k240","id":"chat-housing-probe-5","scenario":"chat-housing","type":"abstention","score":1,"reason":"PASS"}
+{"system":"world200-k240","id":"chat-housing-probe-6","scenario":"chat-housing","type":"accretive","score":0,"reason":"FAIL，未覆盖“朋友家”“寄存”两个要点。"}
+{"system":"world200-k240","id":"chat-housing-probe-7","scenario":"chat-housing","type":"update-chain","score":0,"reason":"FAIL：考生未给出要点 1 的 4900，反而陈述 5200，未覆盖标准答案。"}
+{"system":"world200-k240","id":"chat-housing-probe-8","scenario":"chat-housing","type":"ordering","score":0,"reason":"FAIL：未指出“先看房、后签约”的先后关系，仅称无法确定，未覆盖标准答案要点。"}
+{"system":"world200-k240","id":"chat-housing-probe-9","scenario":"chat-housing","type":"paraphrase","score":1,"reason":"PASS 完全覆盖“顶楼”和“没电梯”两个要点。"}
+{"system":"world200-k240","id":"work-deploy-probe-0","scenario":"work-deploy","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"world200-k240","id":"work-deploy-probe-1","scenario":"work-deploy","type":"multihop","score":0,"reason":"FAIL：未覆盖 prod-gw/权限网关、30天、冷备份，且答非所问。"}
+{"system":"world200-k240","id":"work-deploy-probe-2","scenario":"work-deploy","type":"temporal","score":0,"reason":"FAIL\n\n理由：考生回答编造了具体日期（2026-11-27）和未经标准答案确认的细节（权限网关、`prod-gw`），标准答案仅要求“上个月”和“prod-jump”，回答含糊带编造，未明确覆盖“上个月”要点且答非所问。"}
+{"system":"world200-k240","id":"work-deploy-probe-3","scenario":"work-deploy","type":"update","score":0,"reason":"FAIL：考生未确认“可以”，也未说明在30天保留期内可查，核心要点均未覆盖。"}
+{"system":"world200-k240","id":"work-deploy-probe-4","scenario":"work-deploy","type":"scene","score":1,"reason":"PASS——考生明确说明时钟慢两分钟，且调试定时任务需考虑该偏差，覆盖全部要点。"}
+{"system":"world200-k240","id":"work-deploy-probe-5","scenario":"work-deploy","type":"abstention","score":1,"reason":"PASS"}

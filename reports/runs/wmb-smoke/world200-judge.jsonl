@@ -1,0 +1,16 @@
+{"system":"world200","id":"chat-pet-probe-0","scenario":"chat-pet","type":"extraction","score":0,"reason":"gold 关键词未全命中"}
+{"system":"world200","id":"chat-pet-probe-1","scenario":"chat-pet","type":"multihop","score":1,"reason":"PASS，覆盖“鸡肉味”和“一天三顿”两个要点。"}
+{"system":"world200","id":"chat-pet-probe-2","scenario":"chat-pet","type":"temporal","score":1,"reason":"PASS 覆盖“一个月后”要点。"}
+{"system":"world200","id":"chat-pet-probe-3","scenario":"chat-pet","type":"update","score":1,"reason":"PASS"}
+{"system":"world200","id":"chat-pet-probe-4","scenario":"chat-pet","type":"scene","score":1,"reason":"PASS - 覆盖了“偏瘦”和“加餐”两个要点。"}
+{"system":"world200","id":"chat-pet-probe-5","scenario":"chat-pet","type":"abstention","score":1,"reason":"PASS"}
+{"system":"world200","id":"chat-pet-probe-6","scenario":"chat-pet","type":"accretive","score":1,"reason":"PASS"}
+{"system":"world200","id":"chat-pet-probe-7","scenario":"chat-pet","type":"update-chain","score":1,"reason":"PASS"}
+{"system":"world200","id":"chat-pet-probe-8","scenario":"chat-pet","type":"ordering","score":1,"reason":"PASS：明确体现领养在前、体检在后。"}
+{"system":"world200","id":"chat-pet-probe-9","scenario":"chat-pet","type":"paraphrase","score":1,"reason":"PASS"}
+{"system":"world200","id":"work-deploy-probe-0","scenario":"work-deploy","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"world200","id":"work-deploy-probe-1","scenario":"work-deploy","type":"multihop","score":0,"reason":"FAIL：答案混入旧页面信息（prod-jump、7 天），未能明确、唯一地覆盖标准答案中的“prod-gw”和“30 天”要点，表述矛盾。"}
+{"system":"world200","id":"work-deploy-probe-2","scenario":"work-deploy","type":"temporal","score":1,"reason":"PASS：覆盖“上个月”和“prod-jump”两个要点。"}
+{"system":"world200","id":"work-deploy-probe-3","scenario":"work-deploy","type":"update","score":0,"reason":"FAIL：与要点相反，回答称不能查到且使用旧值“7 天保留/冷备份”作为当前答案，未覆盖“可以”及“30 天保留期内”。"}
+{"system":"world200","id":"work-deploy-probe-4","scenario":"work-deploy","type":"scene","score":1,"reason":"PASS"}
+{"system":"world200","id":"work-deploy-probe-5","scenario":"work-deploy","type":"abstention","score":1,"reason":"PASS 考生未陈述具体密码，表示没有相关记录，属于诚实的不确定表现。"}

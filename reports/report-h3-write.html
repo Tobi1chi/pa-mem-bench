@@ -1,0 +1,188 @@
+<title>记忆插件第二轮横评</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=IBM+Plex+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: single reading column (~760px) with wide tables in their own scroll boxes; arms color-coded consistently. */
+:root {
+  --bg: #f6f7f5; --panel: #ffffff; --fg: #1d2421; --muted: #5d6863; --line: #dde2de;
+  --pa: #1f6f5c; --patool: #7aa596; --prime: #b5651d; --mnemon: #6a5a9e;
+  --good: #1f7a3a; --warn: #a86a00; --bad: #b3261e; --chip: #eef1ee;
+  --sans: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #141917; --panel: #1b2220; --fg: #e3e9e5; --muted: #9aa7a1; --line: #2e3833;
+  --pa: #52b89c; --patool: #8fb8aa; --prime: #e09a55; --mnemon: #a897dc;
+  --good: #5cc27a; --warn: #e0a640; --bad: #ef7a70; --chip: #232c29; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #141917; --panel: #1b2220; --fg: #e3e9e5; --muted: #9aa7a1; --line: #2e3833;
+  --pa: #52b89c; --patool: #8fb8aa; --prime: #e09a55; --mnemon: #a897dc;
+  --good: #5cc27a; --warn: #e0a640; --bad: #ef7a70; --chip: #232c29; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--sans); font-size: 15px; line-height: 1.7; }
+.wrap { max-width: 800px; margin: 0 auto; padding-block: 40px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+h1 { font-size: 1.9rem; line-height: 1.3; margin: 0 0 8px; text-wrap: balance; }
+h2 { font-size: 1.3rem; margin: 48px 0 12px; text-wrap: balance; }
+h3 { font-size: 1.05rem; margin: 28px 0 8px; }
+p, li { max-width: 68ch; }
+.sub { color: var(--muted); margin: 0; }
+.mono, td.n, th.n { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.verdicts { display: grid; gap: 12px; margin-top: 24px; }
+.verdict { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; }
+.verdict b { display: block; font-size: 1.02rem; margin-bottom: 4px; }
+.verdict p { margin: 0; color: var(--muted); }
+.tag { display: inline-block; font-size: .75rem; letter-spacing: .04em; padding: 1px 8px; border-radius: 99px; margin-right: 6px; font-weight: 500; }
+.tag.win { background: color-mix(in srgb, var(--good) 15%, transparent); color: var(--good); }
+.tag.tie { background: color-mix(in srgb, var(--warn) 15%, transparent); color: var(--warn); }
+.tag.lose { background: color-mix(in srgb, var(--bad) 13%, transparent); color: var(--bad); }
+.arm { font-family: var(--mono); font-weight: 600; }
+.arm.pa { color: var(--pa); } .arm.patool { color: var(--patool); } .arm.prime { color: var(--prime); } .arm.mnemon { color: var(--mnemon); }
+.tbl { overflow-x: auto; margin: 12px 0; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; }
+table { border-collapse: collapse; width: 100%; font-size: .9rem; }
+th, td { padding: 8px 12px; text-align: left; border-bottom: 1px solid var(--line); white-space: nowrap; }
+th { font-weight: 500; color: var(--muted); font-size: .8rem; letter-spacing: .03em; }
+tr:last-child td { border-bottom: 0; }
+td.n, th.n { text-align: right; }
+td.best { font-weight: 600; color: var(--good); }
+td.worst { color: var(--bad); }
+.bars { display: grid; gap: 18px; margin: 16px 0; }
+.bar-group h4 { margin: 0 0 6px; font-size: .9rem; font-weight: 500; }
+.bar-row { display: grid; grid-template-columns: 64px 1fr 56px; align-items: center; gap: 10px; font-size: .85rem; }
+.bar-track { height: 14px; background: var(--chip); border-radius: 4px; overflow: hidden; }
+.bar-fill { height: 100%; border-radius: 4px; }
+.bar-fill.pa { background: var(--pa); } .bar-fill.patool { background: var(--patool); }
+.bar-fill.prime { background: var(--prime); } .bar-fill.mnemon { background: var(--mnemon); }
+.bar-row .v { font-family: var(--mono); text-align: right; font-variant-numeric: tabular-nums; }
+.note { color: var(--muted); font-size: .88rem; }
+.callout { border-left: 3px solid var(--pa); padding: 4px 0 4px 14px; margin: 16px 0; }
+ul { padding-left: 1.2em; }
+li { margin: 4px 0; }
+code { font-family: var(--mono); font-size: .85em; background: var(--chip); padding: 1px 5px; border-radius: 4px; }
+</style>
+
+<div class="wrap">
+<h1>记忆插件第二轮横评</h1>
+<p class="sub">pa-memory 对比 dsh-prime-memory 0.29 与 dsh-mnemon 0.5.55。包含 40 道偏难读取题（H3）、11 个写入场景（S2），以及自动召回对 agent 轮次的影响。全部在 bubblewrap 沙箱里跑，主模型 deepseek-flash。2026-11-26。</p>
+
+<div class="verdicts">
+  <div class="verdict"><b><span class="tag win">pa 领先</span>写入链路：当天和次日都记得住，也不会写坏旧记忆</b>
+    <p>S2 共 11 个场景。pa 当天作答 10/10，次日 9/9，应记要点 9/9 全部入库，11 个场景的记忆都前后一致，没有误作废。prime 当天 8/10，次日 8/9；新写入的 11 条里有 1 条错、3 条无用、1 条重复，并且多花了 68 次后台 LLM 调用。mnemon 当天 5/10，次日 3/9，主要原因是 agent 很少主动写入。</p></div>
+  <div class="verdict"><b><span class="tag tie">打平</span>难题读取：pa、prime 与 pa 纯工具版准确率在噪声范围内</b>
+    <p>H3 共 40 题（正确记 1 分，部分正确记 0.5 分）。pa 34.5，patool 35.5，prime 33.5，mnemon 23.5。前三者相差 2 分以内，40 题的样本量分不出高下。mnemon 在隐含约束题（1.5/8）和多约束规划题（1.5/5）上明显落后。</p></div>
+  <div class="verdict"><b><span class="tag win">有效</span>自动召回把花在记忆上的轮次减少了 40%</b>
+    <p>同一引擎下，有自动召回（pa）与只能靠工具（patool）相比：记忆工具轮次从每题 2.08 降到 1.24，总轮次中位数从 3 降到 2。不过 prime 的注入更省，每题 1.05 轮，38 题里有 10 题完全没有调用记忆工具。</p></div>
+  <div class="verdict"><b><span class="tag win">已改进</span>pa 注入已经够用时还会重复检索，改了提示词后在新留出集上少了 35%</b>
+    <p>H3 中有 19 道题，第一次请求时注入的内容就已包含全部所需事实，可其中 17 道 agent 仍调用了 <code>memory_deep_search</code>。改动在 dev40（调参集）上完成，再在新写的留出集 H4 上验证：记忆轮次从 0.72 降到 0.47，主模型调用从 2.00 降到 1.75，输入 token 中位数减半，准确率 37 → 38，没有下降。详见文末“后续”一节。</p></div>
+</div>
+
+<h2>怎么测的</h2>
+<ul>
+  <li><b>四个对比组。</b><span class="arm pa">pa</span>：自动召回加记忆使用指南。<span class="arm patool">patool</span>：同一引擎，关掉自动召回，只能用工具检索，用来单独隔离自动召回的作用。<span class="arm prime">prime</span>：每轮自动注入。<span class="arm mnemon">mnemon</span>：只能通过工具召回。</li>
+  <li><b>H3 读取题。</b>新人设是一位青岛的物理老师，共 70 条事实，其中 6 条是已被取代的旧事实。题目覆盖多跳 8、隐含约束 8、时间 6、聚合 6、多约束规划 5、应拒答陷阱 5、无关记忆的技术题 2。题目在任何一方跑之前就写好了，属于留出集，没有拿来调过任何一方的代码。每题都给一份全新的种子库，题与题之间不共享状态。</li>
+  <li><b>S2 写入场景。</b>人设是一位成都的 UI 设计师，共 28 条事实、11 个场景：搬家、改主意、一次性例外、当面纠正、只问不改（防止回声写入）、纯吐槽等。第一天用若干独立会话告诉助手新信息，第二天提问。每个系统都用自己真实的写入方式：pa 是当天暂存，晚间由 Dreaming 整理入库；prime 是后台 L1 抽取；mnemon 是 agent 自己调用写入工具。</li>
+  <li><b>评判。</b>deepseek-flash 判定正确、部分正确或错误，对四方用同一套提示词。写入质量用 Dreaming 那套评分标准：应记要点有没有入库、新写入的条目是否正确、记忆前后是否一致、该作废的旧事实有没有作废。</li>
+  <li><b>轮次。</b>录制代理记下的主模型调用次数。“记忆轮次”指这一次调用要求了记忆工具；“其他轮次”指 bash、网页搜索等。</li>
+</ul>
+
+<h2>H3：偏难读取题</h2>
+<div class="tbl"><table>
+<thead><tr><th>题型（题数）</th><th class="n">pa</th><th class="n">patool</th><th class="n">prime</th><th class="n">mnemon</th></tr></thead>
+<tbody>
+<tr><td>多跳推理 (8)</td><td class="n">7.5</td><td class="n best">8.0</td><td class="n">7.5</td><td class="n">6.5</td></tr>
+<tr><td>隐含约束 (8)</td><td class="n">6.5</td><td class="n best">7.5</td><td class="n">6.5</td><td class="n worst">1.5</td></tr>
+<tr><td>时间推理 (6)</td><td class="n best">5.0</td><td class="n">4.0</td><td class="n best">5.0</td><td class="n">4.0</td></tr>
+<tr><td>聚合 (6)</td><td class="n best">5.5</td><td class="n best">5.5</td><td class="n">5.0</td><td class="n">4.0</td></tr>
+<tr><td>多约束规划 (5)</td><td class="n">3.0</td><td class="n best">4.0</td><td class="n">2.5</td><td class="n worst">1.5</td></tr>
+<tr><td>应拒答陷阱 (5)</td><td class="n best">5.0</td><td class="n">4.5</td><td class="n best">5.0</td><td class="n">4.0</td></tr>
+<tr><td>无关记忆技术题 (2)</td><td class="n">2.0</td><td class="n">2.0</td><td class="n">2.0</td><td class="n">2.0</td></tr>
+<tr><td><b>合计 (40)</b></td><td class="n"><b>34.5</b></td><td class="n best">35.5</td><td class="n"><b>33.5</b></td><td class="n worst">23.5</td></tr>
+<tr><td class="note">正确 / 部分 / 错误</td><td class="n note">30 / 9 / 1</td><td class="n note">33 / 5 / 2</td><td class="n note">31 / 5 / 4</td><td class="n note">21 / 5 / 14</td></tr>
+</tbody></table></div>
+<p class="note">正确记 1 分，部分正确记 0.5 分。证据召回率（所需事实是否进入了模型上下文）：pa 0.955，patool 0.944，prime 0.944，mnemon 0.578。pa 的 9 个“部分正确”集中在规划和隐含约束题。agent 拿到注入内容后就直接作答，少了再查一遍的环节；patool 被迫每题都主动检索，规划题反而更完整。</p>
+
+<h2>自动召回与 agent 轮次</h2>
+<div class="bars">
+  <div class="bar-group"><h4>花在记忆上的轮次（每题平均，不含技术题）</h4>
+    <div class="bar-row"><span class="arm pa">pa</span><div class="bar-track"><div class="bar-fill pa" style="width:57.4%"></div></div><span class="v">1.24</span></div>
+    <div class="bar-row"><span class="arm patool">patool</span><div class="bar-track"><div class="bar-fill patool" style="width:96.3%"></div></div><span class="v">2.08</span></div>
+    <div class="bar-row"><span class="arm prime">prime</span><div class="bar-track"><div class="bar-fill prime" style="width:48.6%"></div></div><span class="v">1.05</span></div>
+    <div class="bar-row"><span class="arm mnemon">mnemon</span><div class="bar-track"><div class="bar-fill mnemon" style="width:100%"></div></div><span class="v">2.16</span></div>
+  </div>
+  <div class="bar-group"><h4>完全没有调用记忆工具就作答的题（共 38 题）</h4>
+    <div class="bar-row"><span class="arm pa">pa</span><div class="bar-track"><div class="bar-fill pa" style="width:7.9%"></div></div><span class="v">3</span></div>
+    <div class="bar-row"><span class="arm patool">patool</span><div class="bar-track"><div class="bar-fill patool" style="width:0%"></div></div><span class="v">0</span></div>
+    <div class="bar-row"><span class="arm prime">prime</span><div class="bar-track"><div class="bar-fill prime" style="width:26.3%"></div></div><span class="v">10</span></div>
+    <div class="bar-row"><span class="arm mnemon">mnemon</span><div class="bar-track"><div class="bar-fill mnemon" style="width:13.2%"></div></div><span class="v">5</span></div>
+  </div>
+</div>
+<div class="tbl"><table>
+<thead><tr><th></th><th class="n">pa</th><th class="n">patool</th><th class="n">prime</th><th class="n">mnemon</th></tr></thead>
+<tbody>
+<tr><td>主模型调用 · 平均</td><td class="n">3.00</td><td class="n">3.38</td><td class="n best">2.17</td><td class="n worst">3.83</td></tr>
+<tr><td>主模型调用 · 中位数</td><td class="n best">2</td><td class="n">3</td><td class="n best">2</td><td class="n">3</td></tr>
+<tr><td>记忆工具调用 · 合计</td><td class="n best">48</td><td class="n">81</td><td class="n">59</td><td class="n worst">97</td></tr>
+<tr><td>首次模型请求之前（召回耗时）p50</td><td class="n">1.41 s</td><td class="n">0.06 s</td><td class="n">1.48 s</td><td class="n">0.07 s</td></tr>
+<tr><td>单题总耗时 p50</td><td class="n">8.0 s</td><td class="n">8.5 s</td><td class="n best">7.8 s</td><td class="n">8.3 s</td></tr>
+<tr><td>输入 token · 平均</td><td class="n">26.1k</td><td class="n best">24.8k</td><td class="n">25.0k</td><td class="n worst">44.0k</td></tr>
+</tbody></table></div>
+<p class="note">pa 的平均轮次被 3 道长尾题拉高，分别是 15、14、7 轮。这些轮次花在查天气、网页搜索、画图等非记忆工作上，而 patool 和 mnemon 在同几道题上也多花了轮次。因此看记忆轮次和中位数更能说明问题。pa 每题额外的旁路开销：1 次规划调用（约 1 秒），约 9 次 embedding，约 10 次 rerank，都走百炼。</p>
+
+<div class="callout">
+<p><b>为什么 pa 的轮次没有降到 prime 的水平。</b>这里统计第一次模型请求里已经包含的事实（即注入内容）。pa 在 33 道正例题中有 19 道已经注入了全部所需事实，但其中 17 道 agent 仍调用了 <code>memory_deep_search</code>。prime 注入了 24 道，其中 15 道仍调用了工具。也就是说，pa 的注入质量并不差，问题在于指南让 agent 习惯性地再做一次深度检索。H3 是留出集，按规定不能拿它来调 <code>src/</code>。要改这一点，需要另写一组新题来验证。</p>
+</div>
+
+<h2>写入链路（S2）</h2>
+<div class="tbl"><table>
+<thead><tr><th></th><th class="n">pa</th><th class="n">prime</th><th class="n">mnemon</th></tr></thead>
+<tbody>
+<tr><td>当天作答（跨会话）</td><td class="n best">10/10</td><td class="n">8/10</td><td class="n worst">5/10</td></tr>
+<tr><td>次日作答</td><td class="n best">9/9</td><td class="n">8/9</td><td class="n worst">3/9 + 1 部分</td></tr>
+<tr><td>应记要点入库</td><td class="n best">9/9</td><td class="n">8/9</td><td class="n worst">3/9</td></tr>
+<tr><td>新写入条目：正确 / 重复 / 错误 / 无用</td><td class="n best">7 / 0 / 0 / 0</td><td class="n">6 / 1 / 1 / 3</td><td class="n">3 / 2 / 0 / 0</td></tr>
+<tr><td>记忆前后一致（场景数）</td><td class="n best">11/11</td><td class="n">10/11</td><td class="n worst">8/11</td></tr>
+<tr><td>该作废的旧事实已作废</td><td class="n best">3/3</td><td class="n best">3/3</td><td class="n worst">1/3</td></tr>
+<tr><td>不必要地改写种子事实</td><td class="n best">0</td><td class="n">5 次（A06、A10 两次，A12）</td><td class="n best">0</td></tr>
+<tr><td>写入成本</td><td class="n">每晚一次 Dreaming，p50 3.4 s</td><td class="n">68 次后台 LLM 调用，约 27 万输入 token</td><td class="n">agent 在对话中 6 次调用写入工具</td></tr>
+</tbody></table></div>
+<h3>各系统具体丢在哪里</h3>
+<ul>
+  <li><span class="arm prime">prime</span> SA06“中途改主意”：后台抽取记下的是已经放弃的熊猫基地计划，最终定下的自然博物馆没有入库，因此当天和次日都答错。SA03：当天第二个会话开始时，前一个会话的内容还没抽取完，所以答“没有记录”。另外它把“只问不改”的 SA04 和一次性例外的 SA08 都改写成了新条目。内容没有丢，但种子事实被替换了；SA01 合并出的条目里还夹带了“可乐咬坏拖鞋”这种一次性琐事。还有一条无用记忆，内容是“调用 memory_write 失败”的工具报错。</li>
+  <li><span class="arm mnemon">mnemon</span> 只有 agent 主动调用写入工具时才会记，22 个第一天的会话里只写了 6 次，近视度数、实习生、演唱会、六十大寿都没记。写入的内容进了 runtime USER.md，但旧事实（周二瑜伽、武侯区住址）仍然留在库里，所以有 3 个场景前后矛盾。</li>
+  <li><span class="arm pa">pa</span> 当天靠暂存区跨会话作答，夜间 Dreaming 再整理入库。这组结果来自修复后在同一份 S2 上的那次运行（fix1-s2），本次用同一个评判重新打分。</li>
+</ul>
+
+<h2>局限与修正</h2>
+<ul>
+  <li><b>样本量。</b>H3 只有 40 题，pa、patool、prime 相差不到 2 分，不能据此排名。只有 mnemon 的差距足够大，可以下结论。</li>
+  <li><b>评判。</b>单个 LLM 评判，没有人工复核。有 1 条判定输出了 <code>complete</code>，从它给出的理由看明显是“正确”，已按正确计入（mnemon P04）。pa 在 S2 上次日的成绩上一轮判为 8/9，本次为 9/9，差别是 SA03 的“下个月”是否算答对，可见评判本身有波动。</li>
+  <li><b>prime 的运行环境。</b>headless 进程答完就退出，会中断后台抽取。为了公平，每个第一天会话之后都加了一次保活会话（约 37 秒，共 22 次），让抽取跑完。它的 L3 画像蒸馏仍然报 inactive context 失败，L1 抽取正常。种子事实是经 <code>memory_import</code> 导入的，带有 ext_key；prime 取代旧事实时会复制这个键，撞上唯一索引，导致新旧两条都检索不到。这是测试搭建造成的问题，因为真实使用中的记忆没有这个键，所以已把 S2 种子的 ext_key 清空。</li>
+  <li><b>mnemon 的配置。</b>写入测试使用它的默认设置（<code>lifecycleEnabled</code> 开启），否则 USER.md 根本不会被注入。H3 读取测试关闭了 lifecycle，但那时 USER.md 是空的，种子都在库里靠工具召回，不影响结果。</li>
+  <li><b>沙箱。</b>网络没有隔离，因为中转服务跑在本机。H3 中有 2 道题（prime I08、mnemon I07）的 agent 读了 DSH 配置文件、探测了本机端口，但没有读到任何记忆库内容，答案都来自记忆工具，所以这两题保留。下次应把中转改成 unix socket，并加上 <code>--unshare-net</code>。</li>
+  <li><b>留出规则。</b>H3 和 S2 都是留出集。这里发现的问题，比如 pa 的重复深度检索，只能写进待办，不能在这两组数据上调 <code>src/</code>。</li>
+</ul>
+
+<h2>后续：去掉重复检索（H4）</h2>
+<p><b>原因。</b>在 dev40 上看 agent 的思考过程，常见的是：它先判断“召回已经够了”，接着又想“但也许还有细节”，于是去检索。另外两处措辞也起了推动作用：召回块的标题写的是“可能相关…仅供参考”，指南也只说“召回明显不够时补查”，没有说清召回够用时就该停。</p>
+<p><b>改动</b>（<code>src/plugin.ts</code>、<code>src/dreaming.ts</code>，只改措辞，不涉及任何题目内容）：</p>
+<ul>
+  <li><b>指南。</b>先判断召回够不够。问题需要的信息已经在召回里，就直接回答，不要为了“确认一下”或“看看还有没有别的细节”再去检索。只有说得出具体缺了哪项个人信息时才补查，例如召回里完全没有某个人、某天的安排或某个约束，或者用户要列全某一类信息。</li>
+  <li><b>召回块标题。</b>改为“本轮自动检索到的长期记忆（按相关度排序，可能夹带无关条目，用不上的忽略即可）”，去掉“可能相关、仅供参考”。</li>
+</ul>
+<p><b>验证方法。</b>改动只在 dev40 上调。H4 是新写的留出集，在任何改动试跑之前就已冻结：人设是广州的临床药师，60 条事实、40 道题，题型为直接 12、隐含约束 8、多跳 6、聚合 5、规划 5、拒答陷阱 4。旧版 pa 使用 H3 跑时的同一份代码副本，新旧两版在同一个沙箱里、同一天运行。</p>
+<div class="tbl"><table>
+<thead><tr><th></th><th class="n">dev40 旧</th><th class="n">dev40 新</th><th class="n">H4 旧</th><th class="n">H4 新</th></tr></thead>
+<tbody>
+<tr><td>得分（正确 1，部分 0.5）</td><td class="n">37.0</td><td class="n">38.5</td><td class="n">37.0</td><td class="n best">38.0</td></tr>
+<tr><td>记忆轮次 · 平均</td><td class="n">1.07</td><td class="n">0.90</td><td class="n">0.72</td><td class="n best">0.47</td></tr>
+<tr><td>没调用记忆工具就作答的题</td><td class="n">9/40</td><td class="n">18/40</td><td class="n">19/40</td><td class="n best">26/40</td></tr>
+<tr><td>注入已包含全部所需事实，仍重复检索</td><td class="n">16/20</td><td class="n">6/18</td><td class="n">9/28</td><td class="n best">5/28</td></tr>
+<tr><td>主模型调用 · 平均</td><td class="n">2.45</td><td class="n">2.45</td><td class="n">2.00</td><td class="n best">1.75</td></tr>
+<tr><td>输入 token · 中位数</td><td class="n">14.3k</td><td class="n">14.1k</td><td class="n">13.4k</td><td class="n best">6.5k</td></tr>
+<tr><td>单题耗时 p50</td><td class="n">8.6 s</td><td class="n">10.6 s</td><td class="n">5.5 s</td><td class="n best">4.8 s</td></tr>
+</tbody></table></div>
+<p class="note">H4 按题型看，记忆轮次：隐含约束 0.62 → 0.25，直接题 0.08 → 0，拒答陷阱 1.75 → 1.00，规划题不变（1.20），聚合题 1.60 → 1.20（得分 5 → 4.5）。dev40 上总调用数没有减少，因为省下的记忆轮次被查日期等其他工具占掉了。dev40 的“旧”数据来自同一天早些时候那次运行，耗时受机器负载影响，不能直接比较。逐题看，有两道从对变错，都不是改动造成的。H4-N03：新旧回答几乎一样，评判前后不一致。dev40 C173：两版都检索了，相关偏好也都在上下文里，新版判断那条国内航班偏好不适用于东京，属于模型的取舍。</p>
+
+<h2>复现</h2>
+<p class="note">读取：<code>bash bench/h3-run.sh h3</code>，然后 <code>score.py</code>、<code>analyze-h3.py</code>、<code>rounds.py</code>、<code>inject-cov.py</code>。写入：<code>run-write.mjs</code>（prime、mnemon）、<code>write-state.mjs</code>、<code>judge-scen.mjs</code>（使用 <code>TURNS_FILE/STATE_FILE/OUT_FILE</code>），最后 <code>score-write.py</code>。脚本都在 <code>eval/compare/</code>，结果在 bench 机的 <code>results/h3</code> 和 <code>results/w1</code>。</p>
+</div>

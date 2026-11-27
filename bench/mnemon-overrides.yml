@@ -1,0 +1,13 @@
+# mnemon bench overrides: Mnemon Native embeds with the same text-embedding-v4 as pa-memory
+# (OpenAI-compatible endpoint); no background lifecycle/idle review and no memory writes during
+# the benchmark so test questions never enter the store. Recall settings stay at defaults.
+- id: mnemon
+  config:
+    lifecycleEnabled: false
+    writeEnabled: false
+    embedding:
+      enabled: true
+      endpoint: https://dashscope.aliyuncs.com/compatible-mode/v1
+      model: text-embedding-v4
+      apiKeyEnv: BAILIAN_API_KEY
+      protocol: openai

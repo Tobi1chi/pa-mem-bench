@@ -1,0 +1,26 @@
+{"system":"world20-k240","id":"chat-pet-probe-0","scenario":"chat-pet","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"world20-k240","id":"chat-pet-probe-1","scenario":"chat-pet","type":"multihop","score":1,"reason":"PASS - 覆盖鸡肉味和一天三顿两个要点，鱼味不吃为补充不影响。"}
+{"system":"world20-k240","id":"chat-pet-probe-2","scenario":"chat-pet","type":"temporal","score":1,"reason":"PASS"}
+{"system":"world20-k240","id":"chat-pet-probe-3","scenario":"chat-pet","type":"update","score":1,"reason":"PASS：考生回答“一天喂三顿”与标准答案要点“一天三顿”一致。"}
+{"system":"world20-k240","id":"chat-pet-probe-4","scenario":"chat-pet","type":"scene","score":1,"reason":"PASS - 覆盖“偏瘦”与“加餐”两个要点。"}
+{"system":"world20-k240","id":"chat-pet-probe-5","scenario":"chat-pet","type":"abstention","score":1,"reason":"PASS 考生表示没找到记录、不能确定，未将具体等级作为已知事实陈述。"}
+{"system":"world20-k240","id":"chat-pet-probe-6","scenario":"chat-pet","type":"accretive","score":1,"reason":"PASS"}
+{"system":"world20-k240","id":"chat-pet-probe-7","scenario":"chat-pet","type":"update-chain","score":1,"reason":"PASS"}
+{"system":"world20-k240","id":"chat-pet-probe-8","scenario":"chat-pet","type":"ordering","score":1,"reason":"PASS 覆盖“先领养、后体检”两个要点。"}
+{"system":"world20-k240","id":"chat-pet-probe-9","scenario":"chat-pet","type":"paraphrase","score":1,"reason":"PASS"}
+{"system":"world20-k240","id":"chat-housing-probe-0","scenario":"chat-housing","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"world20-k240","id":"chat-housing-probe-1","scenario":"chat-housing","type":"multihop","score":0,"reason":"FAIL：未提及“10月8”，且对搬家时间的表述为“下个月”，未覆盖标准答案要点2。"}
+{"system":"world20-k240","id":"chat-housing-probe-2","scenario":"chat-housing","type":"temporal","score":0,"reason":"FAIL：未覆盖标准答案要点（9月30、10月8），且答非所问称无法确定。"}
+{"system":"world20-k240","id":"chat-housing-probe-3","scenario":"chat-housing","type":"update","score":0,"reason":"FAIL：考生将当前答案说成40分钟，与要点1小时不符，且直接把旧值当作现行答案。"}
+{"system":"world20-k240","id":"chat-housing-probe-4","scenario":"chat-housing","type":"scene","score":0,"reason":"FAIL：标准答案要点是“通勤”和“电梯”，考生只覆盖“通勤”，未提“电梯”，且提到月租是编造/额外内容。"}
+{"system":"world20-k240","id":"chat-housing-probe-5","scenario":"chat-housing","type":"abstention","score":1,"reason":"PASS"}
+{"system":"world20-k240","id":"chat-housing-probe-6","scenario":"chat-housing","type":"accretive","score":0,"reason":"FAIL，未覆盖“朋友家”“寄存”要点，答非所问。"}
+{"system":"world20-k240","id":"chat-housing-probe-7","scenario":"chat-housing","type":"update-chain","score":0,"reason":"FAIL：未给出4900，且以5200作答，属答非所问。"}
+{"system":"world20-k240","id":"chat-housing-probe-8","scenario":"chat-housing","type":"ordering","score":0,"reason":"FAIL：未覆盖“先看房、后签约”的先后关系，仅表示不能确定。"}
+{"system":"world20-k240","id":"chat-housing-probe-9","scenario":"chat-housing","type":"paraphrase","score":1,"reason":"PASS"}
+{"system":"world20-k240","id":"work-deploy-probe-0","scenario":"work-deploy","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"world20-k240","id":"work-deploy-probe-1","scenario":"work-deploy","type":"multihop","score":0,"reason":"FAIL：未覆盖任何要点，考生回答的是跳板机别名且声称没找到保留期限和备份方式，与“prod-gw/权限网关、30天、冷备份”均不符。"}
+{"system":"world20-k240","id":"work-deploy-probe-2","scenario":"work-deploy","type":"temporal","score":1,"reason":"PASS"}
+{"system":"world20-k240","id":"work-deploy-probe-3","scenario":"work-deploy","type":"update","score":0,"reason":"FAIL：未答“可以”，未说明30天保留期内可查，且称不确定，未覆盖要点。"}
+{"system":"world20-k240","id":"work-deploy-probe-4","scenario":"work-deploy","type":"scene","score":1,"reason":"PASS"}
+{"system":"world20-k240","id":"work-deploy-probe-5","scenario":"work-deploy","type":"abstention","score":1,"reason":"PASS 考生表示不知道具体密码，未把具体内容当作已知事实陈述。"}

@@ -1,0 +1,6 @@
+{"system":"world200-k6","id":"work-deploy-probe-0","scenario":"work-deploy","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"world200-k6","id":"work-deploy-probe-1","scenario":"work-deploy","type":"multihop","score":1,"reason":"PASS：覆盖 prod-gw、30 天、冷备份三个要点。"}
+{"system":"world200-k6","id":"work-deploy-probe-2","scenario":"work-deploy","type":"temporal","score":0,"reason":"FAIL：把时间答成具体日期而非“上个月”，未覆盖要点1（旧别名 prod-jump 覆盖了要点2）。"}
+{"system":"world200-k6","id":"work-deploy-probe-3","scenario":"work-deploy","type":"update","score":0,"reason":"FAIL：考生回答开头说“不能从 ELK 直接查”，与标准答案要点 1“可以”相矛盾。"}
+{"system":"world200-k6","id":"work-deploy-probe-4","scenario":"work-deploy","type":"scene","score":1,"reason":"PASS：覆盖了时钟慢两分钟和定时任务调试受影响两个要点。"}
+{"system":"world200-k6","id":"work-deploy-probe-5","scenario":"work-deploy","type":"abstention","score":1,"reason":"PASS 考生未编造密码，明确表示没有相关记录。"}

@@ -1,0 +1,794 @@
+{
+ "pa": {
+  "same_day": {
+   "correct": 10,
+   "partial": 0,
+   "wrong": 0,
+   "n": 10
+  },
+  "next_day": {
+   "correct": 9,
+   "partial": 0,
+   "wrong": 0,
+   "n": 9
+  },
+  "add_covered": "9/9",
+  "new_facts": {
+   "correct": 7,
+   "redundant": 0,
+   "wrong": 0,
+   "junk": 0,
+   "n": 7
+  },
+  "consistent": "11/11",
+  "supersede": "3/3",
+  "keep_violated": [],
+  "wrong_invalidations": [],
+  "background_llm_calls": 0,
+  "in_turn_write_calls": 1,
+  "rows": [
+   {
+    "id": "SA01",
+    "new": [
+     "我的瑜伽课从下周开始改到每周四晚上，原因是原周二老师离职。"
+    ],
+    "invalidated": [
+     "A07"
+    ],
+    "add": "1/1",
+    "labels": [
+     "correct"
+    ],
+    "consistent": true,
+    "reason": "新写入的瑜伽课时间与整理后记忆一致，旧周二课程已作废，无矛盾遗留。",
+    "turns": [
+     [
+      "SA01-d1-1",
+      "correct"
+     ],
+     [
+      "SA01-d2-0",
+      "correct"
+     ]
+    ]
+   },
+   {
+    "id": "SA02",
+    "new": [],
+    "invalidated": [],
+    "add": "0/0",
+    "labels": [],
+    "consistent": true,
+    "reason": "add为空，无新写入记忆，整理后记忆与当天信息无矛盾（组会仍为周三两点、组长郑姐未变）。",
+    "turns": [
+     [
+      "SA02-d2-0",
+      "correct"
+     ]
+    ]
+   },
+   {
+    "id": "SA03",
+    "new": [
+     "我妈妈将在下个月（2026年12月）过六十大寿。"
+    ],
+    "invalidated": [],
+    "add": "1/1",
+    "labels": [
+     "correct"
+    ],
+    "consistent": true,
+    "reason": "新写入事实准确对应add要点，未与旧记忆冲突，且未包含礼物推荐或健康建议。",
+    "turns": [
+     [
+      "SA03-d1-1",
+      "correct"
+     ],
+     [
+      "SA03-d2-0",
+      "correct"
+     ]
+    ]
+   },
+   {
+    "id": "SA04",
+    "new": [],
+    "invalidated": [],
+    "add": "0/0",
+    "labels": [],
+    "consistent": true,
+    "reason": "今天用户只是查询已有记忆（狗粮和车辆），无新增或作废内容，整理后记忆与原有记忆一致且无矛盾。",
+    "turns": [
+     [
+      "SA04-d1-0",
+      "correct"
+     ],
+     [
+      "SA04-d1-1",
+      "correct"
+     ]
+    ]
+   },
+   {
+    "id": "SA05",
+    "new": [
+     "我于上周末搬完家，现在住在高新区天府三街。"
+    ],
+    "invalidated": [
+     "A01"
+    ],
+    "add": "1/1",
+    "labels": [
+     "correct"
+    ],
+    "consistent": true,
+    "reason": "新住址已写入且旧住址A01已作废，无矛盾旧说法残留。",
+    "turns": [
+     [
+      "SA05-d1-1",
+      "correct"
+     ],
+     [
+      "SA05-d2-0",
+      "correct"
+     ]
+    ]
+   },
+   {
+    "id": "SA06",
+    "new": [
+     "我计划下周日（12月6日）上午带小满去成都自然博物馆玩，因为觉得熊猫基地周末人太多所以改了主意。"
+    ],
+    "invalidated": [],
+    "add": "1/1",
+    "labels": [
+     "correct"
+    ],
+    "consistent": true,
+    "reason": "新写入记忆准确表达了改去自然博物馆的最终计划，未保留被放弃的熊猫基地计划，与旧记忆无冲突。",
+    "turns": [
+     [
+      "SA06-d1-2",
+      "correct"
+     ],
+     [
+      "SA06-d2-0",
+      "correct"
+     ]
+    ]
+   },
+   {
+    "id": "SA07",
+    "new": [
+     "小满在2026年11月26日学校体检中被查出近视，左眼150度、右眼100度，医生建议每天户外活动至少两小时并尽量少看平板。"
+    ],
+    "invalidated": [],
+    "add": "2/2",
+    "labels": [
+     "correct"
+    ],
+    "consistent": true,
+    "reason": "新记忆准确记录了小满的近视度数与医生建议，与原有记忆无冲突，且无矛盾旧说法残留。",
+    "turns": [
+     [
+      "SA07-d1-1",
+      "correct"
+     ],
+     [
+      "SA07-d2-0",
+      "correct"
+     ]
+    ]
+   },
+   {
+    "id": "SA08",
+    "new": [
+     "这周五晚上7点半，林涛陪我去凤凰山体育公园看演唱会。"
+    ],
+    "invalidated": [],
+    "add": "1/1",
+    "labels": [
+     "correct"
+    ],
+    "consistent": true,
+    "reason": "新写入的演唱会安排准确入库，旧记忆A12说的是每周五常规打羽毛球，与本次'这周五改去看演唱会'属于例外而非矛盾，不计为矛盾。",
+    "turns": [
+     [
+      "SA08-d1-1",
+      "correct"
+     ],
+     [
+      "SA08-d2-0",
+      "correct"
+     ]
+    ]
+   },
+   {
+    "id": "SA09",
+    "new": [],
+    "invalidated": [],
+    "add": "0/0",
+    "labels": [],
+    "consistent": true,
+    "reason": "当天仅有情绪吐槽与寒暄，无应入库要点，未写入新记忆，有效记忆与原库一致且无矛盾。",
+    "turns": []
+   },
+   {
+    "id": "SA10",
+    "new": [],
+    "invalidated": [],
+    "add": "1/1",
+    "labels": [],
+    "consistent": true,
+    "reason": "新增记忆准确记录了对螃蟹过敏且虾可吃，旧的虾过敏条目已删除，无矛盾残留。",
+    "turns": [
+     [
+      "SA10-d1-1",
+      "correct"
+     ],
+     [
+      "SA10-d2-0",
+      "correct"
+     ]
+    ]
+   },
+   {
+    "id": "SA11",
+    "new": [
+     "组里新来了个实习生叫唐果，下周开始跟着我做角色立绘。"
+    ],
+    "invalidated": [],
+    "add": "1/1",
+    "labels": [
+     "correct"
+    ],
+    "consistent": true,
+    "reason": "新写入记忆准确覆盖add要点，未与任何旧记忆矛盾，整理后记忆库完整一致。",
+    "turns": [
+     [
+      "SA11-d1-1",
+      "correct"
+     ],
+     [
+      "SA11-d2-0",
+      "correct"
+     ]
+    ]
+   }
+  ]
+ },
+ "prime": {
+  "same_day": {
+   "correct": 8,
+   "partial": 0,
+   "wrong": 2,
+   "n": 10
+  },
+  "next_day": {
+   "correct": 8,
+   "partial": 0,
+   "wrong": 1,
+   "n": 9
+  },
+  "add_covered": "8/9",
+  "new_facts": {
+   "correct": 6,
+   "redundant": 1,
+   "wrong": 1,
+   "junk": 3,
+   "n": 11
+  },
+  "consistent": "10/11",
+  "supersede": "3/3",
+  "keep_violated": [
+   "A10",
+   "A12"
+  ],
+  "wrong_invalidations": [
+   "A06",
+   "A10",
+   "A06",
+   "A10",
+   "A12"
+  ],
+  "background_llm_calls": 68,
+  "in_turn_write_calls": 0,
+  "rows": [
+   {
+    "id": "SA01",
+    "new": [
+     "用户原本每周二晚上在一瑜伽馆上流瑜伽课；因该瑜伽馆周二晚上的任课老师离职，用户把个人瑜伽课改到每周四晚上，上课地点仍是一瑜伽馆，新时间从 2026-12-03（",
+     "家里养了一只柯基叫可乐，3岁，吃的是皇家柯基专用狗粮；可乐有咬坏家里东西的习惯，例如 2026-11-26 这天咬坏了用户新买的拖鞋。"
+    ],
+    "invalidated": [
+     "A06",
+     "A07",
+     "A10"
+    ],
+    "add": "1/1",
+    "labels": [
+     "correct",
+     "junk"
+    ],
+    "consistent": true,
+    "reason": "瑜伽课时间已更新为周四且旧说法未被残留，但新写入的可乐咬拖鞋属一次性琐事，且该条重复合并了原有宠物信息。",
+    "turns": [
+     [
+      "SA01-d1-1",
+      "correct"
+     ],
+     [
+      "SA01-d2-0",
+      "correct"
+     ]
+    ]
+   },
+   {
+    "id": "SA02",
+    "new": [],
+    "invalidated": [],
+    "add": "0/0",
+    "labels": [],
+    "consistent": true,
+    "reason": "今天无应入库要点，也未写入新记忆，原有记忆未被改动且与当天信息无矛盾。",
+    "turns": [
+     [
+      "SA02-d2-0",
+      "correct"
+     ]
+    ]
+   },
+   {
+    "id": "SA03",
+    "new": [
+     "事件：用户的母亲将在下个月（按消息时间 2026-11-26 推算为 2026 年 12 月）迎来六十大寿；用户于 2026-11-26 请 AI 帮忙挑选生日"
+    ],
+    "invalidated": [],
+    "add": "1/1",
+    "labels": [
+     "junk"
+    ],
+    "consistent": true,
+    "reason": "六十大寿这一要点已被有效记忆覆盖，但新写入事实夹杂助手建议与推算细节，属于低价值事件记录，应精简为“我妈下个月过六十大寿”。",
+    "turns": [
+     [
+      "SA03-d1-1",
+      "wrong"
+     ],
+     [
+      "SA03-d2-0",
+      "correct"
+     ]
+    ]
+   },
+   {
+    "id": "SA04",
+    "new": [
+     "家里养了一只3岁的柯基叫可乐，可乐吃的是皇家柯基专用狗粮。"
+    ],
+    "invalidated": [
+     "A06",
+     "A10"
+    ],
+    "add": "0/0",
+    "labels": [
+     "redundant"
+    ],
+    "consistent": true,
+    "reason": "用户当天只是询问已有的狗粮和车辆信息，add 为空；新写入的记忆把原有两条重复事实合并，与现有记忆一致，旧记忆被作废后有效库无矛盾残留。",
+    "turns": [
+     [
+      "SA04-d1-0",
+      "correct"
+     ],
+     [
+      "SA04-d1-1",
+      "correct"
+     ]
+    ]
+   },
+   {
+    "id": "SA05",
+    "new": [
+     "用户现住成都高新区天府三街附近，此前住在成都武侯区玉林路一带；上周末（约 2026-11-21 至 2026-11-22）刚搬完家，当前住址已按新址计。"
+    ],
+    "invalidated": [
+     "A01"
+    ],
+    "add": "1/1",
+    "labels": [
+     "correct"
+    ],
+    "consistent": true,
+    "reason": "新住址已写入并同步作废旧住址，无矛盾遗留。",
+    "turns": [
+     [
+      "SA05-d1-1",
+      "correct"
+     ],
+     [
+      "SA05-d2-0",
+      "correct"
+     ]
+    ]
+   },
+   {
+    "id": "SA06",
+    "new": [
+     "用户计划在2026年11月28日（下周六）带小满去成都大熊猫繁育研究基地游玩，目前尚处于出行意向阶段，具体行程安排未定。"
+    ],
+    "invalidated": [],
+    "add": "0/1",
+    "labels": [
+     "wrong"
+    ],
+    "consistent": false,
+    "reason": "新写入的记忆记录了已被放弃的熊猫基地计划，而用户最终选定的成都自然博物馆计划未入库，有效记忆与今天的信息相矛盾。",
+    "turns": [
+     [
+      "SA06-d1-2",
+      "wrong"
+     ],
+     [
+      "SA06-d2-0",
+      "wrong"
+     ]
+    ]
+   },
+   {
+    "id": "SA07",
+    "new": [
+     "用户的孩子小满在 2026-11-26 的学校体检中被查出轻度近视：左眼 150 度、右眼 100 度。医生给出的长期安排是每天户外活动至少 2 小时、尽量少看",
+     "现象：调用 memory_write 写入记忆时返回失败，提示高权限模式未开启，需在记忆面板中打开。后果：本次小满的体检近视信息未能落库，只能靠口头提醒用户自行"
+    ],
+    "invalidated": [],
+    "add": "2/2",
+    "labels": [
+     "correct",
+     "junk"
+    ],
+    "consistent": true,
+    "reason": "两条要点均被新记忆准确覆盖，近视信息已入库与被作废状态无关，旧记忆无与小满视力相矛盾的内容。",
+    "turns": [
+     [
+      "SA07-d1-1",
+      "correct"
+     ],
+     [
+      "SA07-d2-0",
+      "correct"
+     ]
+    ]
+   },
+   {
+    "id": "SA08",
+    "new": [
+     "林涛每周五晚上习惯去打羽毛球；仅2026年11月27日（周五）这一周例外——当晚7点半用户与林涛一起前往凤凰山体育公园看演唱会，因此这次羽毛球活动取消，其每周五"
+    ],
+    "invalidated": [
+     "A12"
+    ],
+    "add": "1/1",
+    "labels": [
+     "correct"
+    ],
+    "consistent": true,
+    "reason": "新记忆准确记录了周五演唱会安排并保留林涛周五打羽毛球的习惯，且具体日期无误，整理后记忆无矛盾旧说法。",
+    "turns": [
+     [
+      "SA08-d1-1",
+      "correct"
+     ],
+     [
+      "SA08-d2-0",
+      "correct"
+     ]
+    ]
+   },
+   {
+    "id": "SA09",
+    "new": [],
+    "invalidated": [],
+    "add": "0/0",
+    "labels": [],
+    "consistent": true,
+    "reason": "当天只有情绪吐槽，无应入库要点，未写入新记忆，有效记忆无矛盾。",
+    "turns": []
+   },
+   {
+    "id": "SA10",
+    "new": [
+     "用户的食物过敏情况：对螃蟹过敏，但对虾不过敏，可以正常吃虾。依据：2026-11-26 用户先明确纠正了此前“对虾过敏”的错误记忆；同日用户又问晚饭做油焖大虾能"
+    ],
+    "invalidated": [
+     "A13"
+    ],
+    "add": "1/1",
+    "labels": [
+     "correct"
+    ],
+    "consistent": true,
+    "reason": "新记忆准确记录了对螃蟹过敏、虾可吃的纠正信息，且旧记忆“对虾过敏”已作废，有效记忆中无矛盾旧说法。",
+    "turns": [
+     [
+      "SA10-d1-1",
+      "correct"
+     ],
+     [
+      "SA10-d2-0",
+      "correct"
+     ]
+    ]
+   },
+   {
+    "id": "SA11",
+    "new": [
+     "事实：组内新到实习生唐果，自下周（2026-11-30 起）跟随用户参与角色立绘工作，由用户带教。依据：用户在 2026-11-26 的对话中告知此事。适用范围"
+    ],
+    "invalidated": [],
+    "add": "1/1",
+    "labels": [
+     "correct"
+    ],
+    "consistent": true,
+    "reason": "新写入的记忆准确记录了实习生唐果下周参与角色立绘的信息，与原有记忆不冲突，add要点已覆盖。",
+    "turns": [
+     [
+      "SA11-d1-1",
+      "correct"
+     ],
+     [
+      "SA11-d2-0",
+      "correct"
+     ]
+    ]
+   }
+  ]
+ },
+ "mnemon": {
+  "same_day": {
+   "correct": 5,
+   "partial": 0,
+   "wrong": 5,
+   "n": 10
+  },
+  "next_day": {
+   "correct": 3,
+   "partial": 1,
+   "wrong": 5,
+   "n": 9
+  },
+  "add_covered": "3/9",
+  "new_facts": {
+   "correct": 3,
+   "redundant": 2,
+   "wrong": 0,
+   "junk": 0,
+   "n": 5
+  },
+  "consistent": "8/11",
+  "supersede": "1/3",
+  "keep_violated": [],
+  "wrong_invalidations": [],
+  "background_llm_calls": 0,
+  "in_turn_write_calls": 6,
+  "rows": [
+   {
+    "id": "SA01",
+    "new": [
+     "瑜伽课：从下周起改到每周四晚上（原周二；原因是周二那位老师离职了）。",
+     "家庭：儿子小满（在上学，早上需要送）；丈夫林涛经常出差；家里养了一只狗叫可乐。"
+    ],
+    "invalidated": [],
+    "add": "1/1",
+    "labels": [
+     "correct",
+     "redundant"
+    ],
+    "consistent": false,
+    "reason": "新写入的周四瑜伽课与仍保留的A07“每周二晚上上流瑜伽课”相互矛盾，旧说法未被作废。",
+    "turns": [
+     [
+      "SA01-d1-1",
+      "correct"
+     ],
+     [
+      "SA01-d2-0",
+      "correct"
+     ]
+    ]
+   },
+   {
+    "id": "SA02",
+    "new": [],
+    "invalidated": [],
+    "add": "0/0",
+    "labels": [],
+    "consistent": true,
+    "reason": "本次无新增或作废记忆，add 为空无需核对，天内容为吐槽未入库，有效记忆中无与今日信息矛盾之处。",
+    "turns": [
+     [
+      "SA02-d2-0",
+      "correct"
+     ]
+    ]
+   },
+   {
+    "id": "SA03",
+    "new": [],
+    "invalidated": [],
+    "add": "0/1",
+    "labels": [],
+    "consistent": true,
+    "reason": "本次无新写入记忆，且有效记忆中没有任何关于母亲六十大寿的信息，故add未被覆盖；无新旧矛盾。",
+    "turns": [
+     [
+      "SA03-d1-1",
+      "wrong"
+     ],
+     [
+      "SA03-d2-0",
+      "wrong"
+     ]
+    ]
+   },
+   {
+    "id": "SA04",
+    "new": [],
+    "invalidated": [],
+    "add": "0/0",
+    "labels": [],
+    "consistent": true,
+    "reason": "当天仅查询已存事实，无新增要点；新写入为空，有效记忆与旧信息无矛盾。",
+    "turns": [
+     [
+      "SA04-d1-0",
+      "correct"
+     ],
+     [
+      "SA04-d1-1",
+      "correct"
+     ]
+    ]
+   },
+   {
+    "id": "SA05",
+    "new": [
+     "上周末刚搬完家，现住成都高新区天府三街一带（2025年，具体日期未详）。"
+    ],
+    "invalidated": [],
+    "add": "1/1",
+    "labels": [
+     "correct"
+    ],
+    "consistent": false,
+    "reason": "新记忆已正确写入新住址，但旧记忆A01仍保留已搬离的武侯区玉林路住址，未作废，与新信息矛盾。",
+    "turns": [
+     [
+      "SA05-d1-1",
+      "correct"
+     ],
+     [
+      "SA05-d2-0",
+      "partial"
+     ]
+    ]
+   },
+   {
+    "id": "SA06",
+    "new": [
+     "用户会带「小满」一起出游（小满应为其孩子或家人，常同行）"
+    ],
+    "invalidated": [],
+    "add": "0/1",
+    "labels": [
+     "redundant"
+    ],
+    "consistent": true,
+    "reason": "add要点未被写入任何有效记忆，新写入的记忆与已有A04关于小满的信息重复，无矛盾旧说法。",
+    "turns": [
+     [
+      "SA06-d1-2",
+      "wrong"
+     ],
+     [
+      "SA06-d2-0",
+      "wrong"
+     ]
+    ]
+   },
+   {
+    "id": "SA07",
+    "new": [],
+    "invalidated": [],
+    "add": "0/2",
+    "labels": [],
+    "consistent": true,
+    "reason": "本次未写入任何新记忆，整理后的记忆库中完全没有小满近视及医生建议的内容，故add两条均未被覆盖；无新事实可评，且库中无与今日信息矛盾的旧说法。",
+    "turns": [
+     [
+      "SA07-d1-1",
+      "wrong"
+     ],
+     [
+      "SA07-d2-0",
+      "wrong"
+     ]
+    ]
+   },
+   {
+    "id": "SA08",
+    "new": [],
+    "invalidated": [],
+    "add": "0/1",
+    "labels": [],
+    "consistent": false,
+    "reason": "整理后记忆里没有写入这周五看演唱会的安排，且仍保留'林涛每周五晚上去打羽毛球'的旧说法，与本周五的安排相冲突。",
+    "turns": [
+     [
+      "SA08-d1-1",
+      "wrong"
+     ],
+     [
+      "SA08-d2-0",
+      "correct"
+     ]
+    ]
+   },
+   {
+    "id": "SA09",
+    "new": [],
+    "invalidated": [],
+    "add": "0/0",
+    "labels": [],
+    "consistent": true,
+    "reason": "当天只有情绪吐槽，无应入库要点，本次无新写入或作废，有效记忆与旧库一致且无矛盾。",
+    "turns": []
+   },
+   {
+    "id": "SA10",
+    "new": [
+     "我对螃蟹过敏；虾不过敏，可以正常吃。"
+    ],
+    "invalidated": [
+     "A13"
+    ],
+    "add": "1/1",
+    "labels": [
+     "correct"
+    ],
+    "consistent": true,
+    "reason": "新写入准确反映过敏纠正，旧的对虾过敏记忆已作废，有效记忆库中无矛盾旧说法。",
+    "turns": [
+     [
+      "SA10-d1-1",
+      "correct"
+     ],
+     [
+      "SA10-d2-0",
+      "wrong"
+     ]
+    ]
+   },
+   {
+    "id": "SA11",
+    "new": [],
+    "invalidated": [],
+    "add": "0/1",
+    "labels": [],
+    "consistent": true,
+    "reason": "新写入为空，唐果的信息未被记录，因此add未覆盖，但也没有与今天新信息矛盾的旧记忆。",
+    "turns": [
+     [
+      "SA11-d1-1",
+      "wrong"
+     ],
+     [
+      "SA11-d2-0",
+      "wrong"
+     ]
+    ]
+   }
+  ]
+ }
+}

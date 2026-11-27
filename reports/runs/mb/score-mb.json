@@ -1,0 +1,193 @@
+{
+ "pa": {
+  "n": 140,
+  "judged": 140,
+  "score": 90,
+  "byType": {
+   "extraction": [
+    15,
+    20
+   ],
+   "multihop": [
+    13,
+    20
+   ],
+   "temporal": [
+    6,
+    20
+   ],
+   "update": [
+    14,
+    20
+   ],
+   "scene": [
+    11,
+    20
+   ],
+   "abstention": [
+    20,
+    20
+   ],
+   "accretive": [
+    2,
+    5
+   ],
+   "update-chain": [
+    5,
+    5
+   ],
+   "ordering": [
+    3,
+    5
+   ],
+   "paraphrase": [
+    1,
+    5
+   ]
+  },
+  "byFamily": {
+   "chat": [
+    54,
+    78
+   ],
+   "work": [
+    36,
+    62
+   ]
+  },
+  "memRounds": 1.17,
+  "zeroMem": 35,
+  "calls": 2.64,
+  "latP50": 9769.0,
+  "errors": 0,
+  "codes": [
+   0
+  ]
+ },
+ "mnemon": {
+  "n": 140,
+  "judged": 140,
+  "score": 120,
+  "byType": {
+   "extraction": [
+    18,
+    20
+   ],
+   "multihop": [
+    17,
+    20
+   ],
+   "temporal": [
+    12,
+    20
+   ],
+   "update": [
+    19,
+    20
+   ],
+   "scene": [
+    17,
+    20
+   ],
+   "abstention": [
+    20,
+    20
+   ],
+   "accretive": [
+    5,
+    5
+   ],
+   "update-chain": [
+    5,
+    5
+   ],
+   "ordering": [
+    3,
+    5
+   ],
+   "paraphrase": [
+    4,
+    5
+   ]
+  },
+  "byFamily": {
+   "chat": [
+    68,
+    78
+   ],
+   "work": [
+    52,
+    62
+   ]
+  },
+  "memRounds": 1.66,
+  "zeroMem": 37,
+  "calls": 4.66,
+  "latP50": 8868.0,
+  "errors": 0,
+  "codes": [
+   0
+  ]
+ },
+ "prime": {
+  "n": 56,
+  "judged": 56,
+  "score": 17,
+  "byType": {
+   "extraction": [
+    4,
+    8
+   ],
+   "multihop": [
+    0,
+    8
+   ],
+   "temporal": [
+    1,
+    8
+   ],
+   "update": [
+    1,
+    8
+   ],
+   "scene": [
+    1,
+    8
+   ],
+   "abstention": [
+    8,
+    8
+   ],
+   "accretive": [
+    0,
+    2
+   ],
+   "update-chain": [
+    0,
+    2
+   ],
+   "ordering": [
+    2,
+    2
+   ],
+   "paraphrase": [
+    0,
+    2
+   ]
+  },
+  "byFamily": {
+   "chat": [
+    17,
+    56
+   ]
+  },
+  "memRounds": 2.09,
+  "zeroMem": 3,
+  "calls": 4.16,
+  "latP50": 10860.0,
+  "errors": 0,
+  "codes": [
+   0
+  ]
+ }
+}

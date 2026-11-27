@@ -1,0 +1,23 @@
+# built from a pa-mem checkout (scripts/build-pa-bundle.mjs)
+pa-bundle/
+# bench runtime state (sandbox homes, stores, workspaces, raw run output)
+node_modules/
+results/
+sbx-homes/
+sbx-data/
+sbx-ws/
+homes/
+data/
+ws/
+smoke/
+mnemon-data/
+# third-party package tarballs (see README)
+bench/*.tgz
+# caches and secrets
+.embed-cache.json
+**/__pycache__/
+.env
+.env.*
+*.db
+*.db-*
+.DS_Store

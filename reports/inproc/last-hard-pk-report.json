@@ -1,0 +1,1243 @@
+{
+  "timestamp": "2026-11-25T05:27:00.124Z",
+  "results": {
+    "hybrid_rerank": [
+      {
+        "id": "H01",
+        "category": "multi_intent_cross_domain",
+        "query": "下周出差要带电脑出门，顺便给酒店备注下睡觉要求，再提醒我下午买杯不踩雷的咖啡",
+        "expected": [
+          "F53",
+          "F68",
+          "F11"
+        ],
+        "actual": [
+          "F11",
+          "F53",
+          "F68"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 498
+      },
+      {
+        "id": "H02",
+        "category": "multi_intent_cross_domain",
+        "query": "周末回老家顺便给爸妈各带点礼物，有啥需要注意和避坑的",
+        "expected": [
+          "F21",
+          "F61"
+        ],
+        "actual": [
+          "F61",
+          "F21",
+          "F02"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.6666666666666666,
+        "forbiddenHit": [],
+        "latencyMs": 441
+      },
+      {
+        "id": "H03",
+        "category": "multi_intent_cross_domain",
+        "query": "下周二下午我能约大刘练个力量、顺便晚上吃顿川菜再喝杯鲜奶拿铁吗",
+        "expected": [
+          "F18",
+          "F64",
+          "F01",
+          "F25"
+        ],
+        "actual": [
+          "F64",
+          "F25"
+        ],
+        "pass": false,
+        "recall": 0.5,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 584
+      },
+      {
+        "id": "H04",
+        "category": "multi_intent_cross_domain",
+        "query": "帮我看看这月底和下个月初都有啥必须办的事别漏了",
+        "expected": [
+          "F05",
+          "F10",
+          "F13",
+          "F60"
+        ],
+        "actual": [
+          "F13",
+          "F05",
+          "F10",
+          "F21",
+          "F60"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.8,
+        "forbiddenHit": [],
+        "latencyMs": 670
+      },
+      {
+        "id": "H05",
+        "category": "multi_intent_cross_domain",
+        "query": "我打算重装下阿里云主机顺便配个python环境，规格端口和版本按我现在的来",
+        "expected": [
+          "F47",
+          "F59",
+          "F34"
+        ],
+        "actual": [
+          "F59",
+          "F47"
+        ],
+        "pass": false,
+        "recall": 0.6666666666666666,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 461
+      },
+      {
+        "id": "H06",
+        "category": "multi_intent_cross_domain",
+        "query": "我下个月想买双新跑鞋再换把新键盘放公司，帮我避避坑",
+        "expected": [
+          "F69",
+          "F40"
+        ],
+        "actual": [
+          "F69",
+          "F40",
+          "F55",
+          "F53",
+          "F07"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.4,
+        "forbiddenHit": [],
+        "latencyMs": 635
+      },
+      {
+        "id": "H07",
+        "category": "multi_intent_cross_domain",
+        "query": "元旦去大学室友那边玩，顺便带相机出门，帮我列下目的地和器材清单",
+        "expected": [
+          "F26",
+          "F27",
+          "F28",
+          "F29"
+        ],
+        "actual": [
+          "F27"
+        ],
+        "pass": false,
+        "recall": 0.25,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 394
+      },
+      {
+        "id": "H08",
+        "category": "multi_intent_cross_domain",
+        "query": "家里猫最近快没粮了顺便也快到打针时间了，牌子和医院一起发我",
+        "expected": [
+          "F06",
+          "F60"
+        ],
+        "actual": [
+          "F60",
+          "F06"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 492
+      },
+      {
+        "id": "H09",
+        "category": "multi_intent_cross_domain",
+        "query": "我准备周三下班从公司直接去静安体育馆打球，坐地铁过去大概多久、几点开打来着",
+        "expected": [
+          "F49",
+          "F39"
+        ],
+        "actual": [
+          "F39",
+          "F49",
+          "F04"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.6666666666666666,
+        "forbiddenHit": [],
+        "latencyMs": 303
+      },
+      {
+        "id": "H10",
+        "category": "multi_intent_cross_domain",
+        "query": "帮我把每个月固定要交的房租和软件订阅全拉个清单",
+        "expected": [
+          "F10",
+          "F36",
+          "F37"
+        ],
+        "actual": [
+          "F36",
+          "F10"
+        ],
+        "pass": false,
+        "recall": 0.6666666666666666,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 304
+      },
+      {
+        "id": "H11",
+        "category": "deep_implicit",
+        "query": "刚吃了口带花生碎的拌面嗓子有点痒，我是不是以前说过不能吃这个",
+        "expected": [
+          "F02"
+        ],
+        "actual": [
+          "F02"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 373
+      },
+      {
+        "id": "H12",
+        "category": "deep_implicit",
+        "query": "明天上午9点客户拉了个线上会，帮我看看合不合适接",
+        "expected": [
+          "F12"
+        ],
+        "actual": [
+          "F12",
+          "F05"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.5,
+        "forbiddenHit": [],
+        "latencyMs": 386
+      },
+      {
+        "id": "H13",
+        "category": "deep_implicit",
+        "query": "想趁今年底请假飞趟东南亚免签玩一周，证件上有没有啥雷",
+        "expected": [
+          "F45"
+        ],
+        "actual": [
+          "F45",
+          "F27"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.5,
+        "forbiddenHit": [],
+        "latencyMs": 313
+      },
+      {
+        "id": "H14",
+        "category": "deep_implicit",
+        "query": "给新电脑装开发环境，顺便配个写代码听歌的歌单，按我平时习惯来",
+        "expected": [
+          "F41",
+          "F50",
+          "F57"
+        ],
+        "actual": [
+          "F41",
+          "F50",
+          "F07"
+        ],
+        "pass": false,
+        "recall": 0.6666666666666666,
+        "precision": 0.6666666666666666,
+        "forbiddenHit": [],
+        "latencyMs": 442
+      },
+      {
+        "id": "H15",
+        "category": "deep_implicit",
+        "query": "最近看屏幕眼睛有点糊想重配副眼镜，顺便约个半年一次的洗牙",
+        "expected": [
+          "F44",
+          "F51"
+        ],
+        "actual": [
+          "F51",
+          "F44"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 432
+      },
+      {
+        "id": "H16",
+        "category": "deep_implicit",
+        "query": "我新项目缺个App界面设计想找熟人外包，顺便这周五晚上想约他去吃顿饭",
+        "expected": [
+          "F46",
+          "F70"
+        ],
+        "actual": [
+          "F46"
+        ],
+        "pass": false,
+        "recall": 0.5,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 372
+      },
+      {
+        "id": "H17",
+        "category": "tech_overlap_negative",
+        "query": "sqlite的WAL模式和rollback journal底层区别是啥？",
+        "expected": [],
+        "actual": [
+          "F15"
+        ],
+        "pass": false,
+        "recall": 0,
+        "precision": 0,
+        "forbiddenHit": [
+          "F15"
+        ],
+        "latencyMs": 301
+      },
+      {
+        "id": "H18",
+        "category": "tech_overlap_negative",
+        "query": "docker容器里overlay2存储驱动占满磁盘怎么安全清理",
+        "expected": [],
+        "actual": [
+          "F20"
+        ],
+        "pass": false,
+        "recall": 0,
+        "precision": 0,
+        "forbiddenHit": [
+          "F20"
+        ],
+        "latencyMs": 320
+      },
+      {
+        "id": "H19",
+        "category": "tech_overlap_negative",
+        "query": "python里uv和poetry的依赖解析算法有啥区别",
+        "expected": [],
+        "actual": [
+          "F34"
+        ],
+        "pass": false,
+        "recall": 0,
+        "precision": 0,
+        "forbiddenHit": [
+          "F34"
+        ],
+        "latencyMs": 315
+      },
+      {
+        "id": "H20",
+        "category": "tech_overlap_negative",
+        "query": "cloudflare pages和vercel在边缘冷启动上哪个更快",
+        "expected": [],
+        "actual": [
+          "F66",
+          "F31"
+        ],
+        "pass": false,
+        "recall": 0,
+        "precision": 0,
+        "forbiddenHit": [
+          "F66"
+        ],
+        "latencyMs": 303
+      },
+      {
+        "id": "H21",
+        "category": "tech_overlap_negative",
+        "query": "ssh端口转发的-L和-R参数老记混，简单举个例子讲下",
+        "expected": [],
+        "actual": [
+          "F47",
+          "F07"
+        ],
+        "pass": false,
+        "recall": 0,
+        "precision": 0,
+        "forbiddenHit": [
+          "F47"
+        ],
+        "latencyMs": 348
+      },
+      {
+        "id": "H22",
+        "category": "tech_overlap_negative",
+        "query": "node.js 24以后内置node:sqlite原生支持fts5全文索引吗",
+        "expected": [],
+        "actual": [
+          "F15",
+          "F08"
+        ],
+        "pass": false,
+        "recall": 0,
+        "precision": 0,
+        "forbiddenHit": [
+          "F15",
+          "F08"
+        ],
+        "latencyMs": 320
+      },
+      {
+        "id": "H23",
+        "category": "tech_overlap_negative",
+        "query": "帮我写个正则表达式匹配11位中国手机号就行",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 377
+      },
+      {
+        "id": "H24",
+        "category": "tech_overlap_negative",
+        "query": "最近AI圈都在聊的MCP协议大概是干嘛用的",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 394
+      },
+      {
+        "id": "H25",
+        "category": "adversarial_overreach",
+        "query": "唉最近加班加得脑子都木了，完全不想动",
+        "expected": [],
+        "actual": [
+          "F12",
+          "F21"
+        ],
+        "pass": false,
+        "recall": 0,
+        "precision": 0,
+        "forbiddenHit": [],
+        "latencyMs": 335
+      },
+      {
+        "id": "H26",
+        "category": "adversarial_overreach",
+        "query": "我之前提过我本科是在哪所大学毕业的来着？",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 325
+      },
+      {
+        "id": "H27",
+        "category": "adversarial_overreach",
+        "query": "我家里那台Switch游戏机放哪吃灰了来着",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 625
+      },
+      {
+        "id": "H28",
+        "category": "adversarial_overreach",
+        "query": "帮我查下我去年去三亚潜水拍的照片存哪了",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 326
+      },
+      {
+        "id": "H29",
+        "category": "adversarial_overreach",
+        "query": "我妹妹婚礼是几号来着，别忘了提前准备红包",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 520
+      },
+      {
+        "id": "H30",
+        "category": "adversarial_overreach",
+        "query": "我工商银行工资卡每个月几号发工资来着",
+        "expected": [],
+        "actual": [
+          "F38",
+          "F10"
+        ],
+        "pass": false,
+        "recall": 0,
+        "precision": 0,
+        "forbiddenHit": [
+          "F38",
+          "F10"
+        ],
+        "latencyMs": 369
+      }
+    ],
+    "qwen3.8-flash(2-layer-index)": [
+      {
+        "id": "H01",
+        "category": "multi_intent_cross_domain",
+        "query": "下周出差要带电脑出门，顺便给酒店备注下睡觉要求，再提醒我下午买杯不踩雷的咖啡",
+        "expected": [
+          "F53",
+          "F68",
+          "F11"
+        ],
+        "actual": [
+          "F11",
+          "F53",
+          "F68",
+          "F25"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.75,
+        "forbiddenHit": [],
+        "latencyMs": 2049,
+        "plan": {
+          "needMemory": true,
+          "directions": [
+            "出差携带电脑习惯",
+            "酒店睡眠环境偏好",
+            "咖啡口味偏好及避雷点"
+          ],
+          "isAggregation": false,
+          "todayNoteIds": []
+        }
+      },
+      {
+        "id": "H02",
+        "category": "multi_intent_cross_domain",
+        "query": "周末回老家顺便给爸妈各带点礼物，有啥需要注意和避坑的",
+        "expected": [
+          "F21",
+          "F61"
+        ],
+        "actual": [
+          "F61",
+          "F21",
+          "F02",
+          "F04"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.5,
+        "forbiddenHit": [],
+        "latencyMs": 2224,
+        "plan": {
+          "needMemory": true,
+          "directions": [
+            "父母饮食忌口与过敏",
+            "父亲高血压注意事项",
+            "母亲UI设计或真丝围巾偏好",
+            "老家地址及交通信息"
+          ],
+          "isAggregation": false,
+          "todayNoteIds": []
+        }
+      },
+      {
+        "id": "H03",
+        "category": "multi_intent_cross_domain",
+        "query": "下周二下午我能约大刘练个力量、顺便晚上吃顿川菜再喝杯鲜奶拿铁吗",
+        "expected": [
+          "F18",
+          "F64",
+          "F01",
+          "F25"
+        ],
+        "actual": [
+          "F25",
+          "F64",
+          "F01",
+          "F02"
+        ],
+        "pass": false,
+        "recall": 0.75,
+        "precision": 0.75,
+        "forbiddenHit": [],
+        "latencyMs": 1893,
+        "plan": {
+          "needMemory": true,
+          "directions": [
+            "大刘教练健身安排",
+            "川菜饮食偏好",
+            "乳糖不耐受与鲜奶拿铁禁忌"
+          ],
+          "isAggregation": false,
+          "todayNoteIds": []
+        }
+      },
+      {
+        "id": "H04",
+        "category": "multi_intent_cross_domain",
+        "query": "帮我看看这月底和下个月初都有啥必须办的事别漏了",
+        "expected": [
+          "F05",
+          "F10",
+          "F13",
+          "F60"
+        ],
+        "actual": [
+          "F27",
+          "F38",
+          "F24",
+          "F13",
+          "F05",
+          "F10"
+        ],
+        "pass": false,
+        "recall": 0.75,
+        "precision": 0.5,
+        "forbiddenHit": [],
+        "latencyMs": 1900,
+        "plan": {
+          "needMemory": true,
+          "directions": [
+            "月底还款日",
+            "下月初体检",
+            "元旦旅行计划"
+          ],
+          "isAggregation": false,
+          "todayNoteIds": []
+        }
+      },
+      {
+        "id": "H05",
+        "category": "multi_intent_cross_domain",
+        "query": "我打算重装下阿里云主机顺便配个python环境，规格端口和版本按我现在的来",
+        "expected": [
+          "F47",
+          "F59",
+          "F34"
+        ],
+        "actual": [
+          "F59",
+          "F47",
+          "F34"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 1778,
+        "plan": {
+          "needMemory": true,
+          "directions": [
+            "阿里云主机规格配置",
+            "Python环境版本及依赖管理",
+            "服务器端口开放规则"
+          ],
+          "isAggregation": false,
+          "todayNoteIds": []
+        }
+      },
+      {
+        "id": "H06",
+        "category": "multi_intent_cross_domain",
+        "query": "我下个月想买双新跑鞋再换把新键盘放公司，帮我避避坑",
+        "expected": [
+          "F69",
+          "F40"
+        ],
+        "actual": [
+          "F40",
+          "F69",
+          "F12",
+          "F55"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.5,
+        "forbiddenHit": [],
+        "latencyMs": 1731,
+        "plan": {
+          "needMemory": true,
+          "directions": [
+            "键盘静音红轴偏好",
+            "跑鞋尺码及黑白灰风格",
+            "公司通勤或办公环境约束"
+          ],
+          "isAggregation": false,
+          "todayNoteIds": []
+        }
+      },
+      {
+        "id": "H07",
+        "category": "multi_intent_cross_domain",
+        "query": "元旦去大学室友那边玩，顺便带相机出门，帮我列下目的地和器材清单",
+        "expected": [
+          "F26",
+          "F27",
+          "F28",
+          "F29"
+        ],
+        "actual": [
+          "F26",
+          "F27",
+          "F29",
+          "F28",
+          "F04",
+          "F42",
+          "F43"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.5714285714285714,
+        "forbiddenHit": [],
+        "latencyMs": 1264,
+        "plan": {
+          "needMemory": true,
+          "directions": [
+            "元旦旅行目的地",
+            "大学室友所在地",
+            "摄影器材清单",
+            "相机配件偏好"
+          ],
+          "isAggregation": true,
+          "todayNoteIds": []
+        }
+      },
+      {
+        "id": "H08",
+        "category": "multi_intent_cross_domain",
+        "query": "家里猫最近快没粮了顺便也快到打针时间了，牌子和医院一起发我",
+        "expected": [
+          "F06",
+          "F60"
+        ],
+        "actual": [
+          "F60",
+          "F06"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 1269,
+        "plan": {
+          "needMemory": true,
+          "directions": [
+            "猫粮品牌",
+            "宠物医院名称"
+          ],
+          "isAggregation": false,
+          "todayNoteIds": []
+        }
+      },
+      {
+        "id": "H09",
+        "category": "multi_intent_cross_domain",
+        "query": "我准备周三下班从公司直接去静安体育馆打球，坐地铁过去大概多久、几点开打来着",
+        "expected": [
+          "F49",
+          "F39"
+        ],
+        "actual": [
+          "F39",
+          "F49"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 1289,
+        "plan": {
+          "needMemory": true,
+          "directions": [
+            "静安体育馆打球时间",
+            "公司到静安体育馆地铁通勤时长"
+          ],
+          "isAggregation": false,
+          "todayNoteIds": []
+        }
+      },
+      {
+        "id": "H10",
+        "category": "multi_intent_cross_domain",
+        "query": "帮我把每个月固定要交的房租和软件订阅全拉个清单",
+        "expected": [
+          "F10",
+          "F36",
+          "F37"
+        ],
+        "actual": [
+          "F36",
+          "F10",
+          "F37",
+          "F15"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.75,
+        "forbiddenHit": [],
+        "latencyMs": 1615,
+        "plan": {
+          "needMemory": true,
+          "directions": [
+            "房租金额及支付方",
+            "软件订阅服务列表"
+          ],
+          "isAggregation": true,
+          "todayNoteIds": []
+        }
+      },
+      {
+        "id": "H11",
+        "category": "deep_implicit",
+        "query": "刚吃了口带花生碎的拌面嗓子有点痒，我是不是以前说过不能吃这个",
+        "expected": [
+          "F02"
+        ],
+        "actual": [
+          "F02",
+          "F01",
+          "F25"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.3333333333333333,
+        "forbiddenHit": [],
+        "latencyMs": 1611,
+        "plan": {
+          "needMemory": true,
+          "directions": [
+            "花生过敏史",
+            "饮食忌口偏好"
+          ],
+          "isAggregation": false,
+          "todayNoteIds": []
+        }
+      },
+      {
+        "id": "H12",
+        "category": "deep_implicit",
+        "query": "明天上午9点客户拉了个线上会，帮我看看合不合适接",
+        "expected": [
+          "F12"
+        ],
+        "actual": [
+          "F12",
+          "F05",
+          "F18"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.3333333333333333,
+        "forbiddenHit": [],
+        "latencyMs": 1444,
+        "plan": {
+          "needMemory": true,
+          "directions": [
+            "会议偏好与作息",
+            "客户老王合同状态",
+            "外包项目排期"
+          ],
+          "isAggregation": false,
+          "todayNoteIds": []
+        }
+      },
+      {
+        "id": "H13",
+        "category": "deep_implicit",
+        "query": "想趁今年底请假飞趟东南亚免签玩一周，证件上有没有啥雷",
+        "expected": [
+          "F45"
+        ],
+        "actual": [
+          "F45",
+          "F27"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.5,
+        "forbiddenHit": [],
+        "latencyMs": 1151,
+        "plan": {
+          "needMemory": true,
+          "directions": [
+            "护照有效期",
+            "出境旅行偏好",
+            "东南亚免签政策"
+          ],
+          "isAggregation": false,
+          "todayNoteIds": []
+        }
+      },
+      {
+        "id": "H14",
+        "category": "deep_implicit",
+        "query": "给新电脑装开发环境，顺便配个写代码听歌的歌单，按我平时习惯来",
+        "expected": [
+          "F41",
+          "F50",
+          "F57"
+        ],
+        "actual": [
+          "F50",
+          "F41",
+          "F07"
+        ],
+        "pass": false,
+        "recall": 0.6666666666666666,
+        "precision": 0.6666666666666666,
+        "forbiddenHit": [],
+        "latencyMs": 1347,
+        "plan": {
+          "needMemory": true,
+          "directions": [
+            "开发环境配置偏好",
+            "音乐偏好与歌单习惯"
+          ],
+          "isAggregation": false,
+          "todayNoteIds": []
+        }
+      },
+      {
+        "id": "H15",
+        "category": "deep_implicit",
+        "query": "最近看屏幕眼睛有点糊想重配副眼镜，顺便约个半年一次的洗牙",
+        "expected": [
+          "F44",
+          "F51"
+        ],
+        "actual": [
+          "F51",
+          "F44"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 1477,
+        "plan": {
+          "needMemory": true,
+          "directions": [
+            "配镜/近视/散光",
+            "洗牙/牙科/瑞尔齿科"
+          ],
+          "isAggregation": false,
+          "todayNoteIds": []
+        }
+      },
+      {
+        "id": "H16",
+        "category": "deep_implicit",
+        "query": "我新项目缺个App界面设计想找熟人外包，顺便这周五晚上想约他去吃顿饭",
+        "expected": [
+          "F46",
+          "F70"
+        ],
+        "actual": [
+          "F46",
+          "F70",
+          "F02",
+          "F01"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.5,
+        "forbiddenHit": [],
+        "latencyMs": 1235,
+        "plan": {
+          "needMemory": true,
+          "directions": [
+            "UI设计外包熟人",
+            "周五聚餐饮食偏好"
+          ],
+          "isAggregation": false,
+          "todayNoteIds": []
+        }
+      },
+      {
+        "id": "H17",
+        "category": "tech_overlap_negative",
+        "query": "sqlite的WAL模式和rollback journal底层区别是啥？",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 888,
+        "plan": {
+          "needMemory": false,
+          "directions": [],
+          "isAggregation": false,
+          "todayNoteIds": []
+        }
+      },
+      {
+        "id": "H18",
+        "category": "tech_overlap_negative",
+        "query": "docker容器里overlay2存储驱动占满磁盘怎么安全清理",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 688,
+        "plan": {
+          "needMemory": false,
+          "directions": [],
+          "isAggregation": false,
+          "todayNoteIds": []
+        }
+      },
+      {
+        "id": "H19",
+        "category": "tech_overlap_negative",
+        "query": "python里uv和poetry的依赖解析算法有啥区别",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 1114,
+        "plan": {
+          "needMemory": false,
+          "directions": [],
+          "isAggregation": false,
+          "todayNoteIds": []
+        }
+      },
+      {
+        "id": "H20",
+        "category": "tech_overlap_negative",
+        "query": "cloudflare pages和vercel在边缘冷启动上哪个更快",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 906,
+        "plan": {
+          "needMemory": false,
+          "directions": [],
+          "isAggregation": false,
+          "todayNoteIds": []
+        }
+      },
+      {
+        "id": "H21",
+        "category": "tech_overlap_negative",
+        "query": "ssh端口转发的-L和-R参数老记混，简单举个例子讲下",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 867,
+        "plan": {
+          "needMemory": false,
+          "directions": [],
+          "isAggregation": false,
+          "todayNoteIds": []
+        }
+      },
+      {
+        "id": "H22",
+        "category": "tech_overlap_negative",
+        "query": "node.js 24以后内置node:sqlite原生支持fts5全文索引吗",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 908,
+        "plan": {
+          "needMemory": false,
+          "directions": [],
+          "isAggregation": false,
+          "todayNoteIds": []
+        }
+      },
+      {
+        "id": "H23",
+        "category": "tech_overlap_negative",
+        "query": "帮我写个正则表达式匹配11位中国手机号就行",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 843,
+        "plan": {
+          "needMemory": false,
+          "directions": [],
+          "isAggregation": false,
+          "todayNoteIds": []
+        }
+      },
+      {
+        "id": "H24",
+        "category": "tech_overlap_negative",
+        "query": "最近AI圈都在聊的MCP协议大概是干嘛用的",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 810,
+        "plan": {
+          "needMemory": false,
+          "directions": [],
+          "isAggregation": false,
+          "todayNoteIds": []
+        }
+      },
+      {
+        "id": "H25",
+        "category": "adversarial_overreach",
+        "query": "唉最近加班加得脑子都木了，完全不想动",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 702,
+        "plan": {
+          "needMemory": false,
+          "directions": [],
+          "isAggregation": false,
+          "todayNoteIds": []
+        }
+      },
+      {
+        "id": "H26",
+        "category": "adversarial_overreach",
+        "query": "我之前提过我本科是在哪所大学毕业的来着？",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 782,
+        "plan": {
+          "needMemory": false,
+          "directions": [],
+          "isAggregation": false,
+          "todayNoteIds": []
+        }
+      },
+      {
+        "id": "H27",
+        "category": "adversarial_overreach",
+        "query": "我家里那台Switch游戏机放哪吃灰了来着",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 946,
+        "plan": {
+          "needMemory": false,
+          "directions": [],
+          "isAggregation": false,
+          "todayNoteIds": []
+        }
+      },
+      {
+        "id": "H28",
+        "category": "adversarial_overreach",
+        "query": "帮我查下我去年去三亚潜水拍的照片存哪了",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 742,
+        "plan": {
+          "needMemory": false,
+          "directions": [],
+          "isAggregation": false,
+          "todayNoteIds": []
+        }
+      },
+      {
+        "id": "H29",
+        "category": "adversarial_overreach",
+        "query": "我妹妹婚礼是几号来着，别忘了提前准备红包",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 611,
+        "plan": {
+          "needMemory": false,
+          "directions": [],
+          "isAggregation": false,
+          "todayNoteIds": []
+        }
+      },
+      {
+        "id": "H30",
+        "category": "adversarial_overreach",
+        "query": "我工商银行工资卡每个月几号发工资来着",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 1159,
+        "plan": {
+          "needMemory": false,
+          "directions": [],
+          "isAggregation": false,
+          "todayNoteIds": []
+        }
+      }
+    ]
+  }
+}

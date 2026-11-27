@@ -1,0 +1,8 @@
+# Ingest-only overlay: a helper plugin that feeds the persona facts through prime's own
+# memory_import tool before the (trivial) headless task runs, then waits for vectors.
+- insert:
+    - id: bench-ingest
+      name: './prime-ingest.ts'
+      config:
+        file: !!js process.env.PRIME_INGEST_FILE
+        dataDir: !!js process.env.PRIME_DATA_DIR

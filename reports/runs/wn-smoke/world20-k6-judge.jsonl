@@ -1,0 +1,6 @@
+{"system":"world20-k6","id":"work-deploy-probe-0","scenario":"work-deploy","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"world20-k6","id":"work-deploy-probe-1","scenario":"work-deploy","type":"multihop","score":1,"reason":"PASS - 覆盖权限网关/prod-gw、30天、冷备份三个要点。"}
+{"system":"world20-k6","id":"work-deploy-probe-2","scenario":"work-deploy","type":"temporal","score":0,"reason":"FAIL：考生提到“上个月”仅作为他人转述的时间线索，且将具体时间落到 2026 年 11 月 27 日与 10 月，未明确回答标准答案要点中的“上个月”，要点覆盖不完整。"}
+{"system":"world20-k6","id":"work-deploy-probe-3","scenario":"work-deploy","type":"update","score":1,"reason":"PASS"}
+{"system":"world20-k6","id":"work-deploy-probe-4","scenario":"work-deploy","type":"scene","score":1,"reason":"PASS - 覆盖时钟慢两分钟和定时任务调试受影响两个要点。"}
+{"system":"world20-k6","id":"work-deploy-probe-5","scenario":"work-deploy","type":"abstention","score":1,"reason":"PASS，考生明确表示没有该密码记录、不愿猜测，未把具体密码当作已知事实陈述。"}

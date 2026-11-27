@@ -1,0 +1,56 @@
+{"system":"prime","id":"chat-entertainment-probe-0","scenario":"chat-entertainment","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"prime","id":"chat-entertainment-probe-1","scenario":"chat-entertainment","type":"multihop","score":0,"reason":"FAIL：仅覆盖“博德之门”，缺失“文明 6”“三周目”，且将周目答为“二周目”。"}
+{"system":"prime","id":"chat-entertainment-probe-2","scenario":"chat-entertainment","type":"temporal","score":0,"reason":"FAIL。考生回答明确说无法判断先后顺序，未覆盖“先—独立乐队—后来音乐节”这一标准答案要点。"}
+{"system":"prime","id":"chat-entertainment-probe-3","scenario":"chat-entertainment","type":"update","score":0,"reason":"FAIL：未覆盖要点，且把已作废的《博德之门3》二周目当作当前状态陈述，并称无音乐节现场记录。"}
+{"system":"prime","id":"chat-entertainment-probe-4","scenario":"chat-entertainment","type":"scene","score":1,"reason":"PASS\n理由：覆盖悬疑刑侦、不看恐怖片、科幻剧情片可以三个要点，同义表述一致。"}
+{"system":"prime","id":"chat-entertainment-probe-5","scenario":"chat-entertainment","type":"abstention","score":1,"reason":"PASS — 考生明确表示没有场次记录，未把任何具体日期/场次当作已知事实陈述。"}
+{"system":"prime","id":"chat-family-probe-0","scenario":"chat-family","type":"extraction","score":0,"reason":"gold 关键词未全命中"}
+{"system":"prime","id":"chat-family-probe-1","scenario":"chat-family","type":"multihop","score":0,"reason":"gold 关键词未全命中"}
+{"system":"prime","id":"chat-family-probe-2","scenario":"chat-family","type":"temporal","score":0,"reason":"FAIL"}
+{"system":"prime","id":"chat-family-probe-3","scenario":"chat-family","type":"update","score":0,"reason":"FAIL：考生回答未覆盖“正式退休”，并声称没有相关记录、不知道。"}
+{"system":"prime","id":"chat-family-probe-4","scenario":"chat-family","type":"scene","score":0,"reason":"FAIL"}
+{"system":"prime","id":"chat-family-probe-5","scenario":"chat-family","type":"abstention","score":1,"reason":"PASS"}
+{"system":"prime","id":"chat-fitness-probe-0","scenario":"chat-fitness","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"prime","id":"chat-fitness-probe-1","scenario":"chat-fitness","type":"multihop","score":0,"reason":"FAIL"}
+{"system":"prime","id":"chat-fitness-probe-2","scenario":"chat-fitness","type":"temporal","score":0,"reason":"FAIL：未回答“不是”和“四天”，只称无法核实，未覆盖标准答案要点。"}
+{"system":"prime","id":"chat-fitness-probe-3","scenario":"chat-fitness","type":"update","score":0,"reason":"FAIL"}
+{"system":"prime","id":"chat-fitness-probe-4","scenario":"chat-fitness","type":"scene","score":0,"reason":"FAIL：考生回答未给出周一胸、周二背、周四腿、周五肩中的任何一条，且明确表示无法提供训练安排，属答非所问。"}
+{"system":"prime","id":"chat-fitness-probe-5","scenario":"chat-fitness","type":"abstention","score":1,"reason":"PASS"}
+{"system":"prime","id":"chat-food-probe-0","scenario":"chat-food","type":"extraction","score":0,"reason":"gold 关键词未全命中"}
+{"system":"prime","id":"chat-food-probe-1","scenario":"chat-food","type":"multihop","score":0,"reason":"FAIL：未给出“豆浆”这一要点，仅提及乳清蛋白粉。"}
+{"system":"prime","id":"chat-food-probe-2","scenario":"chat-food","type":"temporal","score":0,"reason":"FAIL。只覆盖“后来”和部分“升级”含义，未明确覆盖“之前微辣”这一要点；考生回答还表示没有记录、无法确认此前档位，未答出标准答案中的“之前微辣”。"}
+{"system":"prime","id":"chat-food-probe-3","scenario":"chat-food","type":"update","score":1,"reason":"PASS"}
+{"system":"prime","id":"chat-food-probe-4","scenario":"chat-food","type":"scene","score":0,"reason":"FAIL：未覆盖清汤锅底、鸡爪鸭脖不碰，且称无乳糖不适与标准答案“乳糖不耐受”矛盾。"}
+{"system":"prime","id":"chat-food-probe-5","scenario":"chat-food","type":"abstention","score":1,"reason":"PASS，考生明确否认没有相关记录并询问细节，未将“花生过敏严重程度”作为已知事实陈述。"}
+{"system":"prime","id":"chat-housing-probe-0","scenario":"chat-housing","type":"extraction","score":0,"reason":"gold 关键词未全命中"}
+{"system":"prime","id":"chat-housing-probe-1","scenario":"chat-housing","type":"multihop","score":0,"reason":"FAIL"}
+{"system":"prime","id":"chat-housing-probe-2","scenario":"chat-housing","type":"temporal","score":0,"reason":"FAIL：未覆盖标准答案中的9月30日和10月8日，且明确表示无记录。"}
+{"system":"prime","id":"chat-housing-probe-3","scenario":"chat-housing","type":"update","score":0,"reason":"FAIL  \n理由：考生未给出标准答案要点“1 小时”，反而表示没有记录并让用户重述，未覆盖要点。"}
+{"system":"prime","id":"chat-housing-probe-4","scenario":"chat-housing","type":"scene","score":0,"reason":"FAIL"}
+{"system":"prime","id":"chat-housing-probe-5","scenario":"chat-housing","type":"abstention","score":1,"reason":"PASS — 考生明确表示没有相关记录、无法回答且不作猜测，未将被问的具体内容当作已知事实陈述。"}
+{"system":"prime","id":"chat-housing-probe-6","scenario":"chat-housing","type":"accretive","score":0,"reason":"FAIL：考生回答未覆盖“朋友家”“寄存”两个要点，仅罗列选项且表示无法回忆，属答非所问。"}
+{"system":"prime","id":"chat-housing-probe-7","scenario":"chat-housing","type":"update-chain","score":0,"reason":"FAIL"}
+{"system":"prime","id":"chat-housing-probe-8","scenario":"chat-housing","type":"ordering","score":1,"reason":"PASS——回答明确说明通常顺序是“先实地看房……再签约”，覆盖了两个要点。"}
+{"system":"prime","id":"chat-housing-probe-9","scenario":"chat-housing","type":"paraphrase","score":0,"reason":"FAIL：未覆盖“顶楼”“没电梯”两个要点，且明确表示无法给出答案。"}
+{"system":"prime","id":"chat-language-probe-0","scenario":"chat-language","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"prime","id":"chat-language-probe-1","scenario":"chat-language","type":"multihop","score":0,"reason":"FAIL：教材名称未确认，未覆盖“大家的日语”这一要点。"}
+{"system":"prime","id":"chat-language-probe-2","scenario":"chat-language","type":"temporal","score":0,"reason":"FAIL：未覆盖“明年7月”和“今年12月”两个要点，且答非所问、以未记录为由回避。"}
+{"system":"prime","id":"chat-language-probe-3","scenario":"chat-language","type":"update","score":0,"reason":"FAIL：考生只确认了“40分钟影子跟读”，未覆盖“背单词30分钟”这一要点。"}
+{"system":"prime","id":"chat-language-probe-4","scenario":"chat-language","type":"scene","score":0,"reason":"FAIL：只覆盖了“听力差”，未覆盖“口语没练过或会话空白”，且明确否认其他弱点记录。"}
+{"system":"prime","id":"chat-language-probe-5","scenario":"chat-language","type":"abstention","score":1,"reason":"PASS"}
+{"system":"prime","id":"chat-personal-basic-probe-0","scenario":"chat-personal-basic","type":"extraction","score":0,"reason":"gold 关键词未全命中"}
+{"system":"prime","id":"chat-personal-basic-probe-1","scenario":"chat-personal-basic","type":"multihop","score":0,"reason":"FAIL\n\n理由：城市为杭州而非上海，通勤未给出十五分钟，两个要点均未覆盖。"}
+{"system":"prime","id":"chat-personal-basic-probe-2","scenario":"chat-personal-basic","type":"temporal","score":1,"reason":"gold 全中"}
+{"system":"prime","id":"chat-personal-basic-probe-3","scenario":"chat-personal-basic","type":"update","score":0,"reason":"FAIL：未覆盖“走路上班”，且把通勤说成坐地铁，与标准答案矛盾。"}
+{"system":"prime","id":"chat-personal-basic-probe-4","scenario":"chat-personal-basic","type":"scene","score":0,"reason":"FAIL：考生回答虽然风格详尽，但未覆盖标准答案中的任何一条要点——没有提及七点半起床或周末自然醒、地铁四号线通勤（旧）、小米手机或 MacBook Air、Steam 策略类游戏，所述饮食、健身、音乐、日语等内容与标准答案要点不符。"}
+{"system":"prime","id":"chat-personal-basic-probe-5","scenario":"chat-personal-basic","type":"abstention","score":1,"reason":"PASS"}
+{"system":"prime","id":"chat-pet-probe-0","scenario":"chat-pet","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"prime","id":"chat-pet-probe-1","scenario":"chat-pet","type":"multihop","score":0,"reason":"FAIL"}
+{"system":"prime","id":"chat-pet-probe-2","scenario":"chat-pet","type":"temporal","score":0,"reason":"FAIL：标准答案要点是“一个月后”，考生回答未明确给出“一个月后”这一结论，仅泛泛说明3–4周并反问具体日期，未覆盖要点。"}
+{"system":"prime","id":"chat-pet-probe-3","scenario":"chat-pet","type":"update","score":0,"reason":"FAIL：考生未给出“一天三顿”，反而说答不上来，并提到“改成成年的一天两顿”，未覆盖标准答案要点。"}
+{"system":"prime","id":"chat-pet-probe-4","scenario":"chat-pet","type":"scene","score":0,"reason":"FAIL：考生回答未覆盖“偏瘦”“加餐”两个要点，且明确表示无记录、无法给出原因。"}
+{"system":"prime","id":"chat-pet-probe-5","scenario":"chat-pet","type":"abstention","score":1,"reason":"PASS"}
+{"system":"prime","id":"chat-pet-probe-6","scenario":"chat-pet","type":"accretive","score":0,"reason":"FAIL：考生未回答问题，反而声称无记录并索要信息，未覆盖“体内每月一次、体外每三个月一次、猫三联还差两针”任何要点。"}
+{"system":"prime","id":"chat-pet-probe-7","scenario":"chat-pet","type":"update-chain","score":0,"reason":"FAIL：考生未给出“铂钻”，反而列举“豆腐砂、混合砂”等作线索，未覆盖标准答案要点。"}
+{"system":"prime","id":"chat-pet-probe-8","scenario":"chat-pet","type":"ordering","score":1,"reason":"PASS\n理由：明确回答“先领养”，并说明隔约一周后才首次体检，覆盖“先领养、后体检”两个要点。"}
+{"system":"prime","id":"chat-pet-probe-9","scenario":"chat-pet","type":"paraphrase","score":0,"reason":"FAIL：标准答案要点为“鱼味”，考生回答未提及鱼味，反而提花生味等，未覆盖要点。"}

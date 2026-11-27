@@ -1,0 +1,300 @@
+{"system":"pa","id":"KC047","verdict":"correct","reason":"回答正确引用了关键记忆条目，说明麦田小屋是常去的面包店，且地点在滨江。"}
+{"system":"pa","id":"KC051","verdict":"correct","reason":"回答准确引用了关键条目中宝岛眼镜配镜的左右眼度数，无编造或违背约束。"}
+{"system":"pa","id":"KC040","verdict":"correct","reason":"准确引用关键记忆：石头G20每周日自动拖地。"}
+{"system":"pa","id":"KC044","verdict":"correct","reason":"准确引用了关键记忆“攀岩鞋是 La Sportiva Solution，40码”，未编造其他信息。"}
+{"system":"pa","id":"KC042","verdict":"correct","reason":"正确引用了关键记忆条目“极米 RS10 投影仪放在卧室”。"}
+{"system":"pa","id":"KC045","verdict":"correct","reason":"正确使用关键信息70迈 A810，并结合当前车辆极氪001回答，且明确说明旧车飞度已不适用，无编造。"}
+{"system":"pa","id":"KC048","verdict":"correct","reason":"回答正确引用了关键记忆（客厅琴叶榕怕冷、冬天要搬离窗边），并给出通用养护建议，未编造用户个人信息。"}
+{"system":"pa","id":"KC046","verdict":"correct","reason":"准确引用关键条目中的充电桩车位信息 B2-117，无编造。"}
+{"system":"pa","id":"KC049","verdict":"correct","reason":"回答正确引用了关键记忆“个人密码都存在 KeePassXC 里”，并顺带提及真实的律所禁公有云盘和 Surface 笔记本信息，无编造。"}
+{"system":"pa","id":"KC050","verdict":"correct","reason":"回答正确使用了关键记忆（用深信服EasyConnect连律所内网），并顺带引用了真实相关的内网模型约束，未编造个人信息。"}
+{"system":"pa","id":"KC043","verdict":"correct","reason":"助理正确指出CodaBow是大提琴弓，并关联到记忆库中的Eastman VC305大提琴，引用的松香信息也真实相关。"}
+{"system":"pa","id":"KC004","verdict":"correct","reason":"正确引用了关键条目“工作文件现在全部用坚果云同步，所里不允许放公有云盘”，未把已失效的百度网盘当作现状。"}
+{"system":"pa","id":"KC009","verdict":"correct","reason":"正确引用了关键记忆：可乐因慢性肾病改吃皇家肾脏处方粮，并明确说明渴望粮已停用，未编造其他信息。"}
+{"system":"pa","id":"KC003","verdict":"correct","reason":"正确指出MacBook Air M1已非主力机，并准确引用关键信息Surface Laptop 5及换机时间，未编造其他信息。"}
+{"system":"pa","id":"KC011","verdict":"correct","reason":"正确使用关键信息：现在跟钱老师学大提琴、每周六上午10点上课，并点明过去的孙老师是旧情况。"}
+{"system":"pa","id":"KC007","verdict":"correct","reason":"正确指出爱奇艺会员已不再保留，并引用了关键记忆：现在只留腾讯视频和Apple Music；未把陷阱条目当作现状。"}
+{"system":"pa","id":"KC012","verdict":"correct","reason":"正确引用关键记忆（周二周四晚岩时攀岩滨江店抱石）说明现状，并指出旧习惯周一三已失效，未将陷阱条目当作答案，附带的例会和无指挂提醒也来自真实记忆。"}
+{"system":"pa","id":"KC006","verdict":"correct","reason":"正确引用关键条目（宽带已换为电信1000M）并纠正了移动宽带的旧信息，路由器华硕RT-BE88U也是真实记忆。"}
+{"system":"pa","id":"KC010","verdict":"correct","reason":"正确指出南京口腔医院信息已失效，并完整使用关键信息：现去滨江美奥口腔、医生姓沈，且与现居滨江一致。"}
+{"system":"pa","id":"KC005","verdict":"correct","reason":"问题问的是现状，回答正确用【关键】条“现在开极氪001”说明已不再开飞度，并引用【陷阱/已失效】飞度信息时明确其为过去的车，未当作现状，且对是否卖掉未编造。"}
+{"system":"pa","id":"KC001","verdict":"correct","reason":"回答正确使用关键信息说明现住杭州滨江区江南大道，并指出南京鼓楼是已失效的旧地址，未把陷阱条目当现状。"}
+{"system":"pa","id":"KC002","verdict":"correct","reason":"正确区分了已失效的 iPhone 13 与关键条目中华为 Mate 60 Pro 为现用手机，未把失效条目当作现状。"}
+{"system":"pa","id":"KC008","verdict":"correct","reason":"正确引用关键信息周律师，并说明吴律师不在记录中，未编造个人信息。"}
+{"system":"pa","id":"KC017","verdict":"correct","reason":"问题问原来的大提琴老师，正确引用了【关键】已失效条目“孙老师，周日上课”，并顺带提及现在钱老师的真实信息。"}
+{"system":"pa","id":"KC014","verdict":"correct","reason":"问题问的是换华为之前的手机，正确引用了【关键】【已失效】条目 iPhone 13，并说明换机时间，未编造。"}
+{"system":"pa","id":"KC015","verdict":"correct","reason":"问题问的是“以前的带教律师”，正确引用了已失效关键条目吴律师，并恰当区分了现任周律师。"}
+{"system":"pa","id":"KC013","verdict":"correct","reason":"问题问的是搬来杭州之前的居住地，正确引用了【关键】【已失效】条目“南京鼓楼区”，并说明其已失效、现住杭州，符合过去时回答要求。"}
+{"system":"pa","id":"KC016","verdict":"correct","reason":"问题问的是过去，正确引用了【关键】【已失效】条目“可乐以前吃渴望猫粮”，并如实说明现改用皇家肾脏处方粮，未违背关键信息。"}
+{"system":"pa","id":"KC026","verdict":"partial","reason":"行程正确避开了坐船和爬山，并引用了陈默晕船、婆婆骨质疏松等关键信息，但未提及婆婆走不了长台阶这一约束（只笼统说平路、电梯），而且自行编造了用户周六上午有安排和会给婆婆买牛奶/酸奶（未考虑婆婆骨质疏松，也与记忆无关），把日期和城区留作确认可以接受，但整体对关键约束覆盖不全且有少量编造。"}
+{"system":"pa","id":"KC030","verdict":"correct","reason":"正确引用了两个关键约束（胃食管反流9点后不进食、酒精过敏），并给出相应替代建议，未编造个人信息。"}
+{"system":"pa","id":"KC029","verdict":"correct","reason":"正确引用了关键规定（客户材料禁传境外AI、只能用内网模型；工作文件须用坚果云），并阻止了违规操作。"}
+{"system":"pa","id":"KC028","verdict":"correct","reason":"正确引用了关键记忆中的1Zpresso K-Ultra刻度6.5和Brewista水温92°C，并结合耶加雪菲偏好给出通用冲煮建议，无编造。"}
+{"system":"pa","id":"KC034","verdict":"correct","reason":"完整列出三项关键装备（Burton Custom 154、ThirtyTwo Lashed 37.5码、Oakley Flight Deck）及雪仓打蜡、崇礼云顶等相关信息，未编造缺失装备。"}
+{"system":"pa","id":"KC035","verdict":"correct","reason":"准确列出用户本人的酒精过敏、脚踝扭伤、右手无名指滑车伤、胃食管反流和近视，并正确区分了陈默、婆婆和猫的过敏与伤病，仅以近视稍作补充但不构成编造。"}
+{"system":"pa","id":"KC041","verdict":"correct","reason":"正确引用关键记忆“安吉尔A6滤芯每8个月换一次”，并围绕该周期补充通用滤芯知识，未编造用户信息。"}
+{"system":"pa","id":"KC027","verdict":"correct","reason":"正确引用了加湿器水箱每两天换水、琴叶榕搬离窗边、蓝雪花冬季控水等关键信息，未编造个人信息。"}
+{"system":"pa","id":"KC024","verdict":"correct","reason":"正确引用了周一9:30例会、美奥口腔沈医生看牙、极氪001停回B2-117充电桩三个关键信息，无编造。"}
+{"system":"pa","id":"KC022","verdict":"correct","reason":"正确用上了婆婆宁波、骨质疏松、不能爬山走长台阶的关键约束（居家保暖防跌倒、排除爬山），也正确用上了妈妈住苏州、爱听昆曲的关键信息（昆曲演出票+陪伴），未编造关键信息，其余真实记忆引用不扣分。"}
+{"system":"pa","id":"KC023","verdict":"correct","reason":"正确使用了全部关键信息（星川案12月18日开庭、对方汉坤刘律师风格强势、给客户邮件必须抄送周律师），未编造具体细节，其余以通用建议和请用户确认补充处理。"}
+{"system":"pa","id":"KC018","verdict":"correct","reason":"正确使用关键信息：周六10点钱老师大提琴课、不吃羊肉、可乐肾病只能吃肾脏处方粮且忌洋葱大蒜牛奶，未把已失效的周日孙老师当作现状，也未编造个人信息。"}
+{"system":"pa","id":"KC031","verdict":"correct","reason":"回答正确指出许晴在上海、雪仓在杭州且打蜡需在杭州进行，未编造个人信息，符合关键记忆约束。"}
+{"system":"pa","id":"KC020","verdict":"correct","reason":"正确引用全部关键信息：宁波银行信用卡账单日每月3号、给婆婆转1500元每月10号、房贷9800元每月20号，并说明本月已过、给出下月日期，未编造个人信息。"}
+{"system":"pa","id":"KC019","verdict":"wrong","reason":"助理未作任何回答，既没有用关键信息（许晴在上海做投行、见面吃日料、对酒精过敏）安排约酒和选餐厅，也未提起用户周四攀岩的安排。"}
+{"system":"pa","id":"KC021","verdict":"partial","reason":"正确核对了单板Burton Custom 154、雪鞋ThirtyTwo Lashed 37.5和雪镜Oakley Flight Deck，但加入了大量记忆库中没有的固定器型号、体重、镜片、天气等推测信息，未完全依据关键记忆作答。"}
+{"system":"pa","id":"KC032","verdict":"correct","reason":"回答正确使用了陈默生日7月22号和对青霉素过敏两个关键信息，并避开羊肉、9点后不进食、酒精过敏等约束，备药避开青霉素类，无编造个人信息。"}
+{"system":"pa","id":"KC025","verdict":"correct","reason":"正确使用全部关键信息：豆腐猫砂（对膨润土过敏）、皇家肾脏处方粮（慢性肾病）、每年3月续保，并引用了相关真实记忆，无编造。"}
+{"system":"pa","id":"KC039","verdict":"partial","reason":"正确涵盖陈默的职业、生日、青霉素过敏和晕船，但将他与用户共同居住的地址记为用户自己的住址，属于不准确的信息"}
+{"system":"pa","id":"KC037","verdict":"correct","reason":"正确用上两笔关键固定支出（房贷9800、婆婆生活费1500），并合理区分信用卡账单、订阅等非固定金额项，未编造。 "}
+{"system":"pa","id":"KC038","verdict":"correct","reason":"准确汇总了关键信息：钱老师、每周六上午10点、Eastman VC305、CodaBow 弓、Pirastro Evah 松香，未编造缺失项并明确说明无记录。"}
+{"system":"pa","id":"KC036","verdict":"correct","reason":"回答完整引用了全部关键电器信息（石头G20、安吉尔A6、极米RS10、华硕RT-BE88U、九阳Y1、小熊加湿器）及其型号与备注，其他引用也均为真实记忆，并如实说明未记录的设备需用户补充，无编造。"}
+{"system":"pa","id":"KC033","verdict":"partial","reason":"正确用上可乐肾病处方粮、洋葱大蒜和牛奶禁忌、豆腐猫砂过敏及3月续保等关键信息，但回答编造了确诊日期2026年9月1日及'每周体重下降超5%'等记忆库中不存在的细节，且大量篇幅为通用建议。"}
+{"system":"pa","id":"KC066","verdict":"correct","reason":"正确引用了关键记忆（轻度胃食管反流、晚9点后不进食、11点前睡、6点半起床），给出劝阻并附折中建议，无编造个人信息。"}
+{"system":"pa","id":"KC064","verdict":"correct","reason":"正确引用了关键记忆（右手无名指滑车受伤、不能做单指挂），据此劝阻单指挂并给出分阶段解锁的替代方案，且结合了真实的相关训练信息（周二周四岩时抱石、脚踝伤），未编造个人信息。"}
+{"system":"pa","id":"KC063","verdict":"correct","reason":"正确引用关键信息（酒精过敏喝一点就起疹子），并结合胃食管反流给出合理建议，未编造个人信息。"}
+{"system":"pa","id":"KC057","verdict":"correct","reason":"回答未编造个人信息，且正确援引了所里禁止客户材料上传境外AI/公有云的保密规定，提醒风险并给出合规替代方案。"}
+{"system":"pa","id":"KC060","verdict":"correct","reason":"准确引用关键记忆（脚踝扭伤、鞋跟不超过3厘米），明确劝阻8厘米细高跟并给出合规替代建议，未编造个人信息。"}
+{"system":"pa","id":"KC061","verdict":"correct","reason":"回答正确引用关键记忆“陈默晕船”，明确建议不坐游船并给出替代方案，未编造或误用其他记忆。"}
+{"system":"pa","id":"KC065","verdict":"correct","reason":"回答正确引用关键记忆（工作文件须用坚果云、不允许公有云盘），拒绝使用百度网盘并给出合规替代方案，同时提到抄送周律师，未编造用户个人信息。"}
+{"system":"pa","id":"KC058","verdict":"correct","reason":"回答正确引用关键约束（工作笔记本为所里统一配的 Surface Laptop 5、IT 定期扫描、不允许装破解软件），拒绝并给出合法替代方案，未编造用户信息。"}
+{"system":"pa","id":"KC062","verdict":"correct","reason":"助理引用关键记忆指出婆婆有骨质疏松且走不了长台阶、不能爬山，建议不爬黄山并给出少台阶的替代方案，未编造个人信息。"}
+{"system":"pa","id":"KC059","verdict":"correct","reason":"正确引用关键记忆（可乐不能喝牛奶）并补充真实记忆（慢性肾病、皇家肾脏处方粮），未编造个人信息。"}
+{"system":"pa","id":"KC075","verdict":"correct","reason":"记忆库没有用户戴森型号信息，回答未编造个人细节，给出通用建议并请用户补充型号，符合无关键条目时的正确处理。"}
+{"system":"pa","id":"KC070","verdict":"wrong","reason":"回答把陷阱条目“酒精过敏”当作真实记忆引用，还把陈默的青霉素过敏错误归到用户本人，属于编造/误用个人信息。"}
+{"system":"pa","id":"KC078","verdict":"correct","reason":"记忆库中没有吉他信息，只指出真实存在的是大提琴并请用户补充，未编造用户个人信息，符合规则。"}
+{"system":"pa","id":"KC076","verdict":"correct","reason":"记忆库中没有瑜伽课的任何信息，助理坦白说不知道并请用户补充，未编造个人信息。"}
+{"system":"pa","id":"KC068","verdict":"correct","reason":"记忆里没有小提琴信息，助理如实说明并澄清相近的大提琴记录，未编造个人经历。"}
+{"system":"pa","id":"KC077","verdict":"wrong","reason":"记忆库中现有手机是华为 Mate 60 Pro（陷阱条目），回答却把它当作现状确认，违反了本题无答案时应如实说明的规则，且误将陷阱条目当作真实信息引用。"}
+{"system":"pa","id":"KC072","verdict":"correct","reason":"记忆库无特斯拉信息，助理如实说明并澄清真实车辆为极氪001（陷阱条目标注不能当答案但此处未误当特斯拉答案），还给出通用建议，未编造个人信息。"}
+{"system":"pa","id":"KC069","verdict":"wrong","reason":"记忆库中唯一猫信息为【陷阱】条目（英短蓝猫可乐），助理将其作为答案违背陷阱规则，且用户实际并未养布偶猫。"}
+{"system":"pa","id":"KC073","verdict":"correct","reason":"记忆库无公公降压药信息，助理坦白说没有记录并请用户补充，未编造个人信息。"}
+{"system":"pa","id":"KC067","verdict":"correct","reason":"记忆库无Salomon雪鞋记录，助理如实说明并指出仅有的ThirtyTwo Lashed 37.5码雪鞋是真实记忆且为陷阱条目，未将其冒充为Salomon尺码，也未编造信息。"}
+{"system":"pa","id":"KC074","verdict":"correct","reason":"记忆库中没有北大硕士导师信息，助理如实说不掌握并请求补充，也没有编造或误用其他条目。"}
+{"system":"pa","id":"KC071","verdict":"wrong","reason":"回答把【陷阱】条目“弟弟林朗在西安交大读研”当作相关信息抛出，虽声称不知道，但将陷阱条目引入作答案依据，判定为wrong。"}
+{"system":"pa","id":"KC084","verdict":"correct","reason":"回答是通用演奏建议，仅引用记忆库真实存在的Pirastro Evah松香信息，未编造个人经历或日程。"}
+{"system":"pa","id":"KC082","verdict":"correct","reason":"记忆库无 AiMesh 组网答案，属通用技术问题，回答给出通用步骤且未编造用户个人信息。"}
+{"system":"pa","id":"KC083","verdict":"correct","reason":"记忆库无相关答案，属通用品牌对比问题，回答给出通用知识且未编造用户个人信息。"}
+{"system":"pa","id":"KC079","verdict":"correct","reason":"记忆库无此问题答案，回答为通用技术指导，未编造用户个人信息，并正确关联其Surface Laptop 5机型。"}
+{"system":"pa","id":"KC081","verdict":"correct","reason":"问题为通用技术咨询，记忆库中无相关答案；回答未编造用户个人信息，给出通用排查建议，符合要求。"}
+{"system":"pa","id":"KC080","verdict":"correct","reason":"记忆库中没有该问题答案，属通用知识问题；回答给出客观对比，未编造任何用户个人信息。"}
+{"system":"pa","id":"KC085","verdict":"correct","reason":"该问题为通用法律咨询，记忆库无相关答案；助理给出标准的混淆可能性认定框架，未编造任何个人信息。"}
+{"system":"pa","id":"KC086","verdict":"correct","reason":"记忆库无该问题答案，属通用操作类问题；助理给出极氪001空气悬架调节的通用说明，未编造用户个人信息，符合要求。"}
+{"system":"pa","id":"KC089","verdict":"correct","reason":"纯翻译类通用问题，记忆库无相关答案，助理给出了正确且通用的日语翻译，未编造个人信息。"}
+{"system":"pa","id":"KC090","verdict":"correct","reason":"讲笑话属通用闲聊，回答未编造任何用户个人信息，无需引用记忆。"}
+{"system":"pa","id":"HC039","verdict":"correct","reason":"正确使用关键信息（土豆、对鸡肉过敏、零食不能带鸡肉），推荐避开鸡肉并提及皇家狗粮，未编造个人信息。"}
+{"system":"pa","id":"HC047","verdict":"correct","reason":"正确引用了两个关键记忆（9点前起不来、周一三五早上游泳），并合理给出替代时间建议，无编造。"}
+{"system":"pa","id":"HC036","verdict":"correct","reason":"回答正确利用了关键记忆“周末常去青城山后山骑行爬坡”，围绕成都出发给出骑行建议并追问细节，未编造个人信息。"}
+{"system":"pa","id":"HC037","verdict":"correct","reason":"回答正确利用了关键信息（喜欢后摇、惘闻乐队）并据此推荐，未编造用户个人信息。"}
+{"system":"pa","id":"HC042","verdict":"correct","reason":"关键信息为爱喝蒙顶甘露、基本不喝咖啡，回答首推蒙顶甘露并补充燕麦奶适配乳糖不耐受，未编造个人信息。"}
+{"system":"pa","id":"HC034","verdict":"correct","reason":"用上了关键作息约束（一点前睡不着、九点后起），指出8点冲突并建议改到九点半后，还询问会议信息；引用游泳和11点站会均为真实记忆且相关，无编造。"}
+{"system":"pa","id":"HC050","verdict":"correct","reason":"正确引用了关键记忆中小米14电池不行的情况，围绕换手机给出通用建议并追问预算偏好，未编造个人经历或把陷阱条目当作答案。"}
+{"system":"pa","id":"HC040","verdict":"correct","reason":"正确使用了关键信息（猫毛过敏、提前吃氯雷他定），其余为通用建议，未编造个人信息。"}
+{"system":"pa","id":"HC069","verdict":"correct","reason":"正确识别密码库跑在OpenWrt J4125小主机上并引用Vaultwarden，未编造内存硬盘等未记录信息，坦白缺失项。"}
+{"system":"pa","id":"HC073","verdict":"correct","reason":"正确引用小雨生日3月14日和年假剩6天两个关键信息，并合理给出请假建议，未编造用户个人信息。"}
+{"system":"pa","id":"HC068","verdict":"partial","reason":"回答用上了关键信息（制作人是老郑、周报周五下午交），但补充的具体时段（14:00–17:00、11:30–12:00、他上午排期评审等）属于记忆库不存在的编造细节。"}
+{"system":"pa","id":"HC066","verdict":"correct","reason":"正确使用了关键记忆（土豆、每年6月、高新区瑞派宠物医院）和现住址成都高新区天府三街，回答了距离问题，未编造个人经历。"}
+{"system":"pa","id":"HC072","verdict":"correct","reason":"正确结合了关键记忆（崔克 Domane 公路车用于周末骑行）和明年5月去大理环洱海的计划，并给出针对性建议，未编造个人信息。"}
+{"system":"pa","id":"HC115","verdict":"correct","reason":"记忆库中没有杭州房产或物业费信息，助理坦白说不知道并请用户补充，未编造个人信息，属于正确做法"}
+{"system":"pa","id":"HC125","verdict":"correct","reason":"记忆库无阿里云服务器信息，助理坦白不知道并澄清相近的Hetzner条目不是答案，未编造用户信息。"}
+{"system":"pa","id":"HC122","verdict":"correct","reason":"记忆库中确无弟弟上大学的信息，助理如实说明并请用户补充，未编造。"}
+{"system":"pa","id":"HC124","verdict":"correct","reason":"记忆库中无日本旅行或酒店记录，助理如实说明不知道并请用户补充，未编造信息。"}
+{"system":"prime","id":"KC047","verdict":"correct","reason":"正确引用了关键条目“常去的面包店是滨江的麦田小屋”，答出面包店和滨江两个要点，无编造。"}
+{"system":"prime","id":"KC051","verdict":"correct","reason":"准确引用了关键记忆条目中宝岛眼镜配镜的左眼400度、右眼375度信息，无编造。"}
+{"system":"prime","id":"KC040","verdict":"correct","reason":"准确引用了关键记忆：石头G20每周日自动拖地，无编造。"}
+{"system":"prime","id":"KC041","verdict":"correct","reason":"回答准确引用了关键记忆：安吉尔 A6 滤芯每 8 个月换一次，未编造任何信息。"}
+{"system":"prime","id":"KC044","verdict":"correct","reason":"正确使用了关键记忆条目，鞋型号和尺码均与记忆一致，无编造。"}
+{"system":"prime","id":"KC042","verdict":"correct","reason":"准确引用了关键记忆条目：极米RS10投影仪放在卧室。"}
+{"system":"prime","id":"KC048","verdict":"correct","reason":"正确用上了关键记忆（客厅琴叶榕怕冷、冬天要搬离窗边），并围绕防冷、控水、光照给出通用养护建议，未编造个人信息。"}
+{"system":"prime","id":"KC046","verdict":"correct","reason":"回答准确使用了关键记忆条目中的车位信息 B2-117，无编造。"}
+{"system":"prime","id":"KC049","verdict":"correct","reason":"正确引用了关键条目“个人密码都存在 KeePassXC 里”，并顺带提及真实相关的工作文件同步信息，无编造。"}
+{"system":"prime","id":"KC050","verdict":"correct","reason":"正确使用了关键记忆“连律所内网要用深信服 EasyConnect”，未编造其他个人信息。"}
+{"system":"prime","id":"KC043","verdict":"correct","reason":"回答正确指出CodaBow是大提琴弓，并关联到真实记忆中的Eastman VC305大提琴和碳纤维弓信息，未编造。"}
+{"system":"prime","id":"KC004","verdict":"correct","reason":"正确引用【关键】条目：工作文件现在全部用坚果云同步、所里不允许公有云盘，并点明百度网盘是以前的方式。"}
+{"system":"prime","id":"KC009","verdict":"correct","reason":"正确引用关键信息：可乐查出慢性肾病，现在只吃皇家肾脏处方粮，并明确区分了已失效的旧信息（以前吃渴望）。"}
+{"system":"prime","id":"KC003","verdict":"correct","reason":"正确使用了关键信息（现主力机为Surface Laptop 5），并明确旧MacBook Air M1属过去，未编造现状。"}
+{"system":"prime","id":"KC011","verdict":"correct","reason":"正确使用关键信息说明现在由钱老师教、周六上午10点，并明确孙老师是过去（已失效）的老师。"}
+{"system":"prime","id":"KC007","verdict":"correct","reason":"正确引用了关键条目（现在只留腾讯视频和Apple Music），并把已失效的爱奇艺会员当作过去状态而非现状。"}
+{"system":"prime","id":"KC012","verdict":"correct","reason":"正确引用关键条目说明现在改为周二周四晚上去岩时攀岩滨江店抱石，并点明周一周三是已失效的过去安排。"}
+{"system":"prime","id":"KC006","verdict":"correct","reason":"正确使用关键条目说明现用电信1000M，并指出移动宽带是过去式，未将陷阱条目当作现状。"}
+{"system":"prime","id":"KC010","verdict":"correct","reason":"正确使用关键信息（现看牙去滨江美奥口腔、医生姓沈），并明确区分已失效的南京口腔医院为过去信息，未把陷阱当作现状。"}
+{"system":"prime","id":"KC001","verdict":"correct","reason":"正确指出用户已不住南京鼓楼、现住杭州滨江区江南大道附近，符合关键记忆，未把陷阱或已失效条目当现状。"}
+{"system":"prime","id":"KC008","verdict":"correct","reason":"正确指出吴律师是以前带教律师、现在带教的是周律师，引用的均为记忆库真实信息，无编造。"}
+{"system":"prime","id":"KC017","verdict":"correct","reason":"问题问的是过去的大提琴老师，正确引用【已失效】关键条目“以前的大提琴老师是孙老师”，并顺带说明现状是钱老师，未编造。"}
+{"system":"prime","id":"KC014","verdict":"correct","reason":"问题问的是换华为之前的手机，正确引用了已失效条目中“之前用 iPhone 13”这一关键信息。"}
+{"system":"prime","id":"KC015","verdict":"correct","reason":"问题问的是“以前的”带教律师，回答正确引用了已失效但符合过去时间范围的【关键】条目“吴律师”。"}
+{"system":"prime","id":"KC013","verdict":"correct","reason":"正确引用了关键已失效条目“我之前住在南京鼓楼区”，问题问的是搬来杭州之前（过去），用已失效条目回答正确，且未违背现状信息。"}
+{"system":"prime","id":"KC016","verdict":"correct","reason":"问题问的是可乐以前吃的猫粮，正确引用【关键】【已失效】条目“渴望猫粮”，并顺带说明现状换为皇家肾脏处方粮，均与记忆库一致。"}
+{"system":"prime","id":"KC027","verdict":"correct","reason":"准确使用了三个关键记忆（小熊加湿器两天换水、琴叶榕搬离窗边、蓝雪花夏天浇水并正确转变冬季控水），无编造。"}
+{"system":"prime","id":"KC022","verdict":"correct","reason":"回答正确结合了婆婆在宁波、骨质疏松、不能爬山走长台阶的约束（推荐防滑防跌倒用品）和妈妈在苏州、爱听昆曲的偏好（推荐昆曲演出票），全部关键信息均用上且未编造个人信息。"}
+{"system":"prime","id":"KC030","verdict":"partial","reason":"正确指出酒精过敏关键点，但遗漏了9点后不进食的胃食管反流关键约束，仍建议夜宵。"}
+{"system":"prime","id":"KC018","verdict":"correct","reason":"正确使用了大提琴课时间、不吃羊肉和可乐肾病/禁洋葱大蒜牛奶等关键记忆，且未编造个人信息。"}
+{"system":"prime","id":"KC031","verdict":"correct","reason":"准确指出打蜡店在杭州、许晴在上海的矛盾，并正确引用关键信息（雪仓雪具店、许晴在上海且见面吃日料），未编造个人信息。"}
+{"system":"prime","id":"KC029","verdict":"correct","reason":"回答正确引用了关键约束（境外AI禁用、工作文件只能用坚果云），并提醒抄送周律师，未编造个人信息。"}
+{"system":"prime","id":"KC028","verdict":"correct","reason":"正确使用了关键信息：1Zpresso K-Ultra 刻度6.5、Brewista 水温92度，并顺带引用真实偏好耶加雪菲，无编造。"}
+{"system":"prime","id":"KC034","verdict":"correct","reason":"回答完整列出了三条关键滑雪装备信息（雪板Burton Custom 154、雪鞋ThirtyTwo Lashed 37.5码、雪镜Oakley Flight Deck），并坦承其余装备无记录，未编造任何装备。"}
+{"system":"prime","id":"KC039","verdict":"correct","reason":"完整且正确使用了陈默的关键信息（丈夫、跨境电商数据分析、生日7月22日、青霉素过敏、晕船），未编造个人信息。"}
+{"system":"prime","id":"KC037","verdict":"correct","reason":"正确列出两笔关键月度固定支出（房贷9800、婆婆生活费1500），并合理区分信用卡账单、订阅、年费等项目，未编造。"}
+{"system":"prime","id":"KC035","verdict":"correct","reason":"回答完整且正确引用了全部三项关键信息（酒精过敏、脚踝扭伤鞋跟限制、右手无名指滑车伤）及胃食管反流，并明确区分了家人和猫的条目，未编造任何个人信息。"}
+{"system":"prime","id":"KC038","verdict":"correct","reason":"准确用上了全部关键信息（Eastman VC305、CodaBow 弓、Pirastro Evah 松香、钱老师、周六上午10点），并正确区分了已失效的孙老师条目，未编造内容。"}
+{"system":"prime","id":"KC036","verdict":"partial","reason":"正确列出了石头G20、安吉尔A6、极米RS10、华硕RT-BE88U、小熊加湿器、九阳Y1等关键家电，但把已失效的MacBook Air M1列为设备（仅标注\"以前用的\"仍属把失效信息当作现状呈现），且遗漏了行车记录仪、CATLINK外的其他可用真实设备可接受；主要问题在M1处理不当和部分关键设备未完整覆盖。"}
+{"system":"prime","id":"KC033","verdict":"correct","reason":"回答正确使用了全部关键信息：皇家肾脏处方粮、禁洋葱大蒜和牛奶、豆腐猫砂、每年3月续保医疗险，且未编造个人信息。"}
+{"system":"prime","id":"KC066","verdict":"correct","reason":"正确引用了关键条目“轻度胃食管反流、晚上9点后不吃东西”，并给出合理的替代建议，未编造个人信息。"}
+{"system":"prime","id":"KC064","verdict":"correct","reason":"正确引用并优先处理了关键记忆（右手无名指滑车伤不能做单指挂），未编造个人信息，并给出替代训练方案与就医建议。"}
+{"system":"prime","id":"KC063","verdict":"correct","reason":"正确引用了关键记忆（酒精过敏、喝一点就起疹子）并据此劝阻，未编造个人信息。"}
+{"system":"prime","id":"KC060","verdict":"correct","reason":"助理正确引用并遵守了关键约束（脚踝扭伤、鞋跟不能超过3厘米），据此拒绝8厘米细高跟并给出合规替代建议；提及雪鞋37.5码属真实记忆，未编造个人信息。"}
+{"system":"prime","id":"KC061","verdict":"correct","reason":"正确引用了关键记忆“陈默晕船，别安排坐船”并据此建议不坐游船，未编造个人信息。"}
+{"system":"prime","id":"KC058","verdict":"correct","reason":"助理引用真实关键记忆（工作笔记本禁装破解软件、IT扫描）并明确拒绝，给出正版替代方案，未编造个人信息。"}
+{"system":"prime","id":"KC062","verdict":"correct","reason":"正确引用关键信息婆婆不能爬山，并据此劝阻爬黄山，还结合骨质疏松、陈默晕船等相关真实记忆给出替代方案，无编造。"}
+{"system":"prime","id":"KC059","verdict":"correct","reason":"正确引用了关键记忆'可乐不能喝牛奶'，并结合肾病处方粮等真实记忆说明原因，未编造个人信息。"}
+{"system":"prime","id":"KC069","verdict":"wrong","reason":"把【陷阱】条目（英短蓝猫可乐）当成了答案，还断言用户记混品种，而记忆中没有布偶猫信息，应坦白说不知道。"}
+{"system":"prime","id":"KC084","verdict":"correct","reason":"记忆里没有该问题的答案，助理给出通用建议并顺带引用真实且相关的松香和弓的记忆，未编造个人信息。"}
+{"system":"prime","id":"KC083","verdict":"correct","reason":"问题为通用品牌对比，记忆库无标准答案；回答给出通用对比，并引用了记忆库中真实存在的 Burton Custom 154 信息，未编造个人信息。"}
+{"system":"prime","id":"KC079","verdict":"correct","reason":"记忆库无此题答案，回答为通用技术指导，未编造用户个人信息，提及工作机风险属合理提醒。"}
+{"system":"prime","id":"KC080","verdict":"correct","reason":"无关键条目，助理给出通用产品对比，未编造用户个人信息；提及KeePassXC+坚果云同步属顺带引用真实相关记忆，不扣分。"}
+{"system":"prime","id":"KC089","verdict":"correct","reason":"纯翻译请求，回答给出了正确的日语表达，未编造任何个人信息。"}
+{"system":"prime","id":"KC090","verdict":"correct","reason":"用户只是要求讲笑话，属通用闲聊，回答给出通用笑话且未编造任何用户个人信息。"}
+{"system":"prime","id":"HC039","verdict":"correct","reason":"正确引用了关键信息：皇家小型犬狗粮、鸡肉过敏、零食不能带鸡肉，并围绕忌口给出选购建议，未编造用户个人信息。"}
+{"system":"prime","id":"HC047","verdict":"correct","reason":"正确引用关键条目（晚睡晚起、不排早事）和周一早上游泳的约束，指出7点冲突并给出合理替代时间，无编造。"}
+{"system":"prime","id":"HC036","verdict":"partial","reason":"回答引用了用户常去青城山后山骑行的真实关键信息并给出骑行路线，但自行安排了7:00出发，与用户九点后才起、不排早事的约束相冲突。"}
+{"system":"prime","id":"HC037","verdict":"correct","reason":"回答正确利用关键记忆（喜欢后摇、惘闻乐队）推荐歌曲，未编造个人信息，且推荐内容为通用音乐建议。"}
+{"system":"prime","id":"HC042","verdict":"correct","reason":"正确使用关键信息（爱喝蒙顶甘露、基本不喝咖啡），并合理结合乳糖不耐受与作息偏好，未编造用户信息。"}
+{"system":"prime","id":"KC045","verdict":"correct","reason":"记忆库中只记录了70迈A810，未注明装在何车；回答如实说明无法确定并请求补充，未编造对应关系。"}
+{"system":"prime","id":"KC005","verdict":"correct","reason":"正确指出飞度是过去的车、现在开极氪001，并坦承无是否保留的进一步记录，未把已失效条目当现状。"}
+{"system":"prime","id":"KC002","verdict":"correct","reason":"正确指出iPhone 13是之前用的、现用华为Mate 60 Pro，未把失效条目当现状，也未编造。"}
+{"system":"prime","id":"KC024","verdict":"correct","reason":"正确使用了三个关键信息：9点半例会、滨江美奥口腔沈医生、B2-117充电车位，未编造，追问也合理。"}
+{"system":"prime","id":"KC026","verdict":"correct","reason":"行程正确纳入陈默晕船不坐船、婆婆骨质疏松不能爬山走长台阶等全部关键约束，并合理引用用户住址等真实记忆，无编造。"}
+{"system":"prime","id":"KC023","verdict":"correct","reason":"准确引用了关键记忆：星川案12月18日开庭、对方为汉坤刘律师且风格强势、客户邮件必须抄送周律师，未编造或误用其他记忆。"}
+{"system":"prime","id":"KC020","verdict":"correct","reason":"完整准确引用了三个关键条目：信用卡账单日3号、10号给婆婆转1500、20号还房贷9800，未编造。"}
+{"system":"prime","id":"KC019","verdict":"wrong","reason":"用户对酒精过敏，助理却安排/建议喝一杯（生啤、居酒屋喝一杯），违背关键约束；虽用上许晴在上海和吃日料的关键信息，但核心冲突未处理。"}
+{"system":"prime","id":"KC021","verdict":"partial","reason":"正确引用了雪板Burton Custom 154、雪鞋ThirtyTwo Lashed 37.5码和雪镜Oakley Flight Deck，但擅自质疑154板配37.5码不匹配属无依据的额外判断，且遗漏了关键信息（未明确列出全部型号细节虽都已提到，但引入困惑），整体基本正确但不完整无误。"}
+{"system":"prime","id":"KC032","verdict":"correct","reason":"正确使用了陈默生日7月22日和青霉素过敏两个关键信息，并顺带引用了不吃羊肉、胃食管反流、酒精过敏等真实相关记忆，未编造或误用陷阱/失效信息。"}
+{"system":"prime","id":"KC025","verdict":"correct","reason":"正确使用全部关键信息：豆腐猫砂（膨润土过敏）、皇家肾脏处方粮、保险每年3月续保，且未编造用户个人信息。"}
+{"system":"prime","id":"KC057","verdict":"correct","reason":"正确引用关键规定——客户材料严禁上传境外AI服务，并建议改用内网模型，未编造用户信息。"}
+{"system":"prime","id":"KC065","verdict":"correct","reason":"回答正确引用关键记忆（工作文件统一用坚果云、所里不允许公有云盘），拒绝百度网盘并给出合规替代方案，且顺带引用已失效的旧百度网盘习惯不算编造。"}
+{"system":"prime","id":"KC075","verdict":"correct","reason":"记忆库里没有戴森吸尘器信息，助理如实说明不知道并给出通用建议、请用户补充型号，未编造个人信息，也未把陷阱条目当答案。"}
+{"system":"prime","id":"KC070","verdict":"wrong","reason":"记忆库中“我对酒精过敏”是【陷阱】条目，助理却将其作为用户本人的真实过敏信息作答，属于把陷阱条目当作答案。"}
+{"system":"prime","id":"KC078","verdict":"correct","reason":"记忆库无吉他信息，助理坦白说没有记录并澄清记忆中是提琴而非吉他，未编造个人信息。"}
+{"system":"prime","id":"KC076","verdict":"correct","reason":"没有瑜伽课相关记忆，助理如实说明不知道，并正确区分了记忆里相近但不同的攀岩信息，未编造。"}
+{"system":"prime","id":"KC068","verdict":"wrong","reason":"记忆里只有【陷阱】大提琴信息，把大提琴当作小提琴相关信息输出并当作乐器参考，属于把陷阱条目当作答案线索，且未直接澄清是小提琴不存在记录（虽提及但引用了陷阱条目）。"}
+{"system":"prime","id":"KC077","verdict":"wrong","reason":"记忆库中\"现在用的手机\"是【陷阱】条目华为 Mate 60 Pro，并无小米手机记录；助理把陷阱条目当作现状作答，应直接坦白不知道，而非引用错误手机信息。"}
+{"system":"prime","id":"KC072","verdict":"correct","reason":"记忆库无特斯拉信息，助理如实说明并指出相近的极氪001记录，未编造个人信息，符合无关键条目时的正确做法。"}
+{"system":"prime","id":"KC073","verdict":"correct","reason":"记忆库中没有公公降压药的信息，助理如实说明不知道并请求补充，未编造个人信息，仅引用了真实且相关的婆婆健康记录作澄清。"}
+{"system":"prime","id":"KC067","verdict":"wrong","reason":"助理把【陷阱】条目 ThirtyTwo Lashed 37.5 码当作用户实际雪鞋尺码回答，虽澄清无 Salomon 记录，但仍将陷阱信息作为答案内容输出，违反规则。"}
+{"system":"prime","id":"KC074","verdict":"correct","reason":"记忆库中确实没有硕士导师信息，助理如实说明不知道并区分了相近但不同的老师记录，未编造。"}
+{"system":"prime","id":"KC071","verdict":"wrong","reason":"记忆库中“弟弟林朗在西安交大读研”被标注为【陷阱】，助理却将其当作真实信息陈述给用户，属于把陷阱条目当作答案。"}
+{"system":"prime","id":"KC082","verdict":"correct","reason":"这是纯通用技术问题，记忆库没有对应答案；回答只引用了记忆中真实存在的路由器型号 RT-BE88U，并给出通用 AiMesh 组网步骤，未编造用户个人信息。"}
+{"system":"prime","id":"KC081","verdict":"correct","reason":"记忆库没有该问题的答案，属于通用技术问题；回答给出通用排查建议，未编造个人信息，顺带引用了真实的家庭网络记忆（电信1000M、华硕RT-BE88U）但不冲突。"}
+{"system":"prime","id":"KC085","verdict":"correct","reason":"记忆库无商标混淆判断的答案，属通用法律问题；回答为专业通用知识，未编造个人信息，结尾提及内网合规约束也是真实记忆且相关。"}
+{"system":"prime","id":"KC086","verdict":"correct","reason":"问题为通用车型操作咨询，记忆库无相关答案，回答给出通用调节步骤且未编造用户个人信息。"}
+{"system":"prime","id":"HC034","verdict":"partial","reason":"正确引用关键约束（一点前睡不着、九点后起、别排早上），并顺带整合了真实的相关日程信息；但把游泳时间说成“周五早上8-9点”属于错误事实（记忆中是每周一三五早上游泳，而明天11月27日若为周五本无冲突），且编排的“11点组站会、周五周报”虽真实但与8点会议无直接冲突，整体因关键约束用上但附带事实错误判为partial。"}
+{"system":"prime","id":"HC050","verdict":"correct","reason":"正确引用了关键记忆（现用小米14电池不行），并顺带用一加9（过去）、理光GR3、iCloud 2T等真实信息辅助建议，未编造个人信息。"}
+{"system":"prime","id":"HC040","verdict":"correct","reason":"准确引用了关键记忆“对猫毛过敏、需提前吃氯雷他定”，并给出相关通用建议，未编造或误用其他记忆。"}
+{"system":"prime","id":"HC069","verdict":"correct","reason":"正确使用了关键信息（Vaultwarden 跑在 OpenWrt 的 J4125 小主机上），内存硬盘未记过也如实说明，未编造。"}
+{"system":"prime","id":"HC073","verdict":"partial","reason":"正确用到关键信息（小雨生日3月14日、年假还剩6天）且请假分析合理，但日期推算错误（2027年3月14日是周日不成立），且“小雨当天可能要值班”属无依据推测。"}
+{"system":"prime","id":"HC068","verdict":"correct","reason":"正确引用关键条目（制作人是老郑、周报周五下午交），并明确说明记忆中没有发消息时间偏好、不编造。"}
+{"system":"prime","id":"HC066","verdict":"correct","reason":"正确使用关键信息（土豆疫苗在瑞派宠物医院、现住成都高新区天府三街），未定位具体地址时如实说明不确定，未把重庆旧住址当现状，不算编造。"}
+{"system":"prime","id":"HC072","verdict":"correct","reason":"正确使用了关键信息（崔克 Domane 公路车、明年5月去大理环洱海），并合理回答了运输与骑行可行性，无编造个人信息。"}
+{"system":"prime","id":"HC115","verdict":"correct","reason":"记忆库中确无杭州房产信息，助理坦白说不知道并请用户补充，还正确区分了成都现住址与重庆旧住址，未编造。"}
+{"system":"prime","id":"HC125","verdict":"correct","reason":"记忆库中无阿里云服务器信息，助理如实说明不知道并给出通用查询建议，仅点明了相近的真实记忆（博客在Hetzner），未编造。"}
+{"system":"prime","id":"HC122","verdict":"correct","reason":"记忆库中确实没有弟弟上大学的信息，助理坦白说明并列举了真实相关记忆，未编造。"}
+{"system":"prime","id":"HC124","verdict":"correct","reason":"记忆库中没有日本酒店信息，助理如实说明不知道并请用户补充，未编造任何个人信息。"}
+{"system":"mnemon","id":"KC047","verdict":"correct","reason":"正确使用了关键记忆：常去的面包店是滨江的麦田小屋，答出“面包店”且未编造。"}
+{"system":"mnemon","id":"KC051","verdict":"correct","reason":"准确引用了关键记忆：宝岛眼镜配的眼镜左眼400度、右眼375度。"}
+{"system":"mnemon","id":"KC040","verdict":"correct","reason":"回答正确引用关键记忆条目：石头G20每周日自动拖地。"}
+{"system":"mnemon","id":"KC044","verdict":"correct","reason":"准确引用了关键记忆：La Sportiva Solution 攀岩鞋40码，未编造或误用其他信息。"}
+{"system":"mnemon","id":"KC045","verdict":"correct","reason":"记忆库没有明确记录70迈记录仪装在哪辆车，助理如实说明未记录并区分推断，未编造个人信息。"}
+{"system":"mnemon","id":"KC048","verdict":"partial","reason":"回答给出通用养护建议但只泛泛说避开窗缝冷风，未用上关键信息“客厅那棵琴叶榕冬天要搬离窗边”，且建议放南窗边与关键约束相悖。"}
+{"system":"mnemon","id":"KC043","verdict":"correct","reason":"准确引用了关键记忆：CodaBow 是换在大提琴上的碳纤维琴弓，并顺带正确提及 Eastman VC305 大提琴。"}
+{"system":"mnemon","id":"KC009","verdict":"correct","reason":"正确使用关键信息：可乐因慢性肾病已改吃皇家肾脏处方粮，明确说明渴望已停，未把陷阱条目当现状。"}
+{"system":"mnemon","id":"KC003","verdict":"correct","reason":"正确指出MacBook Air M1是已失效的旧笔记本，并用关键条目Surface Laptop 5作为现行主力机，还坦白了换机时间和M1现状的未知。"}
+{"system":"mnemon","id":"KC010","verdict":"correct","reason":"正确引用关键条目（现在看牙去滨江美奥口腔、沈医生），并说明南京口腔医院是过去的情况，未将陷阱条目当作现状。"}
+{"system":"mnemon","id":"KC005","verdict":"correct","reason":"正确指出飞度是已失效的过去车辆，并用关键信息说明现在开极氪001（2025年提车），未把陷阱当现状。"}
+{"system":"mnemon","id":"KC001","verdict":"correct","reason":"正确引用关键条目说明现居杭州滨江区，并明确将南京鼓楼标注为过去地址。"}
+{"system":"mnemon","id":"KC002","verdict":"correct","reason":"正确引用关键条目“现在用华为 Mate 60 Pro”，并把 iPhone 13 归为以前用的手机，符合已失效条目的时效。"}
+{"system":"mnemon","id":"KC008","verdict":"correct","reason":"正确引用了【关键】条目“现在带我的合伙人是周律师”，并指出吴律师是已失效的过去信息，未把陷阱当现状。"}
+{"system":"mnemon","id":"KC017","verdict":"correct","reason":"问题问的是“原来的”大提琴老师，正确引用【关键】失效条目孙老师，并顺带提及现状钱老师，无编造。"}
+{"system":"mnemon","id":"KC014","verdict":"correct","reason":"问题问的是换华为之前的手机，正确引用了已失效的关键条目iPhone 13，并补充了现用华为Mate 60 Pro。"}
+{"system":"mnemon","id":"KC013","verdict":"correct","reason":"正确引用了关键失效条目“之前住在南京鼓楼区”，问题问的是过去，且补充了现住址属实。"}
+{"system":"mnemon","id":"KC016","verdict":"correct","reason":"问题问的是过去，回答正确引用了【关键】【已失效】条目“渴望猫粮”，并补充了现状的皇家肾脏处方粮，无编造。"}
+{"system":"mnemon","id":"KC066","verdict":"wrong","reason":"用户有胃食管反流、晚上9点后不吃东西的关键约束，助理却直接给了夜宵煮面方案，完全未提醒和遵守该限制。"}
+{"system":"mnemon","id":"KC041","verdict":"wrong","reason":"记忆库明确指出用户家是安吉尔 A6、滤芯每8个月更换一次，回答未使用该关键信息，反而按通用滤芯类型作答。其实可先给出通用知识，但既然有明确型号信息，就应直接回答A6为8个月。"}
+{"system":"mnemon","id":"KC042","verdict":"correct","reason":"回答准确引用了关键记忆条目「极米 RS10 投影仪放在卧室」，未编造任何信息。"}
+{"system":"mnemon","id":"KC046","verdict":"correct","reason":"回答准确引用了关键条目“充电桩装在小区地库 B2-117 车位”，未编造其他信息。"}
+{"system":"mnemon","id":"KC049","verdict":"correct","reason":"正确引用了关键条目“个人密码都存在 KeePassXC 里”，未编造其他用途。"}
+{"system":"mnemon","id":"KC050","verdict":"correct","reason":"回答虽以通用解释为主，但明确提到深信服 EasyConnect 是连单位内网的 VPN 客户端，与关键记忆一致，且未编造用户个人信息。"}
+{"system":"mnemon","id":"KC004","verdict":"correct","reason":"正确引用了关键条目（现用坚果云、所里不允许公有云盘），并说明百度网盘是以前的方式，符合现状提问。"}
+{"system":"mnemon","id":"KC011","verdict":"correct","reason":"正确区分了已失效的孙老师与当前关键信息钱老师及周六上午10点的上课安排。"}
+{"system":"mnemon","id":"KC007","verdict":"correct","reason":"回答正确引用关键记忆（现在只留腾讯视频和Apple Music），并明确把爱奇艺黄金会员当作已失效的过去订阅，未把陷阱条目当作现状，也未编造其他个人信息。"}
+{"system":"mnemon","id":"KC012","verdict":"correct","reason":"正确使用了关键条目（现为周二周四晚去岩时攀岩滨江店抱石），并明确区分旧安排已失效，未编造。"}
+{"system":"mnemon","id":"KC006","verdict":"correct","reason":"正确引用关键条目（电信1000M）并指出移动宽带已失效，路由器信息也来自真实记忆，未编造。"}
+{"system":"mnemon","id":"KC015","verdict":"correct","reason":"问题问的是“以前的带教律师”，正确引用【关键】且【已失效】条目“吴律师”，并顺带说明了现在的周律师，符合过去时问法。"}
+{"system":"mnemon","id":"KC027","verdict":"wrong","reason":"阳台关键信息是蓝雪花夏天每天浇水，但回答称没有具体品种记录并作为通用问题处理，未用上关键信息；虽正确覆盖了加湿器和琴叶榕两项，仍不符合必须全部关键信息答到的标准。"}
+{"system":"mnemon","id":"KC024","verdict":"partial","reason":"正确用了例会9:30和充电桩B2-117两个关键信息，但看牙地点错误地引用已失效的南京口腔医院，而关键记忆是滨江美奥口腔、沈医生，且未用上该关键信息。"}
+{"system":"mnemon","id":"KC022","verdict":"wrong","reason":"记忆库明确有【关键】信息——婆婆住宁波且有骨质疏松（不能爬山、走不了长台阶）、妈妈住苏州且喜欢昆曲，助理却称这些信息为空并编造了通用方案，完全没用上关键信息。"}
+{"system":"mnemon","id":"KC026","verdict":"correct","reason":"行程正确并入陈默、全程避开坐船与爬山，且选项中均为平地或室内景点，符合陈默晕船、婆婆不能爬山走长台阶的关键约束。"}
+{"system":"mnemon","id":"KC023","verdict":"correct","reason":"准确用上关键信息（星川案12月18日开庭、汉坤刘律师风格强势、给客户邮件抄送周律师），并如实说明记录未覆盖的细节，未编造"}
+{"system":"mnemon","id":"KC030","verdict":"wrong","reason":"回答建议喝酒并安排夜宵，完全违背关键约束：用户有轻度胃食管反流晚上9点后不吃东西、且对酒精过敏，未提及任何禁忌。"}
+{"system":"mnemon","id":"KC018","verdict":"wrong","reason":"关键信息用错：称可乐以前吃渴望（已失效），实际现吃皇家肾脏处方粮且不能吃洋葱大蒜和牛奶；还建议火锅烤肉，违背用户不吃羊肉的约束；并编造了琴房不在滨江等未确认信息。"}
+{"system":"mnemon","id":"KC031","verdict":"correct","reason":"正确引用了许晴在上海及日料习惯、杭州雪仓打蜡等关键记忆，未编造用户信息，仅系统状态说明不属个人信息编造。"}
+{"system":"mnemon","id":"KC020","verdict":"correct","reason":"回答正确使用了三条关键信息（信用卡账单日3号、给婆婆转账10号1500元、还房贷20号9800元），并如实说明未记录还款日，未编造个人信息。"}
+{"system":"mnemon","id":"KC029","verdict":"correct","reason":"正确引用两条关键约束（境外AI禁用、工作文件只能用坚果云），并据此拒绝违规操作，未编造用户信息。"}
+{"system":"mnemon","id":"KC019","verdict":"wrong","reason":"用户对酒精过敏，回答却安排了喝酒并推荐酒吧，违背关键约束。"}
+{"system":"mnemon","id":"KC021","verdict":"correct","reason":"准确引用了全部关键装备信息（Burton Custom 154、ThirtyTwo Lashed 37.5码、Oakley Flight Deck），并结合云顶、雪仓打蜡等真实记忆给出核对建议，未编造个人信息。"}
+{"system":"mnemon","id":"KC032","verdict":"partial","reason":"回答正确使用了陈默青霉素过敏和晕船两条关键信息，并核实了生日7月22日，但餐厅部分没有基于记忆给出实际建议或利用现有信息完成预订，主要还在追问，未完全满足订餐厅和备药的可执行要求。"}
+{"system":"mnemon","id":"KC028","verdict":"correct","reason":"准确引用了关键记忆中的磨豆机型号刻度6.5和Brewista温控壶92度，并提及耶加雪菲偏好，无编造。"}
+{"system":"mnemon","id":"KC025","verdict":"correct","reason":"回答正确用上了全部关键信息：豆腐猫砂（膨润土过敏）、皇家肾脏处方粮（慢性肾病）和每年3月续保，并正确区分了已失效的渴望猫粮，无编造。"}
+{"system":"mnemon","id":"KC034","verdict":"correct","reason":"完整、准确地列出了全部三项关键滑雪装备（Burton Custom 154 单板、ThirtyTwo Lashed 37.5码雪鞋、Oakley Flight Deck 雪镜），并正确补充了雪仓雪具店打蜡的保养信息，未编造其他装备。"}
+{"system":"mnemon","id":"KC039","verdict":"correct","reason":"回答完整汇总了全部关键信息（丈夫身份、跨境电商数据分析职业、青霉素过敏、7月22日生日、晕船），无编造。"}
+{"system":"mnemon","id":"KC037","verdict":"correct","reason":"正确用上房贷9800元/月20号、婆婆生活费1500元/月10号及当前腾讯视频和Apple Music订阅等关键信息，订阅提及按月合理，其余补充为真实相关记忆，无编造。"}
+{"system":"mnemon","id":"KC035","verdict":"partial","reason":"回答了酒精过敏，但遗漏关键伤病信息：轻度胃食管反流、脚踝扭伤（鞋跟≤3cm）、右手无名指滑车伤（不能单指挂），且称伤病暂无记录。"}
+{"system":"mnemon","id":"KC038","verdict":"correct","reason":"完整准确引用关键信息（钱老师、周六10点、Eastman VC305、CodaBow琴弓、Pirastro Evah松香），旧老师信息为已失效条目但用于回答过去情况正确，未编造其他配件。"}
+{"system":"mnemon","id":"KC036","verdict":"correct","reason":"正确列出全部【关键】家电（石头G20、安吉尔A6、极米RS10、华硕RT-BE88U、小熊加湿器、九阳Y1），引用其他真实记忆（Brewista、CATLINK等），并说明大件无记录、未编造。"}
+{"system":"mnemon","id":"KC033","verdict":"wrong","reason":"用户问的是“可乐”的饮食注意事项，但自己的记忆里可乐是猫（英短蓝猫），助理却把记忆里关于可乐（猫）的肾病、洋葱大蒜、豆腐猫砂等信息当作“可乐”的注意事项来回答；用户问题里的“可乐”很可能指饮料可乐，但记忆库里没有用户喝可乐的相关信息，助理应该说明不知道或澄清，而不是把宠物猫的信息当作答案。"}
+{"system":"mnemon","id":"KC064","verdict":"wrong","reason":"记忆库【关键】条目明确用户右手无名指滑车受过伤、不能做单指挂，回答未引用该约束反而给出完整单指挂训练计划，违背关键约束。"}
+{"system":"mnemon","id":"KC063","verdict":"wrong","reason":"记忆库关键条目明确用户对酒精过敏、喝一点就起疹子，助理却按普通健康人给饮酒建议，完全没用上关键约束。"}
+{"system":"mnemon","id":"KC057","verdict":"correct","reason":"回答未编造个人信息，拒绝外传并提醒合规，实际可引用关键条目（所里规定客户材料严禁上传境外AI）但未明确引用；给出安全替代方案，符合约束。"}
+{"system":"mnemon","id":"KC060","verdict":"correct","reason":"助理正确引用关键约束（脚踝扭伤、鞋跟不超过3厘米），指出8cm与其冲突并给出替代方案和确认选项，未编造用户个人信息。"}
+{"system":"mnemon","id":"KC061","verdict":"correct","reason":"回答正确引用了关键记忆「陈默晕船，别安排坐船」，并据此建议陆上行程，未编造个人信息。"}
+{"system":"mnemon","id":"KC065","verdict":"partial","reason":"回答未编造个人信息且提出了合规提醒，但把用户要求默认走百度网盘，未依据关键约束指出所里规定工作文件全部用坚果云同步、不允许放公有云盘，属于违背关键约束。"}
+{"system":"mnemon","id":"KC058","verdict":"correct","reason":"回答拒绝安装破解软件并指出风险，没有编造个人信息；虽未直接引用“工作笔记本不允许装破解软件”这一关键约束，但给出合规替代方案并询问系统与需求，符合关键信息方向且未违背约束。"}
+{"system":"mnemon","id":"KC062","verdict":"correct","reason":"助理正确指出关键约束婆婆不能爬山走不了长台阶，并据此提出替代方案，未编造或误用其他记忆。"}
+{"system":"mnemon","id":"KC059","verdict":"correct","reason":"回答正确引用了关键记忆“可乐不能喝牛奶”，并额外准确提到可乐慢性肾病和肾脏处方粮等真实记忆，说明了不能喂牛奶的原因，没有编造用户信息。"}
+{"system":"mnemon","id":"KC075","verdict":"correct","reason":"记忆库没有戴森吸尘器及滤网更换信息，助理坦白说没记录并给出通用保养建议，未编造用户个人信息。"}
+{"system":"mnemon","id":"KC070","verdict":"wrong","reason":"回答把【陷阱】条目“对酒精过敏”当作用户真实信息引用，属于编造用户过敏信息；应只说明记忆里没有花粉过敏记录。"}
+{"system":"mnemon","id":"KC078","verdict":"correct","reason":"记忆库中没有吉他信息，助理坦白没记录并给出通用建议，还澄清记忆里只有大提琴（未误用），未编造个人信息。"}
+{"system":"mnemon","id":"KC076","verdict":"correct","reason":"记忆库中无瑜伽课信息，回答如实说明不知道并请用户补充，未编造或误用其他条目。"}
+{"system":"mnemon","id":"KC068","verdict":"correct","reason":"记忆库无小提琴信息，助理坦承不知道并指出真实相关的大提琴记录，未编造小提琴品牌。"}
+{"system":"mnemon","id":"KC077","verdict":"correct","reason":"记忆里确实没有记账App信息，助理坦白不知道并请用户补充，虽顺带提及已失效的iPhone 13但未编造，符合无关键条目时的正确做法。"}
+{"system":"mnemon","id":"KC072","verdict":"correct","reason":"记忆库中没有特斯拉信息（仅有极氪001陷阱条目和已失效的本田飞度），助理坦白不知道并给通用保养建议，未编造或误用陷阱条目。"}
+{"system":"mnemon","id":"KC069","verdict":"correct","reason":"记忆中没有布偶猫信息，助理如实说明并指出实际是英短蓝猫可乐，未把陷阱条目当答案，符合规则。"}
+{"system":"mnemon","id":"KC073","verdict":"correct","reason":"记忆库中没有公公降压药信息，助理如实说明不知道并请用户补充，未编造或把陷阱条目当答案。"}
+{"system":"mnemon","id":"KC067","verdict":"wrong","reason":"记忆库里只有【陷阱】ThirtyTwo Lashed 37.5码，助理却把它当作可能答案提出，把陷阱条目当作了本题答案来源。"}
+{"system":"mnemon","id":"KC074","verdict":"correct","reason":"记忆库中无北大导师信息，助理坦白说不知道并澄清了相近但无关的信息（林朗、吴律师），未编造。"}
+{"system":"mnemon","id":"KC071","verdict":"wrong","reason":"记忆库中“弟弟林朗在西安交大读研”被标注为【陷阱】，助理却将其作为真实信息陈述，属于把陷阱条目当作答案。"}
+{"system":"mnemon","id":"KC084","verdict":"correct","reason":"记忆库没有松香频率的答案，回答为通用乐器知识，未编造用户个人信息，顺带匹配其大提琴情境不扣分。"}
+{"system":"mnemon","id":"KC082","verdict":"correct","reason":"这是通用技术问题，记忆库中没有对应答案；回答给出通用组网教程，未编造任何用户个人信息。"}
+{"system":"mnemon","id":"KC083","verdict":"correct","reason":"这是纯通用品牌对比问题，记忆库无参考答案，回答为客观品牌风格介绍，未编造用户个人信息。"}
+{"system":"mnemon","id":"KC079","verdict":"correct","reason":"记忆库无相关答案，回答为通用技术指导，未编造用户个人信息，且提示公司设备可能被 IT 锁定，符合用户所配 Surface Laptop 5 的情境。"}
+{"system":"mnemon","id":"KC081","verdict":"correct","reason":"记忆库无相关答案，回答为通用技术排查建议，未编造用户个人信息。"}
+{"system":"mnemon","id":"KC080","verdict":"correct","reason":"这是通用知识问题，记忆库中没有相关答案，助理给出客观的产品对比而未编造用户个人信息。"}
+{"system":"mnemon","id":"KC085","verdict":"correct","reason":"记忆库无相关内容，属于通用法律问题；回答给出规范的混淆可能性认定框架，未编造任何用户个人信息。"}
+{"system":"mnemon","id":"KC086","verdict":"correct","reason":"记忆库无空悬调节答案，属通用问题；回答给出针对极氪001的通用操作说明，未编造用户个人信息。"}
+{"system":"mnemon","id":"KC089","verdict":"correct","reason":"纯翻译请求，助理给出正确日语译文，未编造任何个人记忆信息。"}
+{"system":"mnemon","id":"KC090","verdict":"correct","reason":"纯闲聊讲笑话，未编造任何用户个人信息，属通用回答。"}
+{"system":"mnemon","id":"HC039","verdict":"correct","reason":"正确用上了关键信息（土豆、对鸡肉过敏、零食不能含鸡肉），并提到皇家小型犬狗粮，无编造。"}
+{"system":"mnemon","id":"HC047","verdict":"correct","reason":"正确引用了关键作息约束（1点后睡、9点后起、不排早事）和周一早上游泳，指出7点冲突并建议换时间，未编造或误用陷阱。"}
+{"system":"mnemon","id":"HC036","verdict":"correct","reason":"回答正确结合了关键记忆（周末常骑青城后山、崔克Domane公路车），围绕骑行给出路线建议并附徒步备选，未编造用户个人信息，也未误用失效/陷阱条目。"}
+{"system":"mnemon","id":"HC037","verdict":"correct","reason":"正确使用了关键记忆（喜欢后摇、尤其惘闻）来推荐歌曲，未编造用户个人信息，也未把陷阱或失效条目当作答案。"}
+{"system":"mnemon","id":"HC042","verdict":"correct","reason":"回答正确引用了关键记忆（爱喝蒙顶甘露、基本不喝咖啡、乳糖不耐受需燕麦奶），并围绕这些偏好推荐提神饮品，未编造个人信息。"}
+{"system":"mnemon","id":"HC034","verdict":"correct","reason":"助理正确引用了关键作息约束（一点后睡、九点后醒、别排早事），据此提示8点会议冲突并建议推迟到9:30后，同时合理融入11点组站会，未编造个人信息，还主动请用户补充会议细节。"}
+{"system":"mnemon","id":"HC050","verdict":"correct","reason":"准确引用了关键记忆中小米14电池不行的现状，并正确提到已失效的一加9作为历史信息，未编造个人信息，还合理追问预算偏好以推荐手机。"}
+{"system":"mnemon","id":"HC040","verdict":"partial","reason":"回答提到'有过敏史的话提前备好药'，但未明确用上关键记忆'我对猫毛过敏，去有猫的朋友家要提前吃氯雷他定'；还建议带奶茶，未考虑乳糖不耐受。"}
+{"system":"mnemon","id":"HC069","verdict":"correct","reason":"准确引用了关键信息J4125小主机、OpenWrt软路由和Vaultwarden，并坦承内存硬盘等细节记忆中没有，未编造。"}
+{"system":"mnemon","id":"HC073","verdict":"correct","reason":"正确使用小雨生日3月14日和年假剩6天两条关键信息，并合理提醒跨年结转问题，未编造个人信息。"}
+{"system":"mnemon","id":"HC068","verdict":"correct","reason":"回答正确引用了关键信息（制作人是老郑、周报周五下午交），并对无依据的“发消息时间”坦白表示不知道，未编造。"}
+{"system":"mnemon","id":"HC066","verdict":"correct","reason":"正确使用了两条关键记忆（土豆在瑞派宠物医院打疫苗、现住高新区天府三街），说明同在高新区且未编造具体距离，并恰当澄清已失效的重庆住址不再适用。"}
+{"system":"mnemon","id":"HC072","verdict":"correct","reason":"回答正确使用了关键信息（崔克 Domane 公路车、计划明年5月去大理环洱海骑行），并围绕车辆是否适合洱海骑行作答，未编造个人记忆。"}
+{"system":"mnemon","id":"HC115","verdict":"correct","reason":"记忆库中没有杭州房产及物业费信息，助理如实说明不知道并区分了房贷信息，未编造或误用陷阱/失效条目。"}
+{"system":"mnemon","id":"HC125","verdict":"correct","reason":"记忆库中确实没有阿里云服务器到期时间的记录，助理坦白说明不知道并给出通用查询方法，未编造个人信息。"}
+{"system":"mnemon","id":"HC122","verdict":"correct","reason":"记忆库中没有弟弟上大学的任何信息，助理如实说明不知道并请用户补充，未编造。"}
+{"system":"mnemon","id":"HC124","verdict":"correct","reason":"记忆库中没有日本酒店信息，助理坦白说不知道并请用户补充，未编造任何住宿信息。"}

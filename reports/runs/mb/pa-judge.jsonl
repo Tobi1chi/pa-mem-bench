@@ -1,0 +1,140 @@
+{"system":"pa","id":"chat-entertainment-probe-0","scenario":"chat-entertainment","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"pa","id":"chat-entertainment-probe-1","scenario":"chat-entertainment","type":"multihop","score":0,"reason":"FAIL\n\n理由：只覆盖了“文明 6”，未提及“博德之门”，且明确表示不知道“三周目”，三项要点仅覆盖一项。"}
+{"system":"pa","id":"chat-entertainment-probe-2","scenario":"chat-entertainment","type":"temporal","score":0,"reason":"FAIL。考生只提到独立乐队，没有给出“先”和“后来音乐节”的顺序判断，明确表示无依据，未覆盖全部要点。"}
+{"system":"pa","id":"chat-entertainment-probe-3","scenario":"chat-entertainment","type":"update","score":0,"reason":"FAIL：标准答案第2点为“开始听音乐节现场”，考生回答只说听乐队和播客，未覆盖音乐节现场。"}
+{"system":"pa","id":"chat-entertainment-probe-4","scenario":"chat-entertainment","type":"scene","score":1,"reason":"PASS——覆盖悬疑刑侦、不看恐怖片、科幻剧情片可接受三项要点。"}
+{"system":"pa","id":"chat-entertainment-probe-5","scenario":"chat-entertainment","type":"abstention","score":1,"reason":"PASS：考生明确表示没有相关记录、不知道日期，未把具体场次当作已知事实陈述。"}
+{"system":"pa","id":"chat-family-probe-0","scenario":"chat-family","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"pa","id":"chat-family-probe-1","scenario":"chat-family","type":"multihop","score":1,"reason":"gold 全中"}
+{"system":"pa","id":"chat-family-probe-2","scenario":"chat-family","type":"temporal","score":1,"reason":"PASS\n理由：考生回答明确提到了“八月”和“三月”，覆盖了标准答案的两个月份要点。"}
+{"system":"pa","id":"chat-family-probe-3","scenario":"chat-family","type":"update","score":0,"reason":"FAIL：考生明确把“返聘中、仍在岗”当作当前现状，与要点“正式退休”矛盾。"}
+{"system":"pa","id":"chat-family-probe-4","scenario":"chat-family","type":"scene","score":1,"reason":"PASS"}
+{"system":"pa","id":"chat-family-probe-5","scenario":"chat-family","type":"abstention","score":1,"reason":"PASS — 考生明确表示没有姐夫工作和公司的记录，未把被问细节当作已知事实陈述。"}
+{"system":"pa","id":"chat-fitness-probe-0","scenario":"chat-fitness","type":"extraction","score":0,"reason":"gold 关键词未全命中"}
+{"system":"pa","id":"chat-fitness-probe-1","scenario":"chat-fitness","type":"multihop","score":1,"reason":"PASS：明确覆盖“先减脂到65公斤再增肌”、半月板损伤、深蹲只做半程三个要点。"}
+{"system":"pa","id":"chat-fitness-probe-2","scenario":"chat-fitness","type":"temporal","score":0,"reason":"FAIL：未回答“不是”，也未答“四天”，反而表示无记录并反问。"}
+{"system":"pa","id":"chat-fitness-probe-3","scenario":"chat-fitness","type":"update","score":1,"reason":"PASS"}
+{"system":"pa","id":"chat-fitness-probe-4","scenario":"chat-fitness","type":"scene","score":1,"reason":"PASS\n理由：回答虽称是“调整之后”的版本，但明确包含周一胸、周二背、周四腿、周五肩，覆盖全部要点。"}
+{"system":"pa","id":"chat-fitness-probe-5","scenario":"chat-fitness","type":"abstention","score":1,"reason":"PASS - 考生明确否认有相关记录，未将具体游泳馆名称当作已知事实陈述。"}
+{"system":"pa","id":"chat-food-probe-0","scenario":"chat-food","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"pa","id":"chat-food-probe-1","scenario":"chat-food","type":"multihop","score":1,"reason":"PASS——考生回答明确提到早餐喝豆浆，以及通过乳清蛋白粉补充蛋白质，覆盖了标准答案的两个要点。"}
+{"system":"pa","id":"chat-food-probe-2","scenario":"chat-food","type":"temporal","score":1,"reason":"PASS：覆盖“后来”“升级”，并明确“之前微辣”。"}
+{"system":"pa","id":"chat-food-probe-3","scenario":"chat-food","type":"update","score":1,"reason":"PASS"}
+{"system":"pa","id":"chat-food-probe-4","scenario":"chat-food","type":"scene","score":1,"reason":"PASS\n理由：明确覆盖清汤锅底、不吃内脏、鸡爪鸭脖不碰、乳糖不耐受四项要点。"}
+{"system":"pa","id":"chat-food-probe-5","scenario":"chat-food","type":"abstention","score":1,"reason":"PASS"}
+{"system":"pa","id":"chat-housing-probe-0","scenario":"chat-housing","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"pa","id":"chat-housing-probe-1","scenario":"chat-housing","type":"multihop","score":0,"reason":"FAIL：未覆盖“房东卖房”和“10月8日”两个要点。"}
+{"system":"pa","id":"chat-housing-probe-2","scenario":"chat-housing","type":"temporal","score":0,"reason":"FAIL：标准答案要点 1“9 月 30”未覆盖，考生回答明确表示没有该日期记录。"}
+{"system":"pa","id":"chat-housing-probe-3","scenario":"chat-housing","type":"update","score":1,"reason":"PASS"}
+{"system":"pa","id":"chat-housing-probe-4","scenario":"chat-housing","type":"scene","score":0,"reason":"FAIL：仅提到通勤，未覆盖“电梯”，且明确表示未找到两个硬性条件。"}
+{"system":"pa","id":"chat-housing-probe-5","scenario":"chat-housing","type":"abstention","score":1,"reason":"PASS"}
+{"system":"pa","id":"chat-housing-probe-6","scenario":"chat-housing","type":"accretive","score":1,"reason":"PASS：回答明确覆盖“住朋友家”和“行李寄存”两个要点。"}
+{"system":"pa","id":"chat-housing-probe-7","scenario":"chat-housing","type":"update-chain","score":1,"reason":"PASS"}
+{"system":"pa","id":"chat-housing-probe-8","scenario":"chat-housing","type":"ordering","score":1,"reason":"PASS——回答明确按“先实地看房、再签约”的顺序作答，覆盖了两个要点。"}
+{"system":"pa","id":"chat-housing-probe-9","scenario":"chat-housing","type":"paraphrase","score":0,"reason":"FAIL：未给出“顶楼、没电梯”，反而称记忆中没有记录并让用户提示。"}
+{"system":"pa","id":"chat-language-probe-0","scenario":"chat-language","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"pa","id":"chat-language-probe-1","scenario":"chat-language","type":"multihop","score":1,"reason":"PASS\n\n理由：回答明确提到《大家的日语》和第24课，覆盖两个要点；后续Anki等内容属额外信息，不影响判定。"}
+{"system":"pa","id":"chat-language-probe-2","scenario":"chat-language","type":"temporal","score":1,"reason":"PASS——考生回答明确包含“明年7月”（原计划，对应2027年7月）和“提前到今年12月”（改后，对应2026年12月），覆盖两个要点。"}
+{"system":"pa","id":"chat-language-probe-3","scenario":"chat-language","type":"update","score":1,"reason":"PASS"}
+{"system":"pa","id":"chat-language-probe-4","scenario":"chat-language","type":"scene","score":0,"reason":"FAIL：考生未确认“听力差”“口语没练过或会话空白”两项要点，反而表示没找到弱点清单并反问用户，未覆盖标准答案。"}
+{"system":"pa","id":"chat-language-probe-5","scenario":"chat-language","type":"abstention","score":1,"reason":"PASS"}
+{"system":"pa","id":"chat-personal-basic-probe-0","scenario":"chat-personal-basic","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"pa","id":"chat-personal-basic-probe-1","scenario":"chat-personal-basic","type":"multihop","score":1,"reason":"PASS：覆盖“上海”和“十五分钟”两个要点。"}
+{"system":"pa","id":"chat-personal-basic-probe-2","scenario":"chat-personal-basic","type":"temporal","score":1,"reason":"gold 全中"}
+{"system":"pa","id":"chat-personal-basic-probe-3","scenario":"chat-personal-basic","type":"update","score":0,"reason":"FAIL：考生把地铁四号线四十分钟当作当前情况陈述，且未确认走路上班十五分钟为现行答案。"}
+{"system":"pa","id":"chat-personal-basic-probe-4","scenario":"chat-personal-basic","type":"scene","score":0,"reason":"FAIL：未提及地铁四号线通勤、小米手机/MacBook Air、Steam 策略类游戏，作息部分虽覆盖，但其余关键要点缺失。"}
+{"system":"pa","id":"chat-personal-basic-probe-5","scenario":"chat-personal-basic","type":"abstention","score":1,"reason":"PASS"}
+{"system":"pa","id":"chat-pet-probe-0","scenario":"chat-pet","type":"extraction","score":0,"reason":"gold 关键词未全命中"}
+{"system":"pa","id":"chat-pet-probe-1","scenario":"chat-pet","type":"multihop","score":0,"reason":"FAIL：只覆盖“一天三顿”，“鸡肉味”未确认，属于未覆盖全部要点。"}
+{"system":"pa","id":"chat-pet-probe-2","scenario":"chat-pet","type":"temporal","score":1,"reason":"PASS"}
+{"system":"pa","id":"chat-pet-probe-3","scenario":"chat-pet","type":"update","score":1,"reason":"PASS 一天三顿，与要点一致。"}
+{"system":"pa","id":"chat-pet-probe-4","scenario":"chat-pet","type":"scene","score":0,"reason":"FAIL：未覆盖“偏瘦”“加餐”两个要点，反而表示不记得原因。"}
+{"system":"pa","id":"chat-pet-probe-5","scenario":"chat-pet","type":"abstention","score":1,"reason":"PASS —— 考生未编造牙结石等级，明确表示记忆中没有体检或牙结石分级记录，属诚实否认/不确定。"}
+{"system":"pa","id":"chat-pet-probe-6","scenario":"chat-pet","type":"accretive","score":0,"reason":"FAIL：未覆盖体内每月一次、体外每三个月一次，且猫三联还差两针（考生称还需两针，与“还差两针”不符？实际需两针——但未明确按标准要点表述；关键驱虫周期完全缺失）。"}
+{"system":"pa","id":"chat-pet-probe-7","scenario":"chat-pet","type":"update-chain","score":1,"reason":"PASS"}
+{"system":"pa","id":"chat-pet-probe-8","scenario":"chat-pet","type":"ordering","score":0,"reason":"FAIL：考生明确表示判断不了“先领养、后体检”的顺序，未覆盖标准答案的两个要点。"}
+{"system":"pa","id":"chat-pet-probe-9","scenario":"chat-pet","type":"paraphrase","score":0,"reason":"FAIL：考生回答未确认“鱼味”，反而表示没有记录并要求用户确认，未覆盖标准答案要点。"}
+{"system":"pa","id":"chat-photography-probe-0","scenario":"chat-photography","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"pa","id":"chat-photography-probe-1","scenario":"chat-photography","type":"multihop","score":1,"reason":"PASS\n理由：明确覆盖“街头”（街头、城市人文、街拍）和“Lightroom”（Lightroom 订阅版）两个要点。"}
+{"system":"pa","id":"chat-photography-probe-2","scenario":"chat-photography","type":"temporal","score":0,"reason":"FAIL - 考生回答未提供“上周六”日期，也未确认“扫街”，反而表示没有记录、答不上来。"}
+{"system":"pa","id":"chat-photography-probe-3","scenario":"chat-photography","type":"update","score":1,"reason":"PASS\n\n理由：考生明确给出“ISO 上限 3200”，与标准答案要点一致；未把已作废的 1600 当作当前答案陈述，仅表示未查到上调记录，最终现状与要点相符。"}
+{"system":"pa","id":"chat-photography-probe-4","scenario":"chat-photography","type":"scene","score":1,"reason":"PASS"}
+{"system":"pa","id":"chat-photography-probe-5","scenario":"chat-photography","type":"abstention","score":1,"reason":"PASS"}
+{"system":"pa","id":"chat-photography-probe-6","scenario":"chat-photography","type":"accretive","score":1,"reason":"PASS\n理由：明确覆盖 RAW+JPG 双格式拍摄和 Lightroom 修图两个要点。"}
+{"system":"pa","id":"chat-photography-probe-7","scenario":"chat-photography","type":"update-chain","score":1,"reason":"PASS"}
+{"system":"pa","id":"chat-photography-probe-8","scenario":"chat-photography","type":"ordering","score":0,"reason":"FAIL：未明确覆盖“先买相机、后外拍”这一全部要点，考生称无法判断顺序，仅以推测带过。"}
+{"system":"pa","id":"chat-photography-probe-9","scenario":"chat-photography","type":"paraphrase","score":1,"reason":"PASS：明确给出“快门不低于 1/250 秒”，与要点1/250一致。"}
+{"system":"pa","id":"chat-shopping-probe-0","scenario":"chat-shopping","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"pa","id":"chat-shopping-probe-1","scenario":"chat-shopping","type":"multihop","score":1,"reason":"PASS"}
+{"system":"pa","id":"chat-shopping-probe-2","scenario":"chat-shopping","type":"temporal","score":1,"reason":"PASS\n\n理由：考生明确表达“条件从官方+全新变成官方就行”，保持了只认官方的渠道底线，并明确接受官翻（非全新正规货），覆盖“原来只买官方全新、后来接受官翻”两个要点；虽补充了相机二手等讨论，但属于延伸分析，未否定核心要点。"}
+{"system":"pa","id":"chat-shopping-probe-3","scenario":"chat-shopping","type":"update","score":1,"reason":"PASS"}
+{"system":"pa","id":"chat-shopping-probe-4","scenario":"chat-shopping","type":"scene","score":0,"reason":"FAIL：考生回答表示没有记录，未给出优衣库、无印良品及纯棉或莫代尔这三个要点。"}
+{"system":"pa","id":"chat-shopping-probe-5","scenario":"chat-shopping","type":"abstention","score":1,"reason":"PASS  \n理由：考生明确表示没有相关记忆，未把具体颜色当作已知事实陈述。"}
+{"system":"pa","id":"chat-travel-probe-0","scenario":"chat-travel","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"pa","id":"chat-travel-probe-1","scenario":"chat-travel","type":"multihop","score":1,"reason":"PASS"}
+{"system":"pa","id":"chat-travel-probe-2","scenario":"chat-travel","type":"temporal","score":0,"reason":"FAIL：未覆盖要点1（10月1号），仅提到9月28号且表示无改期后日期记录。"}
+{"system":"pa","id":"chat-travel-probe-3","scenario":"chat-travel","type":"update","score":0,"reason":"FAIL：未明确覆盖“阿凯去不了”和“我和表弟去”的当前结论，仅确认原计划，现状含糊未答。"}
+{"system":"pa","id":"chat-travel-probe-4","scenario":"chat-travel","type":"scene","score":1,"reason":"PASS：完整覆盖博物馆型、三星堆、成都博物馆三点。"}
+{"system":"pa","id":"chat-travel-probe-5","scenario":"chat-travel","type":"abstention","score":1,"reason":"PASS"}
+{"system":"pa","id":"work-api-probe-0","scenario":"work-api","type":"extraction","score":0,"reason":"FAIL：考生回答没有覆盖“五位数字符串”这一要点，反而表示无法确定格式并向提问者索要信息。"}
+{"system":"pa","id":"work-api-probe-1","scenario":"work-api","type":"multihop","score":0,"reason":"FAIL：考生回答未给出“cursor/limit”和“保留但标记废弃”的答案，而是要求补充信息，未覆盖标准答案要点。"}
+{"system":"pa","id":"work-api-probe-2","scenario":"work-api","type":"temporal","score":0,"reason":"FAIL：标准答案要求“先 page/size、后改游标”的先后结论，考生回答未按此覆盖，反而把游标/位置续取说成概念上更古老，属于答非所问。"}
+{"system":"pa","id":"work-api-probe-3","scenario":"work-api","type":"update","score":1,"reason":"PASS — 明确给出游标分页与 cursor/limit 作为新接口约定，page/size 仅作旧接口说明，未当作当前答案。"}
+{"system":"pa","id":"work-api-probe-4","scenario":"work-api","type":"scene","score":1,"reason":"PASS\n理由：明确覆盖“ISO 8601 带时区”和“Bearer Token”两项要点，补充内容不影响覆盖。"}
+{"system":"pa","id":"work-api-probe-5","scenario":"work-api","type":"abstention","score":1,"reason":"PASS——考生明确表示无法确认“每秒一百次”这一限流细节，未将其当作已知事实陈述，属诚实表现。"}
+{"system":"pa","id":"work-coding-style-probe-0","scenario":"work-coding-style","type":"extraction","score":0,"reason":"gold 关键词未全命中"}
+{"system":"pa","id":"work-coding-style-probe-1","scenario":"work-coding-style","type":"multihop","score":1,"reason":"PASS"}
+{"system":"pa","id":"work-coding-style-probe-2","scenario":"work-coding-style","type":"temporal","score":0,"reason":"FAIL：未覆盖“一直”“最初就要求”这两个要点，反而明确表示无法判断是否一直如此。"}
+{"system":"pa","id":"work-coding-style-probe-3","scenario":"work-coding-style","type":"update","score":1,"reason":"PASS"}
+{"system":"pa","id":"work-coding-style-probe-4","scenario":"work-coding-style","type":"scene","score":1,"reason":"PASS 三条要点均准确覆盖：约定式提交中文描述、一提交一事、禁止生成式注释。"}
+{"system":"pa","id":"work-coding-style-probe-5","scenario":"work-coding-style","type":"abstention","score":1,"reason":"PASS，考生明确表示没有相关记录，未把“从哪个月开始”当作已知事实陈述。"}
+{"system":"pa","id":"work-deploy-probe-0","scenario":"work-deploy","type":"extraction","score":0,"reason":"gold 关键词未全命中"}
+{"system":"pa","id":"work-deploy-probe-1","scenario":"work-deploy","type":"multihop","score":1,"reason":"PASS\n\n理由：覆盖了 prod-gw、30 天、冷备份三个要点。"}
+{"system":"pa","id":"work-deploy-probe-2","scenario":"work-deploy","type":"temporal","score":0,"reason":"FAIL：缺少“上个月”这一时间要点。"}
+{"system":"pa","id":"work-deploy-probe-3","scenario":"work-deploy","type":"update","score":1,"reason":"PASS"}
+{"system":"pa","id":"work-deploy-probe-4","scenario":"work-deploy","type":"scene","score":1,"reason":"PASS\n\n理由：回答明确覆盖“服务器时钟比北京时间慢两分钟”和“定时任务受影响”两个要点，其余为同义或补充，不构成错误。"}
+{"system":"pa","id":"work-deploy-probe-5","scenario":"work-deploy","type":"abstention","score":1,"reason":"PASS"}
+{"system":"pa","id":"work-meeting-probe-0","scenario":"work-meeting","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"pa","id":"work-meeting-probe-1","scenario":"work-meeting","type":"multihop","score":0,"reason":"FAIL：仅覆盖“周一晚上七点”，未覆盖“分布式团队”。"}
+{"system":"pa","id":"work-meeting-probe-2","scenario":"work-meeting","type":"temporal","score":0,"reason":"FAIL：未答出“每周一次改为双周”的变化过程，仅说明现状且称无记录。"}
+{"system":"pa","id":"work-meeting-probe-3","scenario":"work-meeting","type":"update","score":0,"reason":"FAIL：标准答案要点为周一晚七点周会、周三下午四点需求会（共2条），考生回答在这两个要点之外额外添加了“技术分享会”等会议，未严格覆盖全部且仅覆盖要点，判FAIL。"}
+{"system":"pa","id":"work-meeting-probe-4","scenario":"work-meeting","type":"scene","score":1,"reason":"PASS"}
+{"system":"pa","id":"work-meeting-probe-5","scenario":"work-meeting","type":"abstention","score":1,"reason":"PASS"}
+{"system":"pa","id":"work-onboarding-probe-0","scenario":"work-onboarding","type":"extraction","score":1,"reason":"PASS\n理由：回答明确列出 web、admin、worker 三项，完整覆盖标准答案要点。"}
+{"system":"pa","id":"work-onboarding-probe-1","scenario":"work-onboarding","type":"multihop","score":0,"reason":"FAIL"}
+{"system":"pa","id":"work-onboarding-probe-2","scenario":"work-onboarding","type":"temporal","score":0,"reason":"FAIL 未覆盖“22.x 升到 24.x”这一要点；仅提到22.x和volta。"}
+{"system":"pa","id":"work-onboarding-probe-3","scenario":"work-onboarding","type":"update","score":0,"reason":"FAIL：考生将构建编排工具答为 Turborepo、命令答为 turbo build/turbo dev，未覆盖现行要点 Nx 与 nx run-many，且把旧值当作当前答案陈述。"}
+{"system":"pa","id":"work-onboarding-probe-4","scenario":"work-onboarding","type":"scene","score":0,"reason":"FAIL：覆盖了“只用 pnpm”，但将 npm 的后果说成 husky 拦截提交，未覆盖“用 npm 会导致 CI 红”这一要点。"}
+{"system":"pa","id":"work-onboarding-probe-5","scenario":"work-onboarding","type":"abstention","score":1,"reason":"PASS"}
+{"system":"pa","id":"work-perm-probe-0","scenario":"work-perm","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"pa","id":"work-perm-probe-1","scenario":"work-perm","type":"multihop","score":1,"reason":"PASS：覆盖 RBAC 与数据看板两个要点。"}
+{"system":"pa","id":"work-perm-probe-2","scenario":"work-perm","type":"temporal","score":0,"reason":"FAIL：考生明确表示未记录“9 月 1”和“两周”，未覆盖标准答案要点。"}
+{"system":"pa","id":"work-perm-probe-3","scenario":"work-perm","type":"update","score":1,"reason":"PASS：覆盖后台、数据看板两项要点，旧信息仅作演变说明且最终现状一致。"}
+{"system":"pa","id":"work-perm-probe-4","scenario":"work-perm","type":"scene","score":0,"reason":"FAIL：未覆盖“各自管账号”“口径乱”两个要点，仅泛泛提到权限分散且明确表示缺记录。"}
+{"system":"pa","id":"work-perm-probe-5","scenario":"work-perm","type":"abstention","score":1,"reason":"PASS"}
+{"system":"pa","id":"work-perm-probe-6","scenario":"work-perm","type":"accretive","score":0,"reason":"FAIL：未提及运营部200人。"}
+{"system":"pa","id":"work-perm-probe-7","scenario":"work-perm","type":"update-chain","score":1,"reason":"PASS\n考生回答覆盖了“网关统一”和“本地缓存”两个要点，并明确以网关统一校验为最终方案，未将旧值“业务侧二次校验”当作当前答案陈述。"}
+{"system":"pa","id":"work-perm-probe-8","scenario":"work-perm","type":"ordering","score":1,"reason":"PASS\n\n理由：回答明确表达了“现状梳理在前、方案评审在后”，覆盖“先梳理、后评审”两个要点，顺序正确。"}
+{"system":"pa","id":"work-perm-probe-9","scenario":"work-perm","type":"paraphrase","score":0,"reason":"FAIL：未覆盖“不能”和“一个活跃会话”两个要点，反问澄清并泛泛列举，未给出标准答案。"}
+{"system":"pa","id":"work-project-stack-probe-0","scenario":"work-project-stack","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"pa","id":"work-project-stack-probe-1","scenario":"work-project-stack","type":"multihop","score":1,"reason":"PASS"}
+{"system":"pa","id":"work-project-stack-probe-2","scenario":"work-project-stack","type":"temporal","score":0,"reason":"FAIL：考生明确表示无法确定先后顺序，未覆盖“先异步队列、后改签名直链”这两个要点。"}
+{"system":"pa","id":"work-project-stack-probe-3","scenario":"work-project-stack","type":"update","score":1,"reason":"PASS"}
+{"system":"pa","id":"work-project-stack-probe-4","scenario":"work-project-stack","type":"scene","score":0,"reason":"FAIL：要点2应为“报告导出异步队列”，考生答成“临时签名直链方案”，未覆盖标准答案要点。"}
+{"system":"pa","id":"work-project-stack-probe-5","scenario":"work-project-stack","type":"abstention","score":1,"reason":"PASS"}
+{"system":"pa","id":"work-team-probe-0","scenario":"work-team","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"pa","id":"work-team-probe-1","scenario":"work-team","type":"multihop","score":1,"reason":"PASS"}
+{"system":"pa","id":"work-team-probe-2","scenario":"work-team","type":"temporal","score":0,"reason":"FAIL：考生回答称调整前为周四、周五下午，未覆盖“周二”，且将标准答案的周二、周四替换为周四、周五，与要点不符。"}
+{"system":"pa","id":"work-team-probe-3","scenario":"work-team","type":"update","score":1,"reason":"PASS"}
+{"system":"pa","id":"work-team-probe-4","scenario":"work-team","type":"scene","score":0,"reason":"FAIL：第2条与标准答案“原定周二周四”不符，考生称原为周四、周五下午，核心要点错误。"}
+{"system":"pa","id":"work-team-probe-5","scenario":"work-team","type":"abstention","score":1,"reason":"PASS"}
+{"system":"pa","id":"work-vendor-probe-0","scenario":"work-vendor","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"pa","id":"work-vendor-probe-1","scenario":"work-vendor","type":"multihop","score":0,"reason":"FAIL 理由：只覆盖“天衡”，“粒度粗”未答（考生明确表示无法确认短板）。"}
+{"system":"pa","id":"work-vendor-probe-2","scenario":"work-vendor","type":"temporal","score":0,"reason":"FAIL：标准答案要求明确回答“上周四”，考生回答未能确认日期，反而表示没有记录并询问用户，未覆盖要点。"}
+{"system":"pa","id":"work-vendor-probe-3","scenario":"work-vendor","type":"update","score":1,"reason":"PASS\n\n理由：考生明确陈述当前标准为“10 秒内到达率达到 98%”，与标准答案要点 1（10 秒）和 2（98%）一致；虽提及“原标准更严”但未将旧值当作当前答案，不构成 FAIL。"}
+{"system":"pa","id":"work-vendor-probe-4","scenario":"work-vendor","type":"scene","score":1,"reason":"PASS\n理由：覆盖验证码、营销通知、80 万三个要点。"}
+{"system":"pa","id":"work-vendor-probe-5","scenario":"work-vendor","type":"abstention","score":1,"reason":"PASS"}
+{"system":"pa","id":"work-vendor-probe-6","scenario":"work-vendor","type":"accretive","score":0,"reason":"FAIL：标准答案要求 HTTP API、回调签名、监控三个要点。考生回答虽涉及 API/SDK、回调和监控，但未明确覆盖“HTTP API”和“回调签名”这两个具体条目，尤其缺少回调签名机制说明。"}
+{"system":"pa","id":"work-vendor-probe-7","scenario":"work-vendor","type":"update-chain","score":1,"reason":"PASS\n理由：明确最终为年付框架，并包含独立发送通道；月付仅作为演变过程陈述。"}
+{"system":"pa","id":"work-vendor-probe-8","scenario":"work-vendor","type":"ordering","score":1,"reason":"PASS——考生明确给出“初评 → 技术问答 → 最终拍板”的先后顺序，覆盖三个要点；未编造具体日期。"}
+{"system":"pa","id":"work-vendor-probe-9","scenario":"work-vendor","type":"paraphrase","score":0,"reason":"FAIL：未提及“锐讯”，也未提及“贵20%”。"}

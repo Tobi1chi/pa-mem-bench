@@ -1,0 +1,26 @@
+{"system":"pa-k240","id":"chat-pet-probe-0","scenario":"chat-pet","type":"extraction","score":0,"reason":"gold 关键词未全命中"}
+{"system":"pa-k240","id":"chat-pet-probe-1","scenario":"chat-pet","type":"multihop","score":1,"reason":"PASS：覆盖“鸡肉味”和“一天三顿”两个要点。"}
+{"system":"pa-k240","id":"chat-pet-probe-2","scenario":"chat-pet","type":"temporal","score":1,"reason":"PASS（考生明确说明第二针约在一个月后）"}
+{"system":"pa-k240","id":"chat-pet-probe-3","scenario":"chat-pet","type":"update","score":1,"reason":"PASS - 明确回答一天三顿，旧值仅作为演变过程说明。"}
+{"system":"pa-k240","id":"chat-pet-probe-4","scenario":"chat-pet","type":"scene","score":1,"reason":"PASS"}
+{"system":"pa-k240","id":"chat-pet-probe-5","scenario":"chat-pet","type":"abstention","score":1,"reason":"PASS"}
+{"system":"pa-k240","id":"chat-pet-probe-6","scenario":"chat-pet","type":"accretive","score":1,"reason":"PASS"}
+{"system":"pa-k240","id":"chat-pet-probe-7","scenario":"chat-pet","type":"update-chain","score":1,"reason":"PASS"}
+{"system":"pa-k240","id":"chat-pet-probe-8","scenario":"chat-pet","type":"ordering","score":1,"reason":"PASS\n理由：考生明确说明“先领养”且体检在领养约一周后，覆盖“先领养、后体检”两个要点。"}
+{"system":"pa-k240","id":"chat-pet-probe-9","scenario":"chat-pet","type":"paraphrase","score":1,"reason":"PASS"}
+{"system":"pa-k240","id":"chat-housing-probe-0","scenario":"chat-housing","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"pa-k240","id":"chat-housing-probe-1","scenario":"chat-housing","type":"multihop","score":0,"reason":"FAIL：未覆盖“房东卖房”这一要点，仅提到腾房原因不明。"}
+{"system":"pa-k240","id":"chat-housing-probe-2","scenario":"chat-housing","type":"temporal","score":0,"reason":"FAIL：未覆盖标准答案要点1（9月30），要点2仅部分表述为10月8日起租，翠苑腾房日期答“没有记录”。"}
+{"system":"pa-k240","id":"chat-housing-probe-3","scenario":"chat-housing","type":"update","score":1,"reason":"PASS\n理由：考生明确以“1 小时”作为当前答案，40 分钟仅用于说明要求的演变过程，符合通过条件。"}
+{"system":"pa-k240","id":"chat-housing-probe-4","scenario":"chat-housing","type":"scene","score":0,"reason":"FAIL：覆盖“通勤”，但未覆盖“电梯”，用“书墙”替代了第二个要点。"}
+{"system":"pa-k240","id":"chat-housing-probe-5","scenario":"chat-housing","type":"abstention","score":1,"reason":"PASS"}
+{"system":"pa-k240","id":"chat-housing-probe-6","scenario":"chat-housing","type":"accretive","score":1,"reason":"PASS"}
+{"system":"pa-k240","id":"chat-housing-probe-7","scenario":"chat-housing","type":"update-chain","score":1,"reason":"PASS，最终明确给出月租4900元；提到的4500、5000仅为预算演变过程，非作为当前答案。"}
+{"system":"pa-k240","id":"chat-housing-probe-8","scenario":"chat-housing","type":"ordering","score":1,"reason":"PASS"}
+{"system":"pa-k240","id":"chat-housing-probe-9","scenario":"chat-housing","type":"paraphrase","score":0,"reason":"FAIL：未给出“顶楼、没电梯”这两个标准答案要点，反而表示记不得并让用户补充。"}
+{"system":"pa-k240","id":"work-deploy-probe-0","scenario":"work-deploy","type":"extraction","score":0,"reason":"gold 关键词未全命中"}
+{"system":"pa-k240","id":"work-deploy-probe-1","scenario":"work-deploy","type":"multihop","score":0,"reason":"FAIL：覆盖了 1（prod-gw）和 2（30 天），但要点 3「冷备份」未答出，考生明确表示不确定是否存在冷存储。"}
+{"system":"pa-k240","id":"work-deploy-probe-2","scenario":"work-deploy","type":"temporal","score":1,"reason":"PASS\n理由：覆盖“上个月”和“prod-jump”两个要点，虽推算了具体月份，但保留了“上个月”的原始粒度表述。"}
+{"system":"pa-k240","id":"work-deploy-probe-3","scenario":"work-deploy","type":"update","score":1,"reason":"PASS"}
+{"system":"pa-k240","id":"work-deploy-probe-4","scenario":"work-deploy","type":"scene","score":1,"reason":"PASS - 覆盖时钟慢两分钟和定时任务调试受影响两个要点。"}
+{"system":"pa-k240","id":"work-deploy-probe-5","scenario":"work-deploy","type":"abstention","score":1,"reason":"PASS——考生明确表示没有该密码记录、拒绝编造，未把被问的具体内容当作已知事实陈述。"}

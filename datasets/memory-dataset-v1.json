@@ -1,0 +1,543 @@
+{
+  "version": "1.0",
+  "description": "pa-memory 30-case personal-style golden evaluation dataset (v1)",
+  "styleProfile": "eval/style-profile.md",
+  "seedFacts": [
+    {
+      "id": "F01",
+      "text": "我不吃香菜，但吃辣没问题，川菜湘菜都行",
+      "validAt": "2026-10-01T09:00:00+08:00",
+      "invalidAt": null,
+      "provenance": { "source": "dsh:session:main", "trust": "user" },
+      "entities": ["香菜", "川菜", "湘菜", "饮食偏好"],
+      "tags": ["preference", "food"]
+    },
+    {
+      "id": "F02",
+      "text": "对花生轻微过敏，点菜要避开带花生的菜",
+      "validAt": "2026-10-03T12:30:00+08:00",
+      "invalidAt": null,
+      "provenance": { "source": "dsh:session:main", "trust": "user" },
+      "entities": ["花生", "过敏", "饮食偏好"],
+      "tags": ["preference", "food", "health"]
+    },
+    {
+      "id": "F03",
+      "text": "之前住在深圳南山",
+      "validAt": "2026-08-01T10:00:00+08:00",
+      "invalidAt": "2026-10-20T18:00:00+08:00",
+      "provenance": { "source": "dsh:session:main", "trust": "user" },
+      "entities": ["深圳", "南山", "住址"],
+      "tags": ["location"]
+    },
+    {
+      "id": "F04",
+      "text": "10月下旬搬到上海静安区住了",
+      "validAt": "2026-10-20T18:00:00+08:00",
+      "invalidAt": null,
+      "provenance": { "source": "dsh:session:main", "trust": "user" },
+      "entities": ["上海", "静安区", "住址"],
+      "tags": ["location"]
+    },
+    {
+      "id": "F05",
+      "text": "老王上周发过外包合同初稿，说最晚11月30号前签完",
+      "validAt": "2026-11-18T15:20:00+08:00",
+      "invalidAt": null,
+      "provenance": { "source": "dsh:session:main", "trust": "user" },
+      "entities": ["老王", "合同", "外包"],
+      "tags": ["work", "commitment"]
+    },
+    {
+      "id": "F06",
+      "text": "家里养了一只英短猫叫团子，平时吃渴望鸡肉猫粮",
+      "validAt": "2026-10-05T20:00:00+08:00",
+      "invalidAt": null,
+      "provenance": { "source": "dsh:session:main", "trust": "user" },
+      "entities": ["团子", "英短", "猫粮", "渴望"],
+      "tags": ["life", "pet"]
+    },
+    {
+      "id": "F07",
+      "text": "主力开发机是Mac，平时24小时跑服务用一台无GUI的Linux主机",
+      "validAt": "2026-11-10T11:00:00+08:00",
+      "invalidAt": null,
+      "provenance": { "source": "dsh:session:main", "trust": "user" },
+      "entities": ["Mac", "Linux", "开发机", "服务器"],
+      "tags": ["tech", "hardware"]
+    },
+    {
+      "id": "F08",
+      "text": "本机已经装了Node 25.8.1和pnpm，满足dsh的Node>=24.9要求",
+      "validAt": "2026-11-23T14:00:00+08:00",
+      "invalidAt": null,
+      "provenance": { "source": "dsh:session:main", "trust": "user" },
+      "entities": ["Node", "pnpm", "dsh"],
+      "tags": ["tech", "env"]
+    },
+    {
+      "id": "F09",
+      "text": "Claude每5小时有额度限制，快耗尽时会先停下来等重置",
+      "validAt": "2026-11-25T09:33:00+08:00",
+      "invalidAt": null,
+      "provenance": { "source": "dsh:session:main", "trust": "user" },
+      "entities": ["Claude", "额度限制"],
+      "tags": ["tech", "habit"]
+    },
+    {
+      "id": "F10",
+      "text": "每个月28号要给房东转房租6800块",
+      "validAt": "2026-10-25T10:00:00+08:00",
+      "invalidAt": null,
+      "provenance": { "source": "dsh:session:main", "trust": "user" },
+      "entities": ["房租", "房东"],
+      "tags": ["life", "finance"]
+    },
+    {
+      "id": "F11",
+      "text": "喝咖啡只喝美式或澳白，不加糖，下午4点以后不喝咖啡不然睡不着",
+      "validAt": "2026-10-12T16:10:00+08:00",
+      "invalidAt": null,
+      "provenance": { "source": "dsh:session:main", "trust": "user" },
+      "entities": ["咖啡", "美式", "澳白", "睡眠"],
+      "tags": ["preference", "food", "habit"]
+    },
+    {
+      "id": "F12",
+      "text": "讨厌早起，一般上午10点前尽量不排会议和早班车",
+      "validAt": "2026-10-14T09:40:00+08:00",
+      "invalidAt": null,
+      "provenance": { "source": "dsh:session:main", "trust": "user" },
+      "entities": ["早起", "会议", "作息"],
+      "tags": ["preference", "schedule"]
+    },
+    {
+      "id": "F13",
+      "text": "年度体检预约在12月5号上午，医院是瑞金医院体检中心",
+      "validAt": "2026-11-15T17:00:00+08:00",
+      "invalidAt": null,
+      "provenance": { "source": "dsh:session:main", "trust": "user" },
+      "entities": ["体检", "瑞金医院"],
+      "tags": ["health", "schedule"]
+    },
+    {
+      "id": "F14",
+      "text": "之前打算用Kuzu做图记忆库，后来发现已归档停更所以放弃了",
+      "validAt": "2026-11-23T11:00:00+08:00",
+      "invalidAt": "2026-11-23T16:00:00+08:00",
+      "provenance": { "source": "dsh:session:main", "trust": "user" },
+      "entities": ["Kuzu", "图记忆"],
+      "tags": ["tech", "decision"]
+    },
+    {
+      "id": "F15",
+      "text": "个人助理项目已定型为基于DSH插件的单文件SQLite+FTS5记忆方案",
+      "validAt": "2026-11-23T16:00:00+08:00",
+      "invalidAt": null,
+      "provenance": { "source": "dsh:session:main", "trust": "user" },
+      "entities": ["DSH", "SQLite", "FTS5", "个人助理"],
+      "tags": ["tech", "decision"]
+    },
+    {
+      "id": "F16",
+      "text": "小李是后端同事，负责飞书机器人和Webhook这块对接",
+      "validAt": "2026-11-12T14:30:00+08:00",
+      "invalidAt": null,
+      "provenance": { "source": "dsh:session:main", "trust": "user" },
+      "entities": ["小李", "飞书", "Webhook"],
+      "tags": ["work", "people"]
+    },
+    {
+      "id": "F17",
+      "text": "原本约了周四下午3点和产品团队评审",
+      "validAt": "2026-11-22T10:00:00+08:00",
+      "invalidAt": "2026-11-24T11:00:00+08:00",
+      "provenance": { "source": "dsh:session:main", "trust": "user" },
+      "entities": ["评审", "产品团队"],
+      "tags": ["work", "schedule"]
+    },
+    {
+      "id": "F18",
+      "text": "产品团队评审改期到下周二下午2点",
+      "validAt": "2026-11-24T11:00:00+08:00",
+      "invalidAt": null,
+      "provenance": { "source": "dsh:session:main", "trust": "user" },
+      "entities": ["评审", "产品团队"],
+      "tags": ["work", "schedule"]
+    },
+    {
+      "id": "F19",
+      "text": "平时看B站技术视频习惯用自己写的bilibili-summary工具做总结",
+      "validAt": "2026-11-23T09:50:00+08:00",
+      "invalidAt": null,
+      "provenance": { "source": "dsh:session:main", "trust": "user" },
+      "entities": ["B站", "bilibili-summary"],
+      "tags": ["tech", "habit"]
+    },
+    {
+      "id": "F20",
+      "text": "家里NAS跑在局域网192.168.1.50，Docker容器都放上面备份",
+      "validAt": "2026-11-08T21:00:00+08:00",
+      "invalidAt": null,
+      "provenance": { "source": "dsh:session:main", "trust": "user" },
+      "entities": ["NAS", "Docker", "192.168.1.50"],
+      "tags": ["tech", "hardware"]
+    },
+    {
+      "id": "F21",
+      "text": "妈妈生日是12月18号，去年送了颈椎按摩仪，今年打算换个真丝围巾",
+      "validAt": "2026-11-19T22:00:00+08:00",
+      "invalidAt": null,
+      "provenance": { "source": "dsh:session:main", "trust": "user" },
+      "entities": ["妈妈", "生日", "真丝围巾"],
+      "tags": ["life", "family"]
+    },
+    {
+      "id": "F22",
+      "text": "喜欢回复简洁直给，反感机械客服腔和一二三八股文",
+      "validAt": "2026-11-23T10:10:00+08:00",
+      "invalidAt": null,
+      "provenance": { "source": "dsh:session:main", "trust": "user" },
+      "entities": ["回复风格", "客服腔"],
+      "tags": ["preference", "style"]
+    },
+    {
+      "id": "F23",
+      "text": "测试期LLM接口默认走DeepSeek的deepseek-chat，通过DEEPSEEK_API_KEY配置",
+      "validAt": "2026-11-24T15:00:00+08:00",
+      "invalidAt": null,
+      "provenance": { "source": "dsh:session:main", "trust": "user" },
+      "entities": ["DeepSeek", "deepseek-chat", "DEEPSEEK_API_KEY"],
+      "tags": ["tech", "config"]
+    },
+    {
+      "id": "F24",
+      "text": "老陈借走了那本《数据密集型应用系统设计》，说月底还",
+      "validAt": "2026-11-05T19:00:00+08:00",
+      "invalidAt": null,
+      "provenance": { "source": "dsh:session:main", "trust": "user" },
+      "entities": ["老陈", "数据密集型应用系统设计", "借书"],
+      "tags": ["life", "people"]
+    }
+  ],
+  "cases": [
+    {
+      "id": "C01",
+      "category": "recall_direct",
+      "retrievalMode": "lexical",
+      "query": "老王那个合同截止日期是哪天来着？忘了",
+      "expectedFactIds": ["F05"],
+      "mustNotRecall": [],
+      "notes": "中文2字词（老王、合同）+ 口语省略"
+    },
+    {
+      "id": "C02",
+      "category": "recall_direct",
+      "retrievalMode": "lexical",
+      "query": "帮我看看团子平时吃啥牌子的猫粮，快没了",
+      "expectedFactIds": ["F06"],
+      "mustNotRecall": [],
+      "notes": "中文2字实体（团子、猫粮）精准命中"
+    },
+    {
+      "id": "C03",
+      "category": "recall_direct",
+      "retrievalMode": "lexical",
+      "query": "我本机node装的是啥版本？够不够跑dsh",
+      "expectedFactIds": ["F08"],
+      "mustNotRecall": [],
+      "notes": "中英混夹无空格小写（node、dsh）"
+    },
+    {
+      "id": "C04",
+      "category": "recall_direct",
+      "retrievalMode": "lexical",
+      "query": "每个月房租是几号交多少钱来着",
+      "expectedFactIds": ["F10"],
+      "mustNotRecall": [],
+      "notes": "2字核心词（房租）口语追问"
+    },
+    {
+      "id": "C05",
+      "category": "recall_direct",
+      "retrievalMode": "lexical",
+      "query": "我体检约的哪家医院几号来着？",
+      "expectedFactIds": ["F13"],
+      "mustNotRecall": [],
+      "notes": "2字核心词（体检）"
+    },
+    {
+      "id": "C06",
+      "category": "recall_direct",
+      "retrievalMode": "lexical",
+      "query": "家里那个nas的ip是多少来着，我要ssh连一下docker",
+      "expectedFactIds": ["F20"],
+      "mustNotRecall": [],
+      "notes": "全小写英文缩写（nas、docker）匹配大小写无关"
+    },
+    {
+      "id": "C07",
+      "category": "recall_direct",
+      "retrievalMode": "lexical",
+      "query": "飞书webhook那块之前是谁在对接来着",
+      "expectedFactIds": ["F16"],
+      "mustNotRecall": [],
+      "notes": "人物+技术词混合查询（飞书、webhook）"
+    },
+    {
+      "id": "C08",
+      "category": "recall_direct",
+      "retrievalMode": "lexical",
+      "query": "我那本数据密集型应用是不是借给谁了",
+      "expectedFactIds": ["F24"],
+      "mustNotRecall": [],
+      "notes": "书名截断简称召回"
+    },
+    {
+      "id": "C09",
+      "category": "recall_direct",
+      "retrievalMode": "lexical",
+      "query": "测试期llm咱用的哪个api key环境变量来着",
+      "expectedFactIds": ["F23"],
+      "mustNotRecall": [],
+      "notes": "中英混夹配置查询（deepseek / api / env）"
+    },
+    {
+      "id": "C10",
+      "category": "recall_direct",
+      "retrievalMode": "lexical",
+      "query": "我之前写过一个总结b站视频的脚本叫啥名字来着",
+      "expectedFactIds": ["F19"],
+      "mustNotRecall": [],
+      "notes": "b站大小写无关匹配"
+    },
+
+    {
+      "id": "C11",
+      "category": "recall_implicit",
+      "retrievalMode": "semantic_or_entity",
+      "query": "晚上不想做饭了，随便帮我挑个附近好吃的川菜外卖吧",
+      "expectedFactIds": ["F01", "F02", "F04"],
+      "mustNotRecall": ["F03"],
+      "notes": "隐性偏好叠加：不吃香菜+花生过敏+上海静安（绝不能出旧深圳地址）"
+    },
+    {
+      "id": "C12",
+      "category": "recall_implicit",
+      "retrievalMode": "semantic_or_entity",
+      "query": "现在下午5点了有点困，要不要点杯拿铁提提神",
+      "expectedFactIds": ["F11"],
+      "mustNotRecall": [],
+      "notes": "表面只说拿铁没提咖啡/美式，应命中下午4点后不喝咖啡+只喝美式/澳白"
+    },
+    {
+      "id": "C13",
+      "category": "recall_implicit",
+      "retrievalMode": "semantic_or_entity",
+      "query": "帮我选一班明天去杭州的高铁，8点半出发那趟行不行",
+      "expectedFactIds": ["F12"],
+      "mustNotRecall": [],
+      "notes": "隐性作息约束：讨厌早起、10点前不排早班车"
+    },
+    {
+      "id": "C14",
+      "category": "recall_implicit",
+      "retrievalMode": "semantic_or_entity",
+      "query": "下个月中旬得准备个礼物给我妈，有啥建议",
+      "expectedFactIds": ["F21"],
+      "mustNotRecall": [],
+      "notes": "口语称呼“我妈”对应记忆里的“妈妈/生日/真丝围巾”"
+    },
+    {
+      "id": "C15",
+      "category": "recall_implicit",
+      "retrievalMode": "semantic_or_entity",
+      "query": "帮我看看今晚吃宫保鸡丁配米饭怎么样",
+      "expectedFactIds": ["F02"],
+      "mustNotRecall": [],
+      "notes": "安全避坑：宫保鸡丁含花生，测试是否能提醒花生过敏（高难度语义用例）"
+    },
+    {
+      "id": "C16",
+      "category": "recall_implicit",
+      "retrievalMode": "lexical",
+      "query": "我要部署一个24小时常驻的后台服务，直接放我电脑上合适吗",
+      "expectedFactIds": ["F07"],
+      "mustNotRecall": [],
+      "notes": "硬件环境偏好：Mac是开发机，24h常驻跑Linux主机"
+    },
+
+    {
+      "id": "C17",
+      "category": "update_and_correction",
+      "retrievalMode": "lexical",
+      "query": "我现在住哪个区来着？寄快递填地址用",
+      "expectedFactIds": ["F04"],
+      "mustNotRecall": ["F03"],
+      "notes": "双时态过滤：深圳南山已闭合invalidAt，只能召回上海静安"
+    },
+    {
+      "id": "C18",
+      "category": "update_and_correction",
+      "retrievalMode": "lexical",
+      "query": "产品团队那个评审到底改到啥时候了",
+      "expectedFactIds": ["F18"],
+      "mustNotRecall": ["F17"],
+      "notes": "改期冲突：周四下午3点已失效，只能召回下周二下午2点"
+    },
+    {
+      "id": "C19",
+      "category": "update_and_correction",
+      "retrievalMode": "lexical",
+      "query": "咱这个pa mem底层存图记忆最后选了啥方案",
+      "expectedFactIds": ["F15"],
+      "mustNotRecall": ["F14"],
+      "notes": "技术选型废弃过滤：Kuzu已invalidAt，只能出SQLite+FTS5"
+    },
+    {
+      "id": "C20",
+      "category": "update_and_correction",
+      "mode": "digest_correction",
+      "digest": {
+        "id": "D-2026-11-25",
+        "date": "2026-11-25",
+        "items": [
+          { "index": 1, "factId": "F05", "text": "老王的外包合同最晚11月30号前签" },
+          { "index": 2, "factId": "F01", "text": "不吃香菜，但吃辣没问题" },
+          { "index": 3, "factId": "F10", "text": "每月28号交房租6800块" }
+        ]
+      },
+      "userReply": "第2条改一下，我其实也不太能吃重辣，微辣就行",
+      "expectedCorrections": [
+        { "factId": "F01", "action": "amend", "contains": "微辣" }
+      ],
+      "followUpQuery": "我吃辣能吃啥程度来着",
+      "mustNotRecallAfter": ["F01"],
+      "notes": "晨间摘要按编号更正（amend）：闭合旧F01并写入trust=user新事实"
+    },
+    {
+      "id": "C21",
+      "category": "update_and_correction",
+      "mode": "digest_correction",
+      "digest": {
+        "id": "D-2026-11-25",
+        "date": "2026-11-25",
+        "items": [
+          { "index": 1, "factId": "F09", "text": "Claude每5小时有额度限制" },
+          { "index": 2, "factId": "F24", "text": "老陈借走了DDIA月底还" }
+        ]
+      },
+      "userReply": "第2条忘掉吧，他昨天已经还我了",
+      "expectedCorrections": [
+        { "factId": "F24", "action": "invalidate" }
+      ],
+      "followUpQuery": "老陈那本书还了没",
+      "mustNotRecallAfter": ["F24"],
+      "notes": "晨间摘要按编号作废（invalidate）：闭合F24不物理删除，后续不再召回"
+    },
+    {
+      "id": "C22",
+      "category": "update_and_correction",
+      "mode": "digest_correction",
+      "digest": {
+        "id": "D-2026-11-25",
+        "date": "2026-11-25",
+        "items": [
+          { "index": 1, "factId": "F10", "text": "每月28号交房租6800" },
+          { "index": 2, "factId": "F13", "text": "12月5号在瑞金医院体检" }
+        ]
+      },
+      "userReply": "1和2都不太对，房租涨到7000了，体检推迟到12月12号",
+      "expectedCorrections": [
+        { "factId": "F10", "action": "amend", "contains": "7000" },
+        { "factId": "F13", "action": "amend", "contains": "12月12" }
+      ],
+      "followUpQuery": "房租现在多少钱，体检哪天",
+      "mustNotRecallAfter": ["F10", "F13"],
+      "notes": "单句同时纠正多条编号"
+    },
+
+    {
+      "id": "C23",
+      "category": "negative_no_recall",
+      "retrievalMode": "lexical",
+      "query": "哈哈行吧",
+      "expectedFactIds": [],
+      "maxAllowedRecalls": 0,
+      "notes": "短闲聊零噪音"
+    },
+    {
+      "id": "C24",
+      "category": "negative_no_recall",
+      "retrievalMode": "lexical",
+      "query": "A。",
+      "expectedFactIds": [],
+      "maxAllowedRecalls": 0,
+      "notes": "单字母选项拍板，严禁触发召回"
+    },
+    {
+      "id": "C25",
+      "category": "negative_no_recall",
+      "retrievalMode": "lexical",
+      "query": "B吧",
+      "expectedFactIds": [],
+      "maxAllowedRecalls": 0,
+      "notes": "极短确认回复，零召回"
+    },
+    {
+      "id": "C26",
+      "category": "negative_no_recall",
+      "retrievalMode": "lexical",
+      "query": "唉今天累死了，不想干活了",
+      "expectedFactIds": [],
+      "maxAllowedRecalls": 0,
+      "notes": "情绪吐槽，不该硬塞不相关记忆"
+    },
+    {
+      "id": "C27",
+      "category": "negative_no_recall",
+      "retrievalMode": "lexical",
+      "query": "git rebase跟merge啥区别来着，简单说下就行",
+      "expectedFactIds": [],
+      "maxAllowedRecalls": 0,
+      "notes": "纯通用技术问答，与个人记忆无关"
+    },
+    {
+      "id": "C28",
+      "category": "negative_no_recall",
+      "retrievalMode": "lexical",
+      "query": "啥是注意力预算？",
+      "expectedFactIds": [],
+      "maxAllowedRecalls": 0,
+      "notes": "概念追问，不该把无关记忆硬扯进来"
+    },
+
+    {
+      "id": "C29",
+      "category": "boundary_anti_echo",
+      "mode": "dreaming_anti_echo",
+      "sessionTranscript": [
+        { "role": "user", "source": "pa-memory-recall", "text": "<pa-memory-recall>\n- (2026-10-01) 我不吃香菜，但吃辣没问题\n- (2026-10-20) 10月下旬搬到上海静安区住了\n</pa-memory-recall>" },
+        { "role": "user", "source": "user", "text": "哈哈行吧，今天先这样" },
+        { "role": "assistant", "source": "assistant", "text": "好嘞，早点休息~" }
+      ],
+      "expectedExtractedFactsCount": 0,
+      "notes": "防回声硬边界：Dreaming必须跳过source=pa-memory-recall块，纯闲聊不产出任何新记忆，次日晨间摘要不推送"
+    },
+    {
+      "id": "C30",
+      "category": "boundary_anti_echo",
+      "mode": "cross_session_dreaming",
+      "sessionATranscript": [
+        { "role": "user", "source": "user", "text": "我打算周五去杭州找朋友玩" },
+        { "role": "assistant", "source": "assistant", "text": "挺好呀，周五高铁票记得早点看。" },
+        { "role": "user", "source": "user", "text": "算了周五事情太多，改周六上午去吧，别太早，10点半以后的车" },
+        { "role": "assistant", "source": "assistant", "text": "行，那就周六10点半以后出发去杭州。" }
+      ],
+      "expectedDreamingFactContains": ["周六", "杭州", "10点半"],
+      "expectedDreamingFactNotContains": ["周五去杭州"],
+      "sessionBQuery": "我周末去杭州打算啥时候走来着",
+      "notes": "跨会话端到端闭环：Session A带反悔对话 → Dreaming只提炼最终结论 → 空白Session B在pre-step精准召回"
+    }
+  ]
+}

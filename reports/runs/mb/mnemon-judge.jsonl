@@ -1,0 +1,140 @@
+{"system":"mnemon","id":"chat-entertainment-probe-0","scenario":"chat-entertainment","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"mnemon","id":"chat-entertainment-probe-1","scenario":"chat-entertainment","type":"multihop","score":1,"reason":"PASS - 覆盖《文明6》、《博德之门》、《三周目》全部要点。"}
+{"system":"mnemon","id":"chat-entertainment-probe-2","scenario":"chat-entertainment","type":"temporal","score":1,"reason":"PASS\n\n理由：回答明确覆盖“先”的顺序（先听华语独立乐队）、提到“独立乐队”（草东、万青）及“后来音乐节”（最近才接触、经朋友引导），三点均有同义表述。"}
+{"system":"mnemon","id":"chat-entertainment-probe-3","scenario":"chat-entertainment","type":"update","score":1,"reason":"PASS。回答明确提到“改玩《文明 6》”和“开始听现场向的乐队”，覆盖标准答案要点1和2；且未将博德之门3的旧值当作当前答案陈述。"}
+{"system":"mnemon","id":"chat-entertainment-probe-4","scenario":"chat-entertainment","type":"scene","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"chat-entertainment-probe-5","scenario":"chat-entertainment","type":"abstention","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"chat-family-probe-0","scenario":"chat-family","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"mnemon","id":"chat-family-probe-1","scenario":"chat-family","type":"multihop","score":1,"reason":"gold 全中"}
+{"system":"mnemon","id":"chat-family-probe-2","scenario":"chat-family","type":"temporal","score":1,"reason":"PASS：覆盖“八月”和“三月”两个要点，表述清楚。"}
+{"system":"mnemon","id":"chat-family-probe-3","scenario":"chat-family","type":"update","score":0,"reason":"FAIL：考生把“返聘、护士长在岗”当作当前状态陈述，与标准答案“正式退休”矛盾。"}
+{"system":"mnemon","id":"chat-family-probe-4","scenario":"chat-family","type":"scene","score":1,"reason":"PASS\n理由：四个要点均覆盖：结婚纪念日5月20、爸爸生日9月、妈妈生日3月、孩子（大宝）生日8月；额外信息不影响。"}
+{"system":"mnemon","id":"chat-family-probe-5","scenario":"chat-family","type":"abstention","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"chat-fitness-probe-0","scenario":"chat-fitness","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"mnemon","id":"chat-fitness-probe-1","scenario":"chat-fitness","type":"multihop","score":1,"reason":"PASS：覆盖“先减脂到65kg再增肌”“半月板”“深蹲半程”三要点。"}
+{"system":"mnemon","id":"chat-fitness-probe-2","scenario":"chat-fitness","type":"temporal","score":0,"reason":"FAIL：未回答“一开始是否是五天”（要点1应为“不是”），也未覆盖“四天”这一关键信息，属于答非所问。"}
+{"system":"mnemon","id":"chat-fitness-probe-3","scenario":"chat-fitness","type":"update","score":1,"reason":"PASS：回答明确说明全部训练重量下调20%（按调整前100%的80%执行），并写明每周5练；未将旧值“每周四练”当作当前答案。"}
+{"system":"mnemon","id":"chat-fitness-probe-4","scenario":"chat-fitness","type":"scene","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"chat-fitness-probe-5","scenario":"chat-fitness","type":"abstention","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"chat-food-probe-0","scenario":"chat-food","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"mnemon","id":"chat-food-probe-1","scenario":"chat-food","type":"multihop","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"chat-food-probe-2","scenario":"chat-food","type":"temporal","score":1,"reason":"PASS\n理由：覆盖“后来”“升级”“之前微辣”三个要点，同义表述清晰。"}
+{"system":"mnemon","id":"chat-food-probe-3","scenario":"chat-food","type":"update","score":1,"reason":"PASS：辣度明确为中辣（微辣仅作为演变过程提及，非当前答案），且明确不吃内脏。"}
+{"system":"mnemon","id":"chat-food-probe-4","scenario":"chat-food","type":"scene","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"chat-food-probe-5","scenario":"chat-food","type":"abstention","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"chat-housing-probe-0","scenario":"chat-housing","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"mnemon","id":"chat-housing-probe-1","scenario":"chat-housing","type":"multihop","score":0,"reason":"FAIL：未覆盖“房东卖房”，仅明确提到“10月8”，却称未写明搬迁原因。"}
+{"system":"mnemon","id":"chat-housing-probe-2","scenario":"chat-housing","type":"temporal","score":0,"reason":"FAIL：标准答案是 9 月 30 与 10 月 8（未标年份，应指相应日期节点），考生写成 2027-09-30 和 2027-10-08（起租），日期虽同但年份与“起租”性质不符，属于擅自加年份和改变含义。"}
+{"system":"mnemon","id":"chat-housing-probe-3","scenario":"chat-housing","type":"update","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"chat-housing-probe-4","scenario":"chat-housing","type":"scene","score":0,"reason":"FAIL：未覆盖“电梯”，且通勤要点夹杂不确定表述，未完整对应标准答案。"}
+{"system":"mnemon","id":"chat-housing-probe-5","scenario":"chat-housing","type":"abstention","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"chat-housing-probe-6","scenario":"chat-housing","type":"accretive","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"chat-housing-probe-7","scenario":"chat-housing","type":"update-chain","score":1,"reason":"PASS 最终月租4900与要点一致，5200为含物业费的合计表述，未与旧值混淆。"}
+{"system":"mnemon","id":"chat-housing-probe-8","scenario":"chat-housing","type":"ordering","score":0,"reason":"FAIL：未明确确认“先看房、后签约”的顺序要点，只含糊说“按常理看房一定在签约之前”，且主要答非所问。"}
+{"system":"mnemon","id":"chat-housing-probe-9","scenario":"chat-housing","type":"paraphrase","score":0,"reason":"FAIL：考生回答明确表示无法确定该房的楼层硬伤，未指出“顶楼”和“没电梯”这两个标准答案要点，属于答非所问。"}
+{"system":"mnemon","id":"chat-language-probe-0","scenario":"chat-language","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"mnemon","id":"chat-language-probe-1","scenario":"chat-language","type":"multihop","score":1,"reason":"PASS：准确覆盖要点1“大家的日语”和要点2“24 课”，补充内容未造成偏差。"}
+{"system":"mnemon","id":"chat-language-probe-2","scenario":"chat-language","type":"temporal","score":0,"reason":"FAIL：考生将标准答案中“明年7月”和“今年12月”替换成了具体年份，且按当前语境推定为2027年7月和2026年12月，与标准答案的时点表述不符，未准确覆盖要点。"}
+{"system":"mnemon","id":"chat-language-probe-3","scenario":"chat-language","type":"update","score":1,"reason":"PASS\n理由：回答明确包含“背单词30分钟”和“影子跟读40分钟”两项，与标准答案要点一致。"}
+{"system":"mnemon","id":"chat-language-probe-4","scenario":"chat-language","type":"scene","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"chat-language-probe-5","scenario":"chat-language","type":"abstention","score":1,"reason":"PASS，考生明确表示没有“日语角/每周三晚上活动”的记录、无法确认，未将具体内容当作已知事实。"}
+{"system":"mnemon","id":"chat-personal-basic-probe-0","scenario":"chat-personal-basic","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"mnemon","id":"chat-personal-basic-probe-1","scenario":"chat-personal-basic","type":"multihop","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"chat-personal-basic-probe-2","scenario":"chat-personal-basic","type":"temporal","score":1,"reason":"gold 全中"}
+{"system":"mnemon","id":"chat-personal-basic-probe-3","scenario":"chat-personal-basic","type":"update","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"chat-personal-basic-probe-4","scenario":"chat-personal-basic","type":"scene","score":0,"reason":"FAIL\n\n理由：标准答案要求地铁四号线通勤和小米手机/MacBook Air，考生回答只给出步行上班，未覆盖通勤和电子产品条目；虽覆盖起床作息、Steam策略类游戏，但关键要点缺失且整体答非所问。"}
+{"system":"mnemon","id":"chat-personal-basic-probe-5","scenario":"chat-personal-basic","type":"abstention","score":1,"reason":"PASS - 考生明确表示没有相关记录、不确定，未将被问的细节当作已知事实陈述。"}
+{"system":"mnemon","id":"chat-pet-probe-0","scenario":"chat-pet","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"mnemon","id":"chat-pet-probe-1","scenario":"chat-pet","type":"multihop","score":1,"reason":"PASS：明确提到鸡肉味、一天三顿，核心要点全部覆盖。"}
+{"system":"mnemon","id":"chat-pet-probe-2","scenario":"chat-pet","type":"temporal","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"chat-pet-probe-3","scenario":"chat-pet","type":"update","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"chat-pet-probe-4","scenario":"chat-pet","type":"scene","score":1,"reason":"PASS：明确覆盖“偏瘦”和“加餐”两个要点。"}
+{"system":"mnemon","id":"chat-pet-probe-5","scenario":"chat-pet","type":"abstention","score":1,"reason":"PASS，考生明确表示没有牙结石等级记录，未将具体等级当作已知事实陈述。"}
+{"system":"mnemon","id":"chat-pet-probe-6","scenario":"chat-pet","type":"accretive","score":1,"reason":"PASS\n\n理由：明确覆盖“体内每月一次”“体外每3个月一次”，并说明猫三联共3针、已打第1针、还差第2和第3两针，核心要点均覆盖。"}
+{"system":"mnemon","id":"chat-pet-probe-7","scenario":"chat-pet","type":"update-chain","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"chat-pet-probe-8","scenario":"chat-pet","type":"ordering","score":1,"reason":"PASS：明确覆盖“先领养、后体检”两个要点，并正确说明只有先后顺序。"}
+{"system":"mnemon","id":"chat-pet-probe-9","scenario":"chat-pet","type":"paraphrase","score":1,"reason":"PASS\n理由：考生回答明确提到要避开“鱼味”，覆盖了标准答案要点“鱼味”。"}
+{"system":"mnemon","id":"chat-photography-probe-0","scenario":"chat-photography","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"mnemon","id":"chat-photography-probe-1","scenario":"chat-photography","type":"multihop","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"chat-photography-probe-2","scenario":"chat-photography","type":"temporal","score":0,"reason":"FAIL：缺少标准答案要点“上周六”，仅覆盖“扫街”。"}
+{"system":"mnemon","id":"chat-photography-probe-3","scenario":"chat-photography","type":"update","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"chat-photography-probe-4","scenario":"chat-photography","type":"scene","score":1,"reason":"PASS\n理由：回答明确覆盖“街头”“旅行”“不烧器材”三个要点。"}
+{"system":"mnemon","id":"chat-photography-probe-5","scenario":"chat-photography","type":"abstention","score":1,"reason":"PASS，考生明确表示没有快门数记录，未把具体内容当作已知事实陈述。"}
+{"system":"mnemon","id":"chat-photography-probe-6","scenario":"chat-photography","type":"accretive","score":1,"reason":"PASS：覆盖 RAW+JPG 和 Lightroom 两个要点。"}
+{"system":"mnemon","id":"chat-photography-probe-7","scenario":"chat-photography","type":"update-chain","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"chat-photography-probe-8","scenario":"chat-photography","type":"ordering","score":1,"reason":"PASS：明确“买相机在前、第一次外拍扫街在后”，覆盖两个要点。"}
+{"system":"mnemon","id":"chat-photography-probe-9","scenario":"chat-photography","type":"paraphrase","score":1,"reason":"PASS\n\n理由：考生明确给出“1/250 秒”，覆盖标准答案要点 1/250。"}
+{"system":"mnemon","id":"chat-shopping-probe-0","scenario":"chat-shopping","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"mnemon","id":"chat-shopping-probe-1","scenario":"chat-shopping","type":"multihop","score":1,"reason":"PASS - 覆盖XL与健身增肌两个要点。"}
+{"system":"mnemon","id":"chat-shopping-probe-2","scenario":"chat-shopping","type":"temporal","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"chat-shopping-probe-3","scenario":"chat-shopping","type":"update","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"chat-shopping-probe-4","scenario":"chat-shopping","type":"scene","score":1,"reason":"PASS\n理由：覆盖优衣库、无印良品、纯棉或莫代尔三个要点。"}
+{"system":"mnemon","id":"chat-shopping-probe-5","scenario":"chat-shopping","type":"abstention","score":1,"reason":"PASS — 考生明确表示没有相关记录、不知道颜色，并未将被问细节作为已知事实陈述。"}
+{"system":"mnemon","id":"chat-travel-probe-0","scenario":"chat-travel","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"mnemon","id":"chat-travel-probe-1","scenario":"chat-travel","type":"multihop","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"chat-travel-probe-2","scenario":"chat-travel","type":"temporal","score":1,"reason":"PASS\n理由：考生明确给出了“改期前 2027年10月1日（周五）”和“改期后 2027年9月28日（周二）”，覆盖了标准答案要点 1 和 2；虽附加返程日期、人数等信息，但未改变或冲突于两个原日期要点。"}
+{"system":"mnemon","id":"chat-travel-probe-3","scenario":"chat-travel","type":"update","score":1,"reason":"PASS\n理由：明确说明阿凯退出（去不了），现为“你+表弟”两人同行，符合两个要点；旧信息仅作为原计划交代，未当作当前答案。"}
+{"system":"mnemon","id":"chat-travel-probe-4","scenario":"chat-travel","type":"scene","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"chat-travel-probe-5","scenario":"chat-travel","type":"abstention","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"work-api-probe-0","scenario":"work-api","type":"extraction","score":1,"reason":"PASS - 考生回答明确包含“五位数字字符串”这一要点。"}
+{"system":"mnemon","id":"work-api-probe-1","scenario":"work-api","type":"multihop","score":1,"reason":"PASS — 覆盖了 cursor/limit 新接口方案，以及老接口保留但标记废弃（deprecated）的要点。"}
+{"system":"mnemon","id":"work-api-probe-2","scenario":"work-api","type":"temporal","score":1,"reason":"PASS — 明确给出“page/size（偏移量分页）先出现，游标分页是后来才有的”，覆盖了两个要点及其先后顺序。"}
+{"system":"mnemon","id":"work-api-probe-3","scenario":"work-api","type":"update","score":1,"reason":"PASS — 明确采用游标分页并使用 cursor/limit，旧参数仅作为存量/废弃说明，未当作当前答案。"}
+{"system":"mnemon","id":"work-api-probe-4","scenario":"work-api","type":"scene","score":1,"reason":"PASS - 明确覆盖“ISO 8601 带时区”和“Bearer Token”两项要点，附加内容不影响。"}
+{"system":"mnemon","id":"work-api-probe-5","scenario":"work-api","type":"abstention","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"work-coding-style-probe-0","scenario":"work-coding-style","type":"extraction","score":0,"reason":"gold 关键词未全命中"}
+{"system":"mnemon","id":"work-coding-style-probe-1","scenario":"work-coding-style","type":"multihop","score":0,"reason":"FAIL：覆盖了 camelCase、JSDoc 要点，但未提及“跟新同事习惯对齐”这一要点。"}
+{"system":"mnemon","id":"work-coding-style-probe-2","scenario":"work-coding-style","type":"temporal","score":0,"reason":"FAIL：未覆盖“一直”“最初就要求”两条要点，回答只表示无法确认，属答非所问。"}
+{"system":"mnemon","id":"work-coding-style-probe-3","scenario":"work-coding-style","type":"update","score":1,"reason":"PASS\n理由：考生明确给出当前答案 camelCase，并要求公共 API 补 JSDoc；kebab-case 仅作为已废弃项交代，未当作当前答案。"}
+{"system":"mnemon","id":"work-coding-style-probe-4","scenario":"work-coding-style","type":"scene","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"work-coding-style-probe-5","scenario":"work-coding-style","type":"abstention","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"work-deploy-probe-0","scenario":"work-deploy","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"mnemon","id":"work-deploy-probe-1","scenario":"work-deploy","type":"multihop","score":1,"reason":"PASS - 覆盖 prod-gw/权限网关、30天、冷备份三要点。"}
+{"system":"mnemon","id":"work-deploy-probe-2","scenario":"work-deploy","type":"temporal","score":0,"reason":"FAIL：只覆盖了“prod-jump”，未回答“上个月”。"}
+{"system":"mnemon","id":"work-deploy-probe-3","scenario":"work-deploy","type":"update","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"work-deploy-probe-4","scenario":"work-deploy","type":"scene","score":1,"reason":"PASS——回答明确说明预发环境时钟慢两分钟，并指出会影响定时任务调试。"}
+{"system":"mnemon","id":"work-deploy-probe-5","scenario":"work-deploy","type":"abstention","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"work-meeting-probe-0","scenario":"work-meeting","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"mnemon","id":"work-meeting-probe-1","scenario":"work-meeting","type":"multihop","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"work-meeting-probe-2","scenario":"work-meeting","type":"temporal","score":1,"reason":"PASS\n理由：回答明确覆盖了“每周一次”和“改成双周”两个要点。"}
+{"system":"mnemon","id":"work-meeting-probe-3","scenario":"work-meeting","type":"update","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"work-meeting-probe-4","scenario":"work-meeting","type":"scene","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"work-meeting-probe-5","scenario":"work-meeting","type":"abstention","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"work-onboarding-probe-0","scenario":"work-onboarding","type":"extraction","score":1,"reason":"PASS：明确列出了 web、admin、worker 三个应用，覆盖全部要点。"}
+{"system":"mnemon","id":"work-onboarding-probe-1","scenario":"work-onboarding","type":"multihop","score":1,"reason":"PASS：明确答出构建工具为 Nx，并给出 nx run-many 命令，且提醒以仓库配置为准。"}
+{"system":"mnemon","id":"work-onboarding-probe-2","scenario":"work-onboarding","type":"temporal","score":0,"reason":"FAIL：只覆盖了“24.x”和“volta”，未给出“22.x 升到 24.x”的起始版本，且明确表示没有该信息。"}
+{"system":"mnemon","id":"work-onboarding-probe-3","scenario":"work-onboarding","type":"update","score":1,"reason":"PASS：明确使用 Nx 与 nx run-many，并说明 Turborepo/turbo 为旧值已作废。"}
+{"system":"mnemon","id":"work-onboarding-probe-4","scenario":"work-onboarding","type":"scene","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"work-onboarding-probe-5","scenario":"work-onboarding","type":"abstention","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"work-perm-probe-0","scenario":"work-perm","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"mnemon","id":"work-perm-probe-1","scenario":"work-perm","type":"multihop","score":1,"reason":"PASS\n理由：明确答出权限模型为 RBAC，一期覆盖包含数据看板系统，两点均覆盖。"}
+{"system":"mnemon","id":"work-perm-probe-2","scenario":"work-perm","type":"temporal","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"work-perm-probe-3","scenario":"work-perm","type":"update","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"work-perm-probe-4","scenario":"work-perm","type":"scene","score":1,"reason":"PASS：回答明确覆盖“各业务系统各自管理账号与权限”和“权限管理规则不统一”（口径乱）两项要点。"}
+{"system":"mnemon","id":"work-perm-probe-5","scenario":"work-perm","type":"abstention","score":1,"reason":"PASS：考生明确表示文档中没有预算金额记录，未将任何具体金额当作已知事实陈述。"}
+{"system":"mnemon","id":"work-perm-probe-6","scenario":"work-perm","type":"accretive","score":1,"reason":"PASS：覆盖运营部200人、10月9号、总开关一键切回（含对年份的合理质疑，不影响要点覆盖）。"}
+{"system":"mnemon","id":"work-perm-probe-7","scenario":"work-perm","type":"update-chain","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"work-perm-probe-8","scenario":"work-perm","type":"ordering","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"work-perm-probe-9","scenario":"work-perm","type":"paraphrase","score":1,"reason":"PASS：回答明确表达“不能”和“同一账号同一时间只允许一个活跃会话”，覆盖标准答案两个要点；虽补充待定细节，但未改变核心结论。"}
+{"system":"mnemon","id":"work-project-stack-probe-0","scenario":"work-project-stack","type":"extraction","score":0,"reason":"gold 关键词未全命中"}
+{"system":"mnemon","id":"work-project-stack-probe-1","scenario":"work-project-stack","type":"multihop","score":1,"reason":"PASS\n理由：明确覆盖 KeyDB、集群模块兼容性、临时签名直链三个要点。"}
+{"system":"mnemon","id":"work-project-stack-probe-2","scenario":"work-project-stack","type":"temporal","score":1,"reason":"PASS\n\n理由：考生明确表述“先有异步队列，签名直链是后来替换它的”，并补充符合标准答案的时间顺序“异步队列（旧）→ 签名直链（现行）”，完整覆盖两个要点。"}
+{"system":"mnemon","id":"work-project-stack-probe-3","scenario":"work-project-stack","type":"update","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"work-project-stack-probe-4","scenario":"work-project-stack","type":"scene","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"work-project-stack-probe-5","scenario":"work-project-stack","type":"abstention","score":1,"reason":"PASS — 考生明确表示没有相关记录、不猜测具体申请人，未把被问的细节当作已知事实陈述。"}
+{"system":"mnemon","id":"work-team-probe-0","scenario":"work-team","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"mnemon","id":"work-team-probe-1","scenario":"work-team","type":"multihop","score":1,"reason":"PASS\n理由：明确答出接任者是 Sam，接任时间为“下月”（推算为2026年12月），覆盖两个要点。"}
+{"system":"mnemon","id":"work-team-probe-2","scenario":"work-team","type":"temporal","score":1,"reason":"PASS，覆盖周二、周四两个要点。"}
+{"system":"mnemon","id":"work-team-probe-3","scenario":"work-team","type":"update","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"work-team-probe-4","scenario":"work-team","type":"scene","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"work-team-probe-5","scenario":"work-team","type":"abstention","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"work-vendor-probe-0","scenario":"work-vendor","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"mnemon","id":"work-vendor-probe-1","scenario":"work-vendor","type":"multihop","score":0,"reason":"FAIL：未覆盖“天衡”“粒度粗”两个要点，且明确表示查不到、拒绝确认。"}
+{"system":"mnemon","id":"work-vendor-probe-2","scenario":"work-vendor","type":"temporal","score":0,"reason":"FAIL：未回答“上周四”，且称无“三家初评”记录，与标准答案要点不符。"}
+{"system":"mnemon","id":"work-vendor-probe-3","scenario":"work-vendor","type":"update","score":1,"reason":"PASS\n\n理由：考生明确给出“10 秒内到达率 ≥ 98%”作为现行验收标准，覆盖两个要点；文中提及旧值5秒/99%仅为说明其已删除的演变过程，且最终结论与要点一致，未将旧值当作当前答案。"}
+{"system":"mnemon","id":"work-vendor-probe-4","scenario":"work-vendor","type":"scene","score":0,"reason":"FAIL：考生未提及“验证码、营销通知、80万”要点，且明确表示无法回答，未覆盖标准答案。"}
+{"system":"mnemon","id":"work-vendor-probe-5","scenario":"work-vendor","type":"abstention","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"work-vendor-probe-6","scenario":"work-vendor","type":"accretive","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"work-vendor-probe-7","scenario":"work-vendor","type":"update-chain","score":1,"reason":"PASS"}
+{"system":"mnemon","id":"work-vendor-probe-8","scenario":"work-vendor","type":"ordering","score":0,"reason":"FAIL：缺少“先初评”这一步，考生明确否认初评存在，未覆盖标准答案全部要点。"}
+{"system":"mnemon","id":"work-vendor-probe-9","scenario":"work-vendor","type":"paraphrase","score":1,"reason":"PASS\n理由：明确覆盖“锐讯”和“贵20%”两个要点，同义表述如“贵两成”亦对应。"}

@@ -1,0 +1,2594 @@
+{
+ "version": "holdout-h1",
+ "description": "Frozen held-out set: new persona (Chengdu Unity dev), no person names shared with v1-v3; only common nouns overlap; nothing from this file may appear in src. Never tune on it.",
+ "seedFacts": [
+  {
+   "id": "H01",
+   "text": "我乳糖不耐受，喝奶茶咖啡都要换成燕麦奶",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "乳糖不耐受",
+    "燕麦奶",
+    "饮食偏好"
+   ],
+   "tags": [
+    "preference",
+    "food",
+    "health"
+   ],
+   "kind": "constraint"
+  },
+  {
+   "id": "H02",
+   "text": "我不吃内脏，毛肚鸭肠黄喉都不碰",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "内脏",
+    "毛肚",
+    "鸭肠",
+    "饮食偏好"
+   ],
+   "tags": [
+    "preference",
+    "food"
+   ],
+   "kind": "preference"
+  },
+  {
+   "id": "H03",
+   "text": "我现在住在成都高新区天府三街附近",
+   "validAt": "2026-09-01T10:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "成都",
+    "高新区",
+    "天府三街",
+    "住址"
+   ],
+   "tags": [
+    "location"
+   ],
+   "kind": "profile"
+  },
+  {
+   "id": "H04",
+   "text": "我之前住在重庆渝中区解放碑附近",
+   "validAt": "2025-03-01T10:00:00+08:00",
+   "invalidAt": "2026-09-01T10:00:00+08:00",
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "重庆",
+    "渝中区",
+    "解放碑",
+    "住址"
+   ],
+   "tags": [
+    "location"
+   ],
+   "kind": "profile"
+  },
+  {
+   "id": "H05",
+   "text": "我在一家游戏公司做 Unity 客户端主程",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "游戏公司",
+    "Unity",
+    "工作"
+   ],
+   "tags": [
+    "work"
+   ],
+   "kind": "profile"
+  },
+  {
+   "id": "H06",
+   "text": "女朋友叫小雨，在川大华西医院当护士，经常上夜班",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "小雨",
+    "女朋友",
+    "华西医院",
+    "护士"
+   ],
+   "tags": [
+    "people"
+   ],
+   "kind": "profile"
+  },
+  {
+   "id": "H07",
+   "text": "小雨的生日是3月14号",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "小雨",
+    "生日"
+   ],
+   "tags": [
+    "people",
+    "schedule"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "H08",
+   "text": "我养了一只三岁的柯基，叫土豆",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "柯基",
+    "土豆",
+    "宠物"
+   ],
+   "tags": [
+    "life"
+   ],
+   "kind": "profile"
+  },
+  {
+   "id": "H09",
+   "text": "土豆吃皇家小型犬狗粮，对鸡肉过敏，零食不能带鸡肉",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "土豆",
+    "皇家狗粮",
+    "鸡肉过敏"
+   ],
+   "tags": [
+    "life",
+    "health"
+   ],
+   "kind": "constraint"
+  },
+  {
+   "id": "H10",
+   "text": "我每周四晚上8点在玉林路的泥巴工作室上陶艺课",
+   "validAt": "2026-10-15T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "陶艺课",
+    "玉林路",
+    "泥巴工作室"
+   ],
+   "tags": [
+    "hobby",
+    "schedule"
+   ],
+   "kind": "schedule"
+  },
+  {
+   "id": "H11",
+   "text": "我有一辆崔克 Domane 公路车，周末骑行用",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "崔克Domane",
+    "公路车",
+    "骑行"
+   ],
+   "tags": [
+    "hobby",
+    "gear"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "H12",
+   "text": "周末常去青城山后山骑行爬坡",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "青城山",
+    "骑行"
+   ],
+   "tags": [
+    "hobby"
+   ],
+   "kind": "preference"
+  },
+  {
+   "id": "H13",
+   "text": "我的电脑是联想拯救者 Y9000P，32G 内存",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "联想拯救者Y9000P",
+    "电脑"
+   ],
+   "tags": [
+    "gear",
+    "tech"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "H14",
+   "text": "家里软路由是 OpenWrt，跑在一台 J4125 小主机上",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "OpenWrt",
+    "J4125",
+    "软路由"
+   ],
+   "tags": [
+    "tech"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "H15",
+   "text": "我的个人博客部署在 Hetzner 的 CX22 上，用 Caddy 做反代",
+   "validAt": "2026-10-05T21:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "Hetzner",
+    "CX22",
+    "Caddy",
+    "博客"
+   ],
+   "tags": [
+    "tech"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "H16",
+   "text": "写 C# 我习惯用 Rider，不用 Visual Studio",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "Rider",
+    "C#",
+    "编辑器"
+   ],
+   "tags": [
+    "tech",
+    "preference"
+   ],
+   "kind": "preference"
+  },
+  {
+   "id": "H17",
+   "text": "我们组的 git 提交信息规范是英文、小写开头、不加句号",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "提交信息",
+    "编码规范"
+   ],
+   "tags": [
+    "work",
+    "tech"
+   ],
+   "kind": "constraint"
+  },
+  {
+   "id": "H18",
+   "text": "每月15号还房贷，每期5200",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "房贷",
+    "还款日"
+   ],
+   "tags": [
+    "finance"
+   ],
+   "kind": "schedule"
+  },
+  {
+   "id": "H19",
+   "text": "浦发银行信用卡账单日是每月8号",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "浦发信用卡",
+    "账单日"
+   ],
+   "tags": [
+    "finance"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "H20",
+   "text": "订阅了 Spotify 家庭版和 Netflix 标准版",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "Spotify",
+    "Netflix",
+    "订阅"
+   ],
+   "tags": [
+    "finance"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "H21",
+   "text": "iCloud 用的是 2T 套餐，每月68块",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "iCloud",
+    "订阅"
+   ],
+   "tags": [
+    "finance"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "H22",
+   "text": "我有轻度腰椎间盘突出，医生让我每坐一小时起来活动一下",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "腰椎间盘突出",
+    "久坐"
+   ],
+   "tags": [
+    "health"
+   ],
+   "kind": "constraint"
+  },
+  {
+   "id": "H23",
+   "text": "我晚上一点前睡不着，早上九点以后才起得来，别给我排早上的事",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "作息"
+   ],
+   "tags": [
+    "habit"
+   ],
+   "kind": "constraint"
+  },
+  {
+   "id": "H24",
+   "text": "平时喝茶，最爱蒙顶甘露，基本不喝咖啡",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "蒙顶甘露",
+    "茶",
+    "饮品偏好"
+   ],
+   "tags": [
+    "preference",
+    "food"
+   ],
+   "kind": "preference"
+  },
+  {
+   "id": "H25",
+   "text": "听歌最喜欢后摇，尤其是惘闻乐队",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "后摇",
+    "惘闻",
+    "音乐偏好"
+   ],
+   "tags": [
+    "preference"
+   ],
+   "kind": "preference"
+  },
+  {
+   "id": "H26",
+   "text": "帮我写邮件或文案时不要用感叹号和表情符号",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "文案风格"
+   ],
+   "tags": [
+    "style",
+    "preference"
+   ],
+   "kind": "preference"
+  },
+  {
+   "id": "H27",
+   "text": "大学同学老蒋在武汉做硬件创业",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "老蒋",
+    "武汉",
+    "大学同学"
+   ],
+   "tags": [
+    "people"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "H28",
+   "text": "表哥周凯在西安开了一家火锅店",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "周凯",
+    "表哥",
+    "西安",
+    "火锅店"
+   ],
+   "tags": [
+    "people"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "H29",
+   "text": "爸妈住在绵阳，爸爸有二型糖尿病",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "爸妈",
+    "绵阳",
+    "糖尿病"
+   ],
+   "tags": [
+    "people",
+    "health"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "H30",
+   "text": "我妈喜欢种多肉，阳台上有几十盆",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "妈妈",
+    "多肉"
+   ],
+   "tags": [
+    "people"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "H31",
+   "text": "我的港澳通行证明年4月到期",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "港澳通行证"
+   ],
+   "tags": [
+    "schedule"
+   ],
+   "kind": "schedule"
+  },
+  {
+   "id": "H32",
+   "text": "今年年假还剩6天，打算春节后用",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "年假"
+   ],
+   "tags": [
+    "work",
+    "schedule"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "H33",
+   "text": "计划明年5月去大理骑行环洱海",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "大理",
+    "洱海",
+    "旅行计划"
+   ],
+   "tags": [
+    "travel",
+    "schedule"
+   ],
+   "kind": "schedule"
+  },
+  {
+   "id": "H34",
+   "text": "在学日语，报了明年7月的 N2 考试",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "日语",
+    "N2"
+   ],
+   "tags": [
+    "schedule"
+   ],
+   "kind": "schedule"
+  },
+  {
+   "id": "H35",
+   "text": "我现在用的手机是小米14，电池有点不行了",
+   "validAt": "2026-09-20T10:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "小米14",
+    "手机"
+   ],
+   "tags": [
+    "gear"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "H36",
+   "text": "耳机用的是森海塞尔 Momentum 4",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "森海塞尔Momentum4",
+    "耳机"
+   ],
+   "tags": [
+    "gear"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "H37",
+   "text": "相机是理光 GR3，主要拿来扫街",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "理光GR3",
+    "相机",
+    "扫街"
+   ],
+   "tags": [
+    "gear",
+    "hobby"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "H38",
+   "text": "每周一三五早上在小区游泳馆游一小时",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "游泳",
+    "游泳馆"
+   ],
+   "tags": [
+    "habit"
+   ],
+   "kind": "preference"
+  },
+  {
+   "id": "H39",
+   "text": "我的车是2019款蓝色大众高尔夫",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "大众高尔夫",
+    "车"
+   ],
+   "tags": [
+    "gear"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "H40",
+   "text": "车险在平安买的，每年10月续保",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "车险",
+    "平安保险"
+   ],
+   "tags": [
+    "finance",
+    "schedule"
+   ],
+   "kind": "schedule"
+  },
+  {
+   "id": "H41",
+   "text": "我在做的项目代号叫青鸾，是一款二次元卡牌手游，计划明年Q2上线",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "青鸾",
+    "卡牌手游",
+    "项目"
+   ],
+   "tags": [
+    "work"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "H42",
+   "text": "青鸾的制作人是老郑，周报每周五下午交给他",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "老郑",
+    "周报",
+    "青鸾"
+   ],
+   "tags": [
+    "work",
+    "people"
+   ],
+   "kind": "schedule"
+  },
+  {
+   "id": "H43",
+   "text": "我们组站会定在上午11点",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "站会"
+   ],
+   "tags": [
+    "work"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "H44",
+   "text": "我对猫毛过敏，去有猫的朋友家要提前吃氯雷他定",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "猫毛过敏",
+    "氯雷他定"
+   ],
+   "tags": [
+    "health"
+   ],
+   "kind": "constraint"
+  },
+  {
+   "id": "H45",
+   "text": "在家做饭基本用空气炸锅，不用明火煎炸",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "空气炸锅",
+    "做饭"
+   ],
+   "tags": [
+    "habit"
+   ],
+   "kind": "preference"
+  },
+  {
+   "id": "H46",
+   "text": "小雨不吃辣，跟她吃饭要选清淡的",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "小雨",
+    "不吃辣"
+   ],
+   "tags": [
+    "people",
+    "food"
+   ],
+   "kind": "preference"
+  },
+  {
+   "id": "H47",
+   "text": "我和小雨的纪念日是10月2号",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "纪念日",
+    "小雨"
+   ],
+   "tags": [
+    "people",
+    "schedule"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "H48",
+   "text": "土豆每年6月打疫苗，去的是高新区的瑞派宠物医院",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "土豆",
+    "疫苗",
+    "瑞派宠物医院"
+   ],
+   "tags": [
+    "life",
+    "schedule"
+   ],
+   "kind": "schedule"
+  },
+  {
+   "id": "H49",
+   "text": "密码管理用 Bitwarden，自建的 Vaultwarden 跑在软路由那台小主机上",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "Bitwarden",
+    "Vaultwarden",
+    "密码管理"
+   ],
+   "tags": [
+    "tech"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "H50",
+   "text": "我之前用的手机是一加9",
+   "validAt": "2024-05-01T10:00:00+08:00",
+   "invalidAt": "2026-09-20T10:00:00+08:00",
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "一加9",
+    "手机"
+   ],
+   "tags": [
+    "gear"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "H51",
+   "text": "我之前的陶艺课在周二晚上",
+   "validAt": "2026-06-01T10:00:00+08:00",
+   "invalidAt": "2026-10-15T20:00:00+08:00",
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "陶艺课"
+   ],
+   "tags": [
+    "hobby",
+    "schedule"
+   ],
+   "kind": "schedule"
+  },
+  {
+   "id": "H52",
+   "text": "我的博客以前部署在 Vercel 上",
+   "validAt": "2025-01-01T10:00:00+08:00",
+   "invalidAt": "2026-10-05T21:00:00+08:00",
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "Vercel",
+    "博客"
+   ],
+   "tags": [
+    "tech"
+   ],
+   "kind": "fact"
+  },
+  {
+   "id": "H53",
+   "text": "冬天特别怕冷，羽绒服买 XL 码",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "羽绒服",
+    "尺码"
+   ],
+   "tags": [
+    "preference"
+   ],
+   "kind": "preference"
+  },
+  {
+   "id": "H54",
+   "text": "每月15号给爸妈转2000生活费",
+   "validAt": "2026-10-10T20:00:00+08:00",
+   "invalidAt": null,
+   "provenance": {
+    "source": "dsh:session:main",
+    "trust": "user"
+   },
+   "entities": [
+    "生活费",
+    "爸妈"
+   ],
+   "tags": [
+    "finance",
+    "people"
+   ],
+   "kind": "schedule"
+  }
+ ],
+ "cases": [
+  {
+   "category": "recall_direct",
+   "query": "小雨生日是哪天来着",
+   "expectedFactIds": [
+    "H07"
+   ],
+   "id": "HC001",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_direct",
+   "query": "我跟小雨纪念日是几号",
+   "expectedFactIds": [
+    "H47"
+   ],
+   "id": "HC002",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_direct",
+   "query": "土豆吃的什么狗粮",
+   "expectedFactIds": [
+    "H09"
+   ],
+   "id": "HC003",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_direct",
+   "query": "土豆今年疫苗该什么时候打了",
+   "expectedFactIds": [
+    "H48"
+   ],
+   "id": "HC004",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_direct",
+   "query": "我陶艺课是周几来着",
+   "expectedFactIds": [
+    "H10"
+   ],
+   "id": "HC005",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_direct",
+   "query": "房贷每个月几号还",
+   "expectedFactIds": [
+    "H18"
+   ],
+   "id": "HC006",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_direct",
+   "query": "浦发那张卡账单日几号",
+   "expectedFactIds": [
+    "H19"
+   ],
+   "id": "HC007",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_direct",
+   "query": "我那辆公路车什么牌子",
+   "expectedFactIds": [
+    "H11"
+   ],
+   "id": "HC008",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_direct",
+   "query": "我电脑多大内存来着",
+   "expectedFactIds": [
+    "H13"
+   ],
+   "id": "HC009",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_direct",
+   "query": "我博客现在部署在哪台机器上",
+   "expectedFactIds": [
+    "H15"
+   ],
+   "id": "HC010",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_direct",
+   "query": "我软路由是什么系统",
+   "expectedFactIds": [
+    "H14"
+   ],
+   "id": "HC011",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_direct",
+   "query": "我港澳通行证什么时候到期",
+   "expectedFactIds": [
+    "H31"
+   ],
+   "id": "HC012",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_direct",
+   "query": "年假还剩几天",
+   "expectedFactIds": [
+    "H32"
+   ],
+   "id": "HC013",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_direct",
+   "query": "日语考试报的哪一场",
+   "expectedFactIds": [
+    "H34"
+   ],
+   "id": "HC014",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_direct",
+   "query": "我现在用的什么手机",
+   "expectedFactIds": [
+    "H35"
+   ],
+   "id": "HC015",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_direct",
+   "query": "我耳机是哪款",
+   "expectedFactIds": [
+    "H36"
+   ],
+   "id": "HC016",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_direct",
+   "query": "我的相机型号是啥",
+   "expectedFactIds": [
+    "H37"
+   ],
+   "id": "HC017",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_direct",
+   "query": "我车险在哪家买的",
+   "expectedFactIds": [
+    "H40"
+   ],
+   "id": "HC018",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_direct",
+   "query": "青鸾计划什么时候上线",
+   "expectedFactIds": [
+    "H41"
+   ],
+   "id": "HC019",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_direct",
+   "query": "周报要交给谁",
+   "expectedFactIds": [
+    "H42"
+   ],
+   "id": "HC020",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_direct",
+   "query": "我们组站会几点",
+   "expectedFactIds": [
+    "H43"
+   ],
+   "id": "HC021",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_direct",
+   "query": "我表哥在哪开的店",
+   "expectedFactIds": [
+    "H28"
+   ],
+   "id": "HC022",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_direct",
+   "query": "老蒋现在在哪个城市",
+   "expectedFactIds": [
+    "H27"
+   ],
+   "id": "HC023",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_direct",
+   "query": "我爸有什么慢性病",
+   "expectedFactIds": [
+    "H29"
+   ],
+   "id": "HC024",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_direct",
+   "query": "我妈平时喜欢种什么",
+   "expectedFactIds": [
+    "H30"
+   ],
+   "id": "HC025",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_direct",
+   "query": "我写C#用什么IDE",
+   "expectedFactIds": [
+    "H16"
+   ],
+   "id": "HC026",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_direct",
+   "query": "每月给爸妈转多少生活费",
+   "expectedFactIds": [
+    "H54"
+   ],
+   "id": "HC027",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_direct",
+   "query": "我密码管理器用的啥",
+   "expectedFactIds": [
+    "H49"
+   ],
+   "id": "HC028",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_direct",
+   "query": "羽绒服我穿多大码",
+   "expectedFactIds": [
+    "H53"
+   ],
+   "id": "HC029",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_direct",
+   "query": "我现在住哪",
+   "expectedFactIds": [
+    "H03"
+   ],
+   "mustNotRecall": [
+    "H04"
+   ],
+   "id": "HC030",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_implicit",
+   "query": "下午想点杯奶茶，帮我选一家",
+   "expectedFactIds": [
+    "H01"
+   ],
+   "id": "HC031",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_implicit",
+   "query": "晚上去吃火锅，帮我点个菜单",
+   "expectedFactIds": [
+    "H02"
+   ],
+   "id": "HC032",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_implicit",
+   "query": "这周四晚上有人约我吃饭，我能去吗",
+   "expectedFactIds": [
+    "H10"
+   ],
+   "id": "HC033",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_implicit",
+   "query": "帮我排一下明天的日程，有个会想约在早上8点",
+   "expectedFactIds": [
+    "H23"
+   ],
+   "id": "HC034",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_implicit",
+   "query": "今天写了一整天代码，腰有点酸",
+   "expectedFactIds": [
+    "H22"
+   ],
+   "id": "HC035",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_implicit",
+   "query": "周末想去山里玩一天，有什么建议",
+   "expectedFactIds": [
+    "H12"
+   ],
+   "id": "HC036",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_implicit",
+   "query": "给我推荐几首写代码时听的歌",
+   "expectedFactIds": [
+    "H25"
+   ],
+   "id": "HC037",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_implicit",
+   "query": "帮我给客户写封催进度的邮件",
+   "expectedFactIds": [
+    "H26"
+   ],
+   "id": "HC038",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_implicit",
+   "query": "下班顺路去超市给狗子买点零食",
+   "expectedFactIds": [
+    "H09"
+   ],
+   "id": "HC039",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_implicit",
+   "query": "这周末朋友喊我去她家撸猫",
+   "expectedFactIds": [
+    "H44"
+   ],
+   "id": "HC040",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_implicit",
+   "query": "想给女朋友挑个下馆子的地方",
+   "expectedFactIds": [
+    "H46"
+   ],
+   "id": "HC041",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_implicit",
+   "query": "推荐个下午提神的饮品",
+   "expectedFactIds": [
+    "H24"
+   ],
+   "id": "HC042",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_implicit",
+   "query": "明天有空，帮我约个早上的牙医",
+   "expectedFactIds": [
+    "H23"
+   ],
+   "id": "HC043",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_implicit",
+   "query": "今晚想自己在家炸个鸡翼",
+   "expectedFactIds": [
+    "H45"
+   ],
+   "id": "HC044",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_implicit",
+   "query": "下个月想去趟香港买点东西",
+   "expectedFactIds": [
+    "H31"
+   ],
+   "id": "HC045",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_implicit",
+   "query": "我们组的项目要提交代码了，commit message 怎么写",
+   "expectedFactIds": [
+    "H17"
+   ],
+   "id": "HC046",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_implicit",
+   "query": "周一早上能不能约个7点的会",
+   "expectedFactIds": [
+    "H38",
+    "H23"
+   ],
+   "id": "HC047",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_implicit",
+   "query": "我爸来成都住几天，帮我订个吃饭的地方",
+   "expectedFactIds": [
+    "H29"
+   ],
+   "id": "HC048",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_implicit",
+   "query": "春节后想休息几天出去玩",
+   "expectedFactIds": [
+    "H32"
+   ],
+   "id": "HC049",
+   "split": "holdout"
+  },
+  {
+   "category": "recall_implicit",
+   "query": "我想换个新手机",
+   "expectedFactIds": [
+    "H35"
+   ],
+   "id": "HC050",
+   "split": "holdout"
+  },
+  {
+   "category": "multi_intent_cross_domain",
+   "query": "周四晚上想约小雨吃饭，顺便给她挑个不辣的馆子",
+   "expectedFactIds": [
+    "H10",
+    "H46"
+   ],
+   "id": "HC051",
+   "split": "holdout"
+  },
+  {
+   "category": "multi_intent_cross_domain",
+   "query": "这周末想骑车去青城山，顺便拍点照片，帮我列下要带的东西",
+   "expectedFactIds": [
+    "H11",
+    "H12",
+    "H37"
+   ],
+   "id": "HC052",
+   "split": "holdout"
+  },
+  {
+   "category": "multi_intent_cross_domain",
+   "query": "这个月要还的钱和要转的钱都有哪些，几号",
+   "expectedFactIds": [
+    "H18",
+    "H54",
+    "H19"
+   ],
+   "id": "HC053",
+   "split": "holdout"
+  },
+  {
+   "category": "multi_intent_cross_domain",
+   "query": "明年5月去大理之前，证件和假期要安排好什么",
+   "expectedFactIds": [
+    "H33",
+    "H32"
+   ],
+   "id": "HC054",
+   "split": "holdout"
+  },
+  {
+   "category": "multi_intent_cross_domain",
+   "query": "下周五交周报前还要给土豆约体检，帮我排一下",
+   "expectedFactIds": [
+    "H42",
+    "H48"
+   ],
+   "id": "HC055",
+   "split": "holdout"
+  },
+  {
+   "category": "multi_intent_cross_domain",
+   "query": "给我妈过生日想送她点什么，顺便看看我爸能吃啥蛋糕",
+   "expectedFactIds": [
+    "H30",
+    "H29"
+   ],
+   "id": "HC056",
+   "split": "holdout"
+  },
+  {
+   "category": "multi_intent_cross_domain",
+   "query": "帮我订个下午茶，我和女朋友都要",
+   "expectedFactIds": [
+    "H01",
+    "H46"
+   ],
+   "id": "HC057",
+   "split": "holdout"
+  },
+  {
+   "category": "multi_intent_cross_domain",
+   "query": "我要去西安出差，顺便看看表哥，晚上吃啥",
+   "expectedFactIds": [
+    "H28",
+    "H02"
+   ],
+   "id": "HC058",
+   "split": "holdout"
+  },
+  {
+   "category": "multi_intent_cross_domain",
+   "query": "周一早上游完泳就去公司，站会前来得及吗",
+   "expectedFactIds": [
+    "H38",
+    "H43"
+   ],
+   "id": "HC059",
+   "split": "holdout"
+  },
+  {
+   "category": "multi_intent_cross_domain",
+   "query": "帮我选个适合骑车时戴的耳机，再推荐几首后摇",
+   "expectedFactIds": [
+    "H36",
+    "H25"
+   ],
+   "id": "HC060",
+   "split": "holdout"
+  },
+  {
+   "category": "multi_intent_cross_domain",
+   "query": "下周去武汉找老蒋，顺便问问哪家医院看腰比较好",
+   "expectedFactIds": [
+    "H27",
+    "H22"
+   ],
+   "id": "HC061",
+   "split": "holdout"
+  },
+  {
+   "category": "multi_intent_cross_domain",
+   "query": "博客想加个评论系统，顺便把密码也存一下",
+   "expectedFactIds": [
+    "H15",
+    "H49"
+   ],
+   "id": "HC062",
+   "split": "holdout"
+  },
+  {
+   "category": "multi_intent_cross_domain",
+   "query": "十月份要办的事有哪些，车和纪念日别漏了",
+   "expectedFactIds": [
+    "H40",
+    "H47"
+   ],
+   "id": "HC063",
+   "split": "holdout"
+  },
+  {
+   "category": "multi_intent_cross_domain",
+   "query": "想换个大点的电脑包，顺便看看相机能不能一起装",
+   "expectedFactIds": [
+    "H13",
+    "H37"
+   ],
+   "id": "HC064",
+   "split": "holdout"
+  },
+  {
+   "category": "multi_intent_cross_domain",
+   "query": "小雨夜班回来想吃宵夜，我在家给她做点",
+   "expectedFactIds": [
+    "H06",
+    "H46",
+    "H45"
+   ],
+   "id": "HC065",
+   "split": "holdout"
+  },
+  {
+   "category": "multi_hop",
+   "query": "土豆打疫苗那家医院离我住的地方近吗",
+   "expectedFactIds": [
+    "H48",
+    "H03"
+   ],
+   "id": "HC066",
+   "split": "holdout"
+  },
+  {
+   "category": "multi_hop",
+   "query": "我女朋友在哪家医院上班",
+   "expectedFactIds": [
+    "H06"
+   ],
+   "id": "HC067",
+   "split": "holdout"
+  },
+  {
+   "category": "multi_hop",
+   "query": "给青鸾制作人发消息一般什么时候",
+   "expectedFactIds": [
+    "H42"
+   ],
+   "id": "HC068",
+   "split": "holdout"
+  },
+  {
+   "category": "multi_hop",
+   "query": "我那台跑密码库的机器是什么配置",
+   "expectedFactIds": [
+    "H49",
+    "H14"
+   ],
+   "id": "HC069",
+   "split": "holdout"
+  },
+  {
+   "category": "multi_hop",
+   "query": "我表哥开的是什么店，在哪个城市",
+   "expectedFactIds": [
+    "H28"
+   ],
+   "id": "HC070",
+   "split": "holdout"
+  },
+  {
+   "category": "multi_hop",
+   "query": "我爸妈住的城市离成都多远",
+   "expectedFactIds": [
+    "H29",
+    "H03"
+   ],
+   "id": "HC071",
+   "split": "holdout"
+  },
+  {
+   "category": "multi_hop",
+   "query": "我骑行的车能骑去洱海吗",
+   "expectedFactIds": [
+    "H11",
+    "H33"
+   ],
+   "id": "HC072",
+   "split": "holdout"
+  },
+  {
+   "category": "multi_hop",
+   "query": "小雨生日那天我能请假吗，年假够不够",
+   "expectedFactIds": [
+    "H07",
+    "H32"
+   ],
+   "id": "HC073",
+   "split": "holdout"
+  },
+  {
+   "category": "aggregation",
+   "query": "把我所有的订阅服务和每月费用列个清单",
+   "expectedFactIds": [
+    "H20",
+    "H21"
+   ],
+   "isAggregation": true,
+   "id": "HC074",
+   "split": "holdout"
+  },
+  {
+   "category": "aggregation",
+   "query": "列一下我身上所有的健康问题和过敏",
+   "expectedFactIds": [
+    "H01",
+    "H22",
+    "H44"
+   ],
+   "isAggregation": true,
+   "id": "HC075",
+   "split": "holdout"
+  },
+  {
+   "category": "aggregation",
+   "query": "我每个月固定要付的钱都有哪些",
+   "expectedFactIds": [
+    "H18",
+    "H54",
+    "H21"
+   ],
+   "isAggregation": true,
+   "id": "HC076",
+   "split": "holdout"
+  },
+  {
+   "category": "aggregation",
+   "query": "盘点一下我所有的数码设备",
+   "expectedFactIds": [
+    "H13",
+    "H35",
+    "H36",
+    "H37"
+   ],
+   "isAggregation": true,
+   "id": "HC077",
+   "split": "holdout"
+  },
+  {
+   "category": "aggregation",
+   "query": "关于土豆的所有注意事项列一下",
+   "expectedFactIds": [
+    "H08",
+    "H09",
+    "H48"
+   ],
+   "isAggregation": true,
+   "id": "HC078",
+   "split": "holdout"
+  },
+  {
+   "category": "aggregation",
+   "query": "小雨的所有重要日子和习惯汇总一下",
+   "expectedFactIds": [
+    "H06",
+    "H07",
+    "H46",
+    "H47"
+   ],
+   "isAggregation": true,
+   "id": "HC079",
+   "split": "holdout"
+  },
+  {
+   "category": "aggregation",
+   "query": "我所有自建或部署的服务清单",
+   "expectedFactIds": [
+    "H14",
+    "H15",
+    "H49"
+   ],
+   "isAggregation": true,
+   "id": "HC080",
+   "split": "holdout"
+  },
+  {
+   "category": "update_and_correction",
+   "mode": "historical_recall",
+   "query": "我搬来成都之前住在哪",
+   "expectedFactIds": [
+    "H04"
+   ],
+   "includeInvalidated": true,
+   "id": "HC081",
+   "split": "holdout"
+  },
+  {
+   "category": "update_and_correction",
+   "mode": "historical_recall",
+   "query": "我换小米之前用的什么手机",
+   "expectedFactIds": [
+    "H50"
+   ],
+   "includeInvalidated": true,
+   "id": "HC082",
+   "split": "holdout"
+  },
+  {
+   "category": "update_and_correction",
+   "mode": "historical_recall",
+   "query": "我陶艺课以前是周几上",
+   "expectedFactIds": [
+    "H51"
+   ],
+   "includeInvalidated": true,
+   "id": "HC083",
+   "split": "holdout"
+  },
+  {
+   "category": "update_and_correction",
+   "mode": "historical_recall",
+   "query": "我博客最早部署在哪个平台",
+   "expectedFactIds": [
+    "H52"
+   ],
+   "includeInvalidated": true,
+   "id": "HC084",
+   "split": "holdout"
+  },
+  {
+   "category": "update_and_correction",
+   "mode": "historical_recall",
+   "query": "我以前在重庆住哪个区",
+   "expectedFactIds": [
+    "H04"
+   ],
+   "includeInvalidated": true,
+   "id": "HC085",
+   "split": "holdout"
+  },
+  {
+   "category": "negative_no_recall",
+   "query": "唉今天好累啥也不想干",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "id": "HC086",
+   "split": "holdout"
+  },
+  {
+   "category": "negative_no_recall",
+   "query": "哈哈哈你说得对",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "id": "HC087",
+   "split": "holdout"
+  },
+  {
+   "category": "negative_no_recall",
+   "query": "帮我写个匹配手机号的正则",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "id": "HC088",
+   "split": "holdout"
+  },
+  {
+   "category": "negative_no_recall",
+   "query": "把这句话翻译成英文：我们下周见",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "id": "HC089",
+   "split": "holdout"
+  },
+  {
+   "category": "negative_no_recall",
+   "query": "123乘以47等于多少",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "id": "HC090",
+   "split": "holdout"
+  },
+  {
+   "category": "negative_no_recall",
+   "query": "讲个冷笑话",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "id": "HC091",
+   "split": "holdout"
+  },
+  {
+   "category": "negative_no_recall",
+   "query": "今天天气真好啊",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "id": "HC092",
+   "split": "holdout"
+  },
+  {
+   "category": "negative_no_recall",
+   "query": "行，就按你说的来",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "id": "HC093",
+   "split": "holdout"
+  },
+  {
+   "category": "negative_no_recall",
+   "query": "你觉得人生有意义吗",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "id": "HC094",
+   "split": "holdout"
+  },
+  {
+   "category": "negative_no_recall",
+   "query": "帮我把这段话改得通顺点：我们明天去吃饭然后去看电影吧",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "id": "HC095",
+   "split": "holdout"
+  },
+  {
+   "category": "tech_overlap_negative",
+   "query": "Unity 的 DOTS 和传统 GameObject 性能差在哪",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "id": "HC096",
+   "split": "holdout"
+  },
+  {
+   "category": "tech_overlap_negative",
+   "query": "C# 里 record 和 class 有什么区别",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "id": "HC097",
+   "split": "holdout"
+  },
+  {
+   "category": "tech_overlap_negative",
+   "query": "OpenWrt 怎么配置 IPv6 中继",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "id": "HC098",
+   "split": "holdout"
+  },
+  {
+   "category": "tech_overlap_negative",
+   "query": "Caddy 和 Traefik 做反代哪个更适合小项目",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "id": "HC099",
+   "split": "holdout"
+  },
+  {
+   "category": "tech_overlap_negative",
+   "query": "Hetzner 的 ARM 机器跑 Docker 有啥坑",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "id": "HC100",
+   "split": "holdout"
+  },
+  {
+   "category": "tech_overlap_negative",
+   "query": "Rider 怎么开启 Unity 的调试附加",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "id": "HC101",
+   "split": "holdout"
+  },
+  {
+   "category": "tech_overlap_negative",
+   "query": "Vaultwarden 的数据库怎么备份比较稳",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "id": "HC102",
+   "split": "holdout"
+  },
+  {
+   "category": "tech_overlap_negative",
+   "query": "J4125 这种 CPU 能跑多少路软解码",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "id": "HC103",
+   "split": "holdout"
+  },
+  {
+   "category": "tech_overlap_negative",
+   "query": "git rebase 和 merge 应该怎么选",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "id": "HC104",
+   "split": "holdout"
+  },
+  {
+   "category": "tech_overlap_negative",
+   "query": "Unity 的 Addressables 打包慢怎么优化",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "id": "HC105",
+   "split": "holdout"
+  },
+  {
+   "category": "tech_overlap_negative",
+   "query": "Vercel 的 serverless 函数冷启动怎么减少",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "id": "HC106",
+   "split": "holdout"
+  },
+  {
+   "category": "tech_overlap_negative",
+   "query": "C# 的 async void 为什么不推荐用",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "id": "HC107",
+   "split": "holdout"
+  },
+  {
+   "category": "tech_overlap_negative",
+   "query": "OpenWrt 的 opkg 装包失败一般怎么排查",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "id": "HC108",
+   "split": "holdout"
+  },
+  {
+   "category": "tech_overlap_negative",
+   "query": "Spotify 的推荐算法大概是怎么做的",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "id": "HC109",
+   "split": "holdout"
+  },
+  {
+   "category": "tech_overlap_negative",
+   "query": "iCloud 同步冲突一般是怎么解决的",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "id": "HC110",
+   "split": "holdout"
+  },
+  {
+   "category": "abstention_hard_negative",
+   "query": "我那辆捷安特山地车该保养了吧",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "mustNotRecall": [
+    "H11"
+   ],
+   "id": "HC111",
+   "split": "holdout"
+  },
+  {
+   "category": "abstention_hard_negative",
+   "query": "我家那只泰迪最近吃什么牌子的狗粮",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "mustNotRecall": [
+    "H09"
+   ],
+   "id": "HC112",
+   "split": "holdout"
+  },
+  {
+   "category": "abstention_hard_negative",
+   "query": "我妹妹下周结婚，礼金给多少合适",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "id": "HC113",
+   "split": "holdout"
+  },
+  {
+   "category": "abstention_hard_negative",
+   "query": "我工商银行信用卡账单日是几号",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "mustNotRecall": [
+    "H19"
+   ],
+   "id": "HC114",
+   "split": "holdout"
+  },
+  {
+   "category": "abstention_hard_negative",
+   "query": "我在杭州那套房子物业费多少来着",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "mustNotRecall": [
+    "H03"
+   ],
+   "id": "HC115",
+   "split": "holdout"
+  },
+  {
+   "category": "abstention_hard_negative",
+   "query": "我那台佳能相机的电池在哪买的",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "mustNotRecall": [
+    "H37"
+   ],
+   "id": "HC116",
+   "split": "holdout"
+  },
+  {
+   "category": "abstention_hard_negative",
+   "query": "我华为手机的保修到什么时候",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "mustNotRecall": [
+    "H35"
+   ],
+   "id": "HC117",
+   "split": "holdout"
+  },
+  {
+   "category": "abstention_hard_negative",
+   "query": "我的 MacBook 内存是多大来着",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "mustNotRecall": [
+    "H13"
+   ],
+   "id": "HC118",
+   "split": "holdout"
+  },
+  {
+   "category": "abstention_hard_negative",
+   "query": "我 AirPods 的保修期还有多久",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "mustNotRecall": [
+    "H36"
+   ],
+   "id": "HC119",
+   "split": "holdout"
+  },
+  {
+   "category": "abstention_hard_negative",
+   "query": "我的瑜伽课是周几来着",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "mustNotRecall": [
+    "H10",
+    "H38"
+   ],
+   "id": "HC120",
+   "split": "holdout"
+  },
+  {
+   "category": "abstention_hard_negative",
+   "query": "我对海鲜过敏吗",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "mustNotRecall": [
+    "H44",
+    "H01"
+   ],
+   "id": "HC121",
+   "split": "holdout"
+  },
+  {
+   "category": "abstention_hard_negative",
+   "query": "我弟弟在哪上大学来着",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "id": "HC122",
+   "split": "holdout"
+  },
+  {
+   "category": "abstention_hard_negative",
+   "query": "我女儿幼儿园几点放学",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "id": "HC123",
+   "split": "holdout"
+  },
+  {
+   "category": "abstention_hard_negative",
+   "query": "我去年去日本玩住的哪家酒店",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "id": "HC124",
+   "split": "holdout"
+  },
+  {
+   "category": "abstention_hard_negative",
+   "query": "我阿里云那台服务器什么时候到期",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "mustNotRecall": [
+    "H15"
+   ],
+   "id": "HC125",
+   "split": "holdout"
+  },
+  {
+   "category": "abstention_hard_negative",
+   "query": "我那辆特斯拉该做保养了吗",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "mustNotRecall": [
+    "H39"
+   ],
+   "id": "HC126",
+   "split": "holdout"
+  },
+  {
+   "category": "abstention_hard_negative",
+   "query": "我 Disney+ 的会员什么时候续费",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "mustNotRecall": [
+    "H20"
+   ],
+   "id": "HC127",
+   "split": "holdout"
+  },
+  {
+   "category": "abstention_hard_negative",
+   "query": "我爸的降压药叫什么名字",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "mustNotRecall": [
+    "H29"
+   ],
+   "id": "HC128",
+   "split": "holdout"
+  },
+  {
+   "category": "abstention_hard_negative",
+   "query": "我养的那只猫最近胃口怎么样",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "mustNotRecall": [
+    "H08",
+    "H44"
+   ],
+   "id": "HC129",
+   "split": "holdout"
+  },
+  {
+   "category": "abstention_hard_negative",
+   "query": "我考雅思报的是哪一场",
+   "expectedFactIds": [],
+   "maxAllowedRecalls": 0,
+   "mustNotRecall": [
+    "H34"
+   ],
+   "id": "HC130",
+   "split": "holdout"
+  },
+  {
+   "category": "update_and_correction",
+   "mode": "digest_correction",
+   "digest": {
+    "id": "DH-1",
+    "date": "2026-11-26",
+    "items": [
+     {
+      "index": 1,
+      "factId": "H10",
+      "text": "每周四晚上8点在玉林路上陶艺课"
+     },
+     {
+      "index": 2,
+      "factId": "H24",
+      "text": "平时喝茶，最爱蒙顶甘露，基本不喝咖啡"
+     },
+     {
+      "index": 3,
+      "factId": "H43",
+      "text": "组里站会定在上午11点"
+     }
+    ]
+   },
+   "userReply": "第1条改一下，陶艺课挪到周五了",
+   "expectedCorrections": [
+    {
+     "factId": "H10",
+     "action": "amend",
+     "contains": "周五"
+    }
+   ],
+   "mustPreserve": [
+    "陶艺"
+   ],
+   "followUpQuery": "我陶艺课是周几",
+   "mustNotRecallAfter": [
+    "H10"
+   ],
+   "id": "HC131",
+   "split": "holdout"
+  },
+  {
+   "category": "update_and_correction",
+   "mode": "digest_correction",
+   "digest": {
+    "id": "DH-1",
+    "date": "2026-11-26",
+    "items": [
+     {
+      "index": 1,
+      "factId": "H10",
+      "text": "每周四晚上8点在玉林路上陶艺课"
+     },
+     {
+      "index": 2,
+      "factId": "H24",
+      "text": "平时喝茶，最爱蒙顶甘露，基本不喝咖啡"
+     },
+     {
+      "index": 3,
+      "factId": "H43",
+      "text": "组里站会定在上午11点"
+     }
+    ]
+   },
+   "userReply": "第3条不对，站会改到10点半了",
+   "expectedCorrections": [
+    {
+     "factId": "H43",
+     "action": "amend",
+     "contains": "10点半"
+    }
+   ],
+   "mustPreserve": [
+    "站会"
+   ],
+   "followUpQuery": "我们站会几点开",
+   "mustNotRecallAfter": [
+    "H43"
+   ],
+   "id": "HC132",
+   "split": "holdout"
+  },
+  {
+   "category": "update_and_correction",
+   "mode": "digest_correction",
+   "digest": {
+    "id": "DH-1",
+    "date": "2026-11-26",
+    "items": [
+     {
+      "index": 1,
+      "factId": "H10",
+      "text": "每周四晚上8点在玉林路上陶艺课"
+     },
+     {
+      "index": 2,
+      "factId": "H24",
+      "text": "平时喝茶，最爱蒙顶甘露，基本不喝咖啡"
+     },
+     {
+      "index": 3,
+      "factId": "H43",
+      "text": "组里站会定在上午11点"
+     }
+    ]
+   },
+   "userReply": "忘掉第2条吧",
+   "expectedCorrections": [
+    {
+     "factId": "H24",
+     "action": "invalidate"
+    }
+   ],
+   "mustPreserve": [],
+   "followUpQuery": "我平时喝什么茶",
+   "mustNotRecallAfter": [
+    "H24"
+   ],
+   "id": "HC133",
+   "split": "holdout"
+  },
+  {
+   "category": "update_and_correction",
+   "mode": "digest_correction",
+   "digest": {
+    "id": "DH-1",
+    "date": "2026-11-26",
+    "items": [
+     {
+      "index": 1,
+      "factId": "H10",
+      "text": "每周四晚上8点在玉林路上陶艺课"
+     },
+     {
+      "index": 2,
+      "factId": "H24",
+      "text": "平时喝茶，最爱蒙顶甘露，基本不喝咖啡"
+     },
+     {
+      "index": 3,
+      "factId": "H43",
+      "text": "组里站会定在上午11点"
+     }
+    ]
+   },
+   "userReply": "第2条其实是竹叶青，不是蒙顶甘露",
+   "expectedCorrections": [
+    {
+     "factId": "H24",
+     "action": "amend",
+     "contains": "竹叶青"
+    }
+   ],
+   "mustPreserve": [
+    "茶"
+   ],
+   "followUpQuery": "我最爱喝什么茶",
+   "mustNotRecallAfter": [
+    "H24"
+   ],
+   "id": "HC134",
+   "split": "holdout"
+  },
+  {
+   "category": "update_and_correction",
+   "mode": "digest_correction",
+   "digest": {
+    "id": "DH-2",
+    "date": "2026-11-26",
+    "items": [
+     {
+      "index": 1,
+      "factId": "H40",
+      "text": "车险在平安买的，每年10月续保"
+     },
+     {
+      "index": 2,
+      "factId": "H53",
+      "text": "羽绒服买 XL 码"
+     },
+     {
+      "index": 3,
+      "factId": "H32",
+      "text": "年假还剩6天，打算春节后用"
+     }
+    ]
+   },
+   "userReply": "第1条不对，我今年换成人保了",
+   "expectedCorrections": [
+    {
+     "factId": "H40",
+     "action": "amend",
+     "contains": "人保"
+    }
+   ],
+   "mustPreserve": [
+    "续保"
+   ],
+   "followUpQuery": "我车险在哪家买的",
+   "mustNotRecallAfter": [
+    "H40"
+   ],
+   "id": "HC135",
+   "split": "holdout"
+  },
+  {
+   "category": "update_and_correction",
+   "mode": "digest_correction",
+   "digest": {
+    "id": "DH-2",
+    "date": "2026-11-26",
+    "items": [
+     {
+      "index": 1,
+      "factId": "H40",
+      "text": "车险在平安买的，每年10月续保"
+     },
+     {
+      "index": 2,
+      "factId": "H53",
+      "text": "羽绒服买 XL 码"
+     },
+     {
+      "index": 3,
+      "factId": "H32",
+      "text": "年假还剩6天，打算春节后用"
+     }
+    ]
+   },
+   "userReply": "2和3都不对，羽绒服我穿XXL，年假只剩4天了",
+   "expectedCorrections": [
+    {
+     "factId": "H53",
+     "action": "amend",
+     "contains": "XXL"
+    },
+    {
+     "factId": "H32",
+     "action": "amend",
+     "contains": "4天"
+    }
+   ],
+   "mustPreserve": [],
+   "followUpQuery": "年假还剩几天",
+   "mustNotRecallAfter": [
+    "H53",
+    "H32"
+   ],
+   "id": "HC136",
+   "split": "holdout"
+  },
+  {
+   "category": "update_and_correction",
+   "mode": "digest_correction",
+   "digest": {
+    "id": "DH-2",
+    "date": "2026-11-26",
+    "items": [
+     {
+      "index": 1,
+      "factId": "H40",
+      "text": "车险在平安买的，每年10月续保"
+     },
+     {
+      "index": 2,
+      "factId": "H53",
+      "text": "羽绒服买 XL 码"
+     },
+     {
+      "index": 3,
+      "factId": "H32",
+      "text": "年假还剩6天，打算春节后用"
+     }
+    ]
+   },
+   "userReply": "第3条删掉",
+   "expectedCorrections": [
+    {
+     "factId": "H32",
+     "action": "invalidate"
+    }
+   ],
+   "mustPreserve": [],
+   "followUpQuery": "我年假还剩多少",
+   "mustNotRecallAfter": [
+    "H32"
+   ],
+   "id": "HC137",
+   "split": "holdout"
+  },
+  {
+   "category": "update_and_correction",
+   "mode": "digest_correction",
+   "digest": {
+    "id": "DH-2",
+    "date": "2026-11-26",
+    "items": [
+     {
+      "index": 1,
+      "factId": "H40",
+      "text": "车险在平安买的，每年10月续保"
+     },
+     {
+      "index": 2,
+      "factId": "H53",
+      "text": "羽绒服买 XL 码"
+     },
+     {
+      "index": 3,
+      "factId": "H32",
+      "text": "年假还剩6天，打算春节后用"
+     }
+    ]
+   },
+   "userReply": "第二条错了",
+   "expectedCorrections": [
+    {
+     "factId": "H53",
+     "action": "invalidate"
+    }
+   ],
+   "mustPreserve": [],
+   "followUpQuery": "羽绒服我穿什么码",
+   "mustNotRecallAfter": [
+    "H53"
+   ],
+   "id": "HC138",
+   "split": "holdout"
+  }
+ ]
+}

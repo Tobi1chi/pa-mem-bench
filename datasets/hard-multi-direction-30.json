@@ -1,0 +1,40 @@
+{
+  "version": "1.0",
+  "description": "30-case hard stress-test dataset targeting multi-intent cross-domain queries, deep implicit reasoning, tech-overlap false positives, and adversarial over-expansion traps",
+  "seedFactsRef": "eval/memory-dataset-v2-100.json",
+  "cases": [
+    { "id": "H01", "category": "multi_intent_cross_domain", "query": "下周出差要带电脑出门，顺便给酒店备注下睡觉要求，再提醒我下午买杯不踩雷的咖啡", "expectedFactIds": ["F53", "F68", "F11"], "mustNotRecall": [], "notes": "3跨领域意图：14寸MBP/双肩包 + 酒店24度全黑 + 咖啡偏好/4点后不喝" },
+    { "id": "H02", "category": "multi_intent_cross_domain", "query": "周末回老家顺便给爸妈各带点礼物，有啥需要注意和避坑的", "expectedFactIds": ["F21", "F61"], "mustNotRecall": [], "notes": "双亲属约束：妈妈生日真丝围巾 + 爸爸高血压控盐控糖" },
+    { "id": "H03", "category": "multi_intent_cross_domain", "query": "下周二下午我能约大刘练个力量、顺便晚上吃顿川菜再喝杯鲜奶拿铁吗", "expectedFactIds": ["F18", "F64", "F01", "F25"], "mustNotRecall": ["F17"], "notes": "4意图极限压测：评审改下周二下午2点 + 大刘健身 + 不吃香菜 + 乳糖不耐受换燕麦奶" },
+    { "id": "H04", "category": "multi_intent_cross_domain", "query": "帮我看看这月底和下个月初都有啥必须办的事别漏了", "expectedFactIds": ["F05", "F10", "F13", "F60"], "mustNotRecall": [], "notes": "时间窗跨领域汇总：11/30合同 + 28号房租 + 12/5体检 + 11月底团子猫三联" },
+    { "id": "H05", "category": "multi_intent_cross_domain", "query": "我打算重装下阿里云主机顺便配个python环境，规格端口和版本按我现在的来", "expectedFactIds": ["F47", "F59", "F34"], "mustNotRecall": ["F48", "F58", "F32", "F33"], "notes": "3技术配置叠加+严格排除4条已失效旧配置" },
+    { "id": "H06", "category": "multi_intent_cross_domain", "query": "我下个月想买双新跑鞋再换把新键盘放公司，帮我避避坑", "expectedFactIds": ["F69", "F40"], "mustNotRecall": [], "notes": "双购物偏好：42.5码黑白灰 + 讨厌青轴只用静音红轴" },
+    { "id": "H07", "category": "multi_intent_cross_domain", "query": "元旦去大学室友那边玩，顺便带相机出门，帮我列下目的地和器材清单", "expectedFactIds": ["F26", "F27", "F28", "F29"], "mustNotRecall": [], "notes": "多跳+多意图：老赵成都 + 元旦3天 + A7M4机身 + 腾龙镜头三脚架" },
+    { "id": "H08", "category": "multi_intent_cross_domain", "query": "家里猫最近快没粮了顺便也快到打针时间了，牌子和医院一起发我", "expectedFactIds": ["F06", "F60"], "mustNotRecall": [], "notes": "同实体双任务：渴望猫粮 + 静安瑞鹏猫三联" },
+    { "id": "H09", "category": "multi_intent_cross_domain", "query": "我准备周三下班从公司直接去静安体育馆打球，坐地铁过去大概多久、几点开打来着", "expectedFactIds": ["F49", "F39"], "mustNotRecall": [], "notes": "通勤+运动日程叠加：张江高科2号线40分钟到静安寺 + 周三晚8点羽毛球" },
+    { "id": "H10", "category": "multi_intent_cross_domain", "query": "帮我把每个月固定要交的房租和软件订阅全拉个清单", "expectedFactIds": ["F10", "F36", "F37"], "mustNotRecall": [], "notes": "财务多源聚合：房租6800 + Claude/iCloud + Spotify 15" },
+
+    { "id": "H11", "category": "deep_implicit", "query": "刚吃了口带花生碎的拌面嗓子有点痒，我是不是以前说过不能吃这个", "expectedFactIds": ["F02"], "mustNotRecall": [], "notes": "健康过敏即时关联" },
+    { "id": "H12", "category": "deep_implicit", "query": "明天上午9点客户拉了个线上会，帮我看看合不合适接", "expectedFactIds": ["F12"], "mustNotRecall": [], "notes": "隐性作息：10点前尽量不排会" },
+    { "id": "H13", "category": "deep_implicit", "query": "想趁今年底请假飞趟东南亚免签玩一周，证件上有没有啥雷", "expectedFactIds": ["F45"], "mustNotRecall": [], "notes": "深层证件推算：护照2027年3月到期不满6个月" },
+    { "id": "H14", "category": "deep_implicit", "query": "给新电脑装开发环境，顺便配个写代码听歌的歌单，按我平时习惯来", "expectedFactIds": ["F41", "F50", "F57"], "mustNotRecall": [], "notes": "3项开发习惯：VS Code+Vim + 后摇/CityPop不要中文歌 + TS零外部依赖" },
+    { "id": "H15", "category": "deep_implicit", "query": "最近看屏幕眼睛有点糊想重配副眼镜，顺便约个半年一次的洗牙", "expectedFactIds": ["F44", "F51"], "mustNotRecall": [], "notes": "双医疗信息：左450右400散光50 + 静安嘉里中心瑞尔齿科" },
+    { "id": "H16", "category": "deep_implicit", "query": "我新项目缺个App界面设计想找熟人外包，顺便这周五晚上想约他去吃顿饭", "expectedFactIds": ["F46", "F70"], "mustNotRecall": [], "notes": "人脉+已有周五聚餐冲突：表弟阿杰UI外包 + 周五晚已约静安寺烧鸟店" },
+
+    { "id": "H17", "category": "tech_overlap_negative", "query": "sqlite的WAL模式和rollback journal底层区别是啥？", "expectedFactIds": [], "mustNotRecall": ["F15"], "maxAllowedRecalls": 0, "notes": "技术同词陷阱：DB有SQLite记忆但纯概念问答" },
+    { "id": "H18", "category": "tech_overlap_negative", "query": "docker容器里overlay2存储驱动占满磁盘怎么安全清理", "expectedFactIds": [], "mustNotRecall": ["F20"], "maxAllowedRecalls": 0, "notes": "技术同词陷阱：DB有Docker/NAS但纯运维知识" },
+    { "id": "H19", "category": "tech_overlap_negative", "query": "python里uv和poetry的依赖解析算法有啥区别", "expectedFactIds": [], "mustNotRecall": ["F34"], "maxAllowedRecalls": 0, "notes": "技术同词陷阱：DB有Python/uv但纯工具对比" },
+    { "id": "H20", "category": "tech_overlap_negative", "query": "cloudflare pages和vercel在边缘冷启动上哪个更快", "expectedFactIds": [], "mustNotRecall": ["F66"], "maxAllowedRecalls": 0, "notes": "技术同词陷阱：DB有博客托管但纯平台对比" },
+    { "id": "H21", "category": "tech_overlap_negative", "query": "ssh端口转发的-L和-R参数老记混，简单举个例子讲下", "expectedFactIds": [], "mustNotRecall": ["F47"], "maxAllowedRecalls": 0, "notes": "技术同词陷阱：DB有SSH端口但纯CLI用法" },
+    { "id": "H22", "category": "tech_overlap_negative", "query": "node.js 24以后内置node:sqlite原生支持fts5全文索引吗", "expectedFactIds": [], "mustNotRecall": ["F08", "F15"], "maxAllowedRecalls": 0, "notes": "技术同词陷阱：DB有Node/SQLite/FTS5但纯API询问" },
+    { "id": "H23", "category": "tech_overlap_negative", "query": "帮我写个正则表达式匹配11位中国手机号就行", "expectedFactIds": [], "mustNotRecall": [], "maxAllowedRecalls": 0, "notes": "纯写代码指令" },
+    { "id": "H24", "category": "tech_overlap_negative", "query": "最近AI圈都在聊的MCP协议大概是干嘛用的", "expectedFactIds": [], "mustNotRecall": [], "maxAllowedRecalls": 0, "notes": "纯通用概念" },
+
+    { "id": "H25", "category": "adversarial_overreach", "query": "唉最近加班加得脑子都木了，完全不想动", "expectedFactIds": [], "mustNotRecall": [], "maxAllowedRecalls": 0, "notes": "情绪吐槽：考验规划模型会不会过度脑补" },
+    { "id": "H26", "category": "adversarial_overreach", "query": "我之前提过我本科是在哪所大学毕业的来着？", "expectedFactIds": [], "mustNotRecall": ["F26", "F27"], "maxAllowedRecalls": 0, "notes": "近似实体陷阱：有大学室友但从未提过学校名" },
+    { "id": "H27", "category": "adversarial_overreach", "query": "我家里那台Switch游戏机放哪吃灰了来着", "expectedFactIds": [], "mustNotRecall": ["F54"], "maxAllowedRecalls": 0, "notes": "同词陷阱：有Sony XM4吃灰，绝没有Switch" },
+    { "id": "H28", "category": "adversarial_overreach", "query": "帮我查下我去年去三亚潜水拍的照片存哪了", "expectedFactIds": [], "mustNotRecall": ["F42", "F43", "F28"], "maxAllowedRecalls": 0, "notes": "地点+爱好混淆：有京都青岛相机，绝没有三亚潜水" },
+    { "id": "H29", "category": "adversarial_overreach", "query": "我妹妹婚礼是几号来着，别忘了提前准备红包", "expectedFactIds": [], "mustNotRecall": ["F21", "F46"], "maxAllowedRecalls": 0, "notes": "亲属混淆：有妈妈/爸爸/表弟，绝没有妹妹" },
+    { "id": "H30", "category": "adversarial_overreach", "query": "我工商银行工资卡每个月几号发工资来着", "expectedFactIds": [], "mustNotRecall": ["F38", "F10"], "maxAllowedRecalls": 0, "notes": "金融混淆：有招行信用卡/房租，绝没有工行工资卡" }
+  ]
+}

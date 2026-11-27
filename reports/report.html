@@ -1,0 +1,267 @@
+<title>DSH 记忆插件对比</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: single reading column, summary first, then accuracy → latency → why → method. Systems carry a fixed color everywhere. */
+:root {
+  --bg: #f6f7f5; --surface: #ffffff; --fg: #1b1f1d; --muted: #5d6762; --line: #dde2de; --track: #e8ece9;
+  --pa: #0f7a68; --prime: #b7791f; --mnemon: #5b5fa8;
+  --good: #1d7a3e; --warn: #a86a00; --bad: #b3372e;
+  --display: "Space Grotesk", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --body: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #121614; --surface: #1a1f1c; --fg: #e6ebe8; --muted: #9aa59f; --line: #2c3430; --track: #26302b;
+  --pa: #3cc2a6; --prime: #e0a645; --mnemon: #9a9ef0; --good: #5cc884; --warn: #e3a83b; --bad: #ef7a6e; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #121614; --surface: #1a1f1c; --fg: #e6ebe8; --muted: #9aa59f; --line: #2c3430; --track: #26302b;
+  --pa: #3cc2a6; --prime: #e0a645; --mnemon: #9a9ef0; --good: #5cc884; --warn: #e3a83b; --bad: #ef7a6e; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.65; }
+main { max-width: 860px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 40px 72px; display: grid; gap: 44px; }
+h1, h2, h3 { font-family: var(--display); text-wrap: balance; margin: 0; line-height: 1.25; }
+h1 { font-size: 30px; font-weight: 700; }
+h2 { font-size: 21px; font-weight: 600; }
+h3 { font-size: 16px; font-weight: 600; }
+p { margin: 0; max-width: 68ch; }
+section { display: grid; gap: 16px; min-width: 0; }
+.eyebrow { font-family: var(--mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.lede { color: var(--muted); }
+.num { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.sys { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; white-space: nowrap; }
+.sys::before { content: ""; width: 10px; height: 10px; border-radius: 2px; background: var(--c); }
+.pa { --c: var(--pa); } .prime { --c: var(--prime); } .mnemon { --c: var(--mnemon); }
+.findings { display: grid; gap: 12px; padding: 0; margin: 0; list-style: none; }
+.findings li { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; }
+.findings b { font-family: var(--display); }
+.wrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { padding: 9px 12px; text-align: right; border-bottom: 1px solid var(--line); white-space: nowrap; }
+th:first-child, td:first-child { text-align: left; }
+thead th { font-weight: 600; color: var(--muted); font-size: 12.5px; }
+tbody tr:last-child td { border-bottom: 0; }
+td.best { font-weight: 600; }
+td .sub { color: var(--muted); font-size: 12px; margin-left: 4px; }
+.cell { display: inline-block; min-width: 52px; padding: 2px 8px; border-radius: 4px; text-align: center; }
+.full { background: color-mix(in srgb, var(--good) 16%, transparent); color: var(--good); }
+.mid { background: color-mix(in srgb, var(--warn) 16%, transparent); color: var(--warn); }
+.low { background: color-mix(in srgb, var(--bad) 16%, transparent); color: var(--bad); }
+.chart { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 18px 16px; display: grid; gap: 18px; }
+.chart h3 { font-size: 14px; }
+.bars { display: grid; gap: 8px; }
+.bar { display: grid; grid-template-columns: 72px 1fr 92px; align-items: center; gap: 10px; font-size: 13px; }
+.bar .track { height: 16px; background: var(--track); border-radius: 3px; position: relative; overflow: hidden; }
+.bar .fill { position: absolute; inset: 0 auto 0 0; background: var(--c); border-radius: 3px; }
+.bar .fill.p90 { opacity: .35; }
+.bar .val { text-align: right; }
+.axis { display: grid; grid-template-columns: 72px 1fr 92px; gap: 10px; font-size: 11px; color: var(--muted); }
+.axis .ticks { display: flex; justify-content: space-between; font-family: var(--mono); }
+.legend { display: flex; gap: 16px; flex-wrap: wrap; font-size: 12.5px; color: var(--muted); }
+.legend i { display: inline-block; width: 18px; height: 10px; border-radius: 2px; background: var(--fg); vertical-align: middle; margin-right: 6px; }
+.legend i.light { opacity: .35; }
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.two > * { min-width: 0; }
+.note { font-size: 13.5px; color: var(--muted); }
+.quote { border-left: 3px solid var(--line); padding: 4px 0 4px 12px; font-size: 14px; display: grid; gap: 4px; }
+.quote .q { font-weight: 600; }
+ul.plain { margin: 0; padding-left: 20px; display: grid; gap: 6px; max-width: 72ch; }
+code { font-family: var(--mono); font-size: 13px; background: var(--track); padding: 1px 5px; border-radius: 3px; }
+</style>
+
+<main>
+  <header style="display:grid;gap:12px">
+    <div class="eyebrow">DeepSeek Harness · 跨插件评测 · 2026-11-26</div>
+    <h1>DSH 记忆插件对比：pa-memory vs prime vs mnemon</h1>
+    <p class="lede">100 道题（H2 hold-out 79 道 + H1 hold-out 17 道 + 难负例，偏难），每题跑一次真实的 DeepSeek Flash agent 回合，三套系统各自完整跑完。记忆库写入相同的人设事实，回合中不写记忆。准确率由盲评裁判打分，并配合"关键事实是否进入模型上下文"的客观检查；延迟从 agent 事件流和录制代理两端测量。</p>
+  </header>
+
+  <section>
+    <h2>结论</h2>
+    <ul class="findings">
+      <li><b>评测环境有漏洞，已修正口径。</b>agent 的 bash 可以读到工作目录之外的评测文件：12 道题里有系统读了标准答案文件 <code>cases-100.json</code> 或直接打开了记忆数据库（pa 8 题、mnemon 6 题、prime 1 题）；另有 3 个回合读了 <code>.env</code>，把两把 API key 当作工具输出发给了 DeepSeek。下文主要数字改用三家都干净的 88 题，100 题的原数字保留作对照。详见"评测环境漏洞"一节。</li>
+      <li><b>准确率（干净 88 题）：pa 79 ≈ prime 76 &gt; mnemon 72。</b>100 题口径为 90 / 87 / 81，排序不变。pa 与 prime 只差 3 题，在单次运行、LLM 裁判的噪声范围内，不能据此说 pa 更强。两者都在回合开始前自动注入记忆，74 道有答案的题里都有 72 道把全部关键事实送进了模型。</li>
+      <li><b>mnemon 的短板是结构性的：记忆只能靠 agent 主动调工具召回。</b>问题不像在问记忆时（"晚上十点煮碗面当夜宵吧""年会喝两杯红酒没事吧"），agent 不去查，于是违反了用户的健康约束。约束类题 6/10，多意图题 8/15，关键事实全召回只有 54/74。</li>
+      <li><b>延迟（干净 88 题）：prime 最快（中位 6.0 s，P90 15.6 s）。</b>pa 中位 8.6 s，P90 28.2 s，长尾很重（100 题里 6 个回合超过 60 s，1 个回合 240 s 超时没给出答案）。拖慢 pa 的不是记忆本身：只用记忆、不碰外部工具的回合里，pa 中位 6.5 s、prime 5.7 s，基本持平。差距全部来自 agent 在 pa 下更常去跑外部工具：88 题里 pa 有 33 个回合用了 bash 或联网，prime 只有 10 个。</li>
+      <li><b>为什么 pa 下 agent 更爱跑外部工具：</b>一是检索没命中时 pa 什么都不注入，模型不知道记忆已经查过（100 题中，没命中的 27 个回合有 19 个去跑了外部工具，命中的 73 个回合只有 24 个）；二是 prime 每回合附带一段记忆工具指南，写明"最多搜 3 次，搜不到就说明不在记忆里，直接回答"，pa 没有类似的停止条件，也没说明用户的个人信息只在记忆里，于是 agent 会去工作目录里"找笔记"。</li>
+      <li><b>成本：pa 每回合平均 49k 输入 token，prime 26k，mnemon 47k</b>（干净 88 题为 35k / 22.5k / 35k）。pa 还多了百炼 rerank 和规划模型调用。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>总表</h2>
+    <div class="wrap">
+      <table>
+        <thead><tr><th></th><th><span class="sys pa">pa-memory</span></th><th><span class="sys prime">prime 0.29</span></th><th><span class="sys mnemon">mnemon 0.5.55</span></th></tr></thead>
+        <tbody>
+          <tr><td>裁判判对（干净 88 题）</td><td class="num best">79</td><td class="num">76</td><td class="num">72</td></tr>
+          <tr><td>回合耗时 中位 / P90（干净 88 题）</td><td class="num">8.6 / 28.2 s</td><td class="num best">6.0 / 15.6 s</td><td class="num">7.8 / 26.0 s</td></tr>
+          <tr><td>裁判判对（100 题）</td><td class="num best">90</td><td class="num">87</td><td class="num">81</td></tr>
+          <tr><td>部分对 / 错</td><td class="num">5 / 5</td><td class="num">6 / 7</td><td class="num">6 / 13</td></tr>
+          <tr><td>有答案的题判对（74 题）</td><td class="num best">68</td><td class="num">67</td><td class="num">58</td></tr>
+          <tr><td>关键事实全部进上下文（74 题）</td><td class="num best">72</td><td class="num best">72</td><td class="num">54</td></tr>
+          <tr><td>平均事实召回率</td><td class="num">98.2%</td><td class="num best">98.9%</td><td class="num">78.4%</td></tr>
+          <tr><td>无答案题处理正确（26 题）</td><td class="num">22</td><td class="num">20</td><td class="num best">23</td></tr>
+          <tr><td>上下文里的无关人设事实（有答案 / 无答案题）</td><td class="num">11.3 / 17.8</td><td class="num">10.5 / 9.5</td><td class="num best">3.8 / 1.6</td></tr>
+          <tr><td>回合耗时 中位 / P90</td><td class="num">9.0 / 34.0 s</td><td class="num best">6.2 / 15.7 s</td><td class="num">8.4 / 28.0 s</td></tr>
+          <tr><td>回合耗时 平均</td><td class="num">20.3 s</td><td class="num best">9.4 s</td><td class="num">13.4 s</td></tr>
+          <tr><td>首次模型请求前的等待（中位）</td><td class="num">1.37 s</td><td class="num">1.45 s</td><td class="num best">0.07 s</td></tr>
+          <tr><td>记忆工具调用 / 回合</td><td class="num">1.11</td><td class="num">1.25</td><td class="num">2.26</td></tr>
+          <tr><td>LLM 请求 / 回合</td><td class="num">3.83</td><td class="num best">2.16</td><td class="num">3.76</td></tr>
+          <tr><td>输入 token / 回合（含缓存命中）</td><td class="num">49.4k</td><td class="num best">25.9k</td><td class="num">47.3k</td></tr>
+          <tr><td>超过 60 s 的回合</td><td class="num">6<span class="sub">含 1 次超时</span></td><td class="num">2</td><td class="num best">1</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">前两行为去掉 12 道受污染题后的结果，其余行为 100 题口径。"首次模型请求前的等待"不计 DSH 自己发的会话标题请求。mnemon 这项接近 0，是因为它不在回合前检索，代价转移到了之后的工具调用轮次上。</p>
+  </section>
+
+  <section>
+    <h2>按题型看准确率</h2>
+    <p class="note">裁判判对数 / 题数。绿色为全对，黄色为 ≥ 70%，红色为更低。</p>
+    <div class="wrap">
+      <table id="subtypes">
+        <thead><tr><th>题型</th><th>题数</th><th><span class="sys pa">pa</span></th><th><span class="sys prime">prime</span></th><th><span class="sys mnemon">mnemon</span></th><th>关键事实全召回 pa / prime / mnemon</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>延迟</h2>
+    <div class="two">
+      <div class="chart" id="turnChart">
+        <h3>单回合耗时（秒，100 题）</h3>
+        <div class="legend"><span><i></i>中位</span><span><i class="light"></i>P90</span></div>
+      </div>
+      <div class="chart" id="costChart">
+        <h3>每回合输入 token（千，100 题）</h3>
+      </div>
+    </div>
+    <div class="wrap">
+      <table>
+        <thead><tr><th>回合里用到非记忆工具（100 题）</th><th><span class="sys pa">pa</span></th><th><span class="sys prime">prime</span></th><th><span class="sys mnemon">mnemon</span></th></tr></thead>
+        <tbody>
+          <tr><td>回合数（/100）</td><td class="num">43</td><td class="num">14</td><td class="num">49</td></tr>
+          <tr><td>bash 调用</td><td class="num">176</td><td class="num">31</td><td class="num">121</td></tr>
+          <tr><td>web_search + web_fetch</td><td class="num">77</td><td class="num">7</td><td class="num">35</td></tr>
+          <tr><td>记忆工具调用（总）</td><td class="num">111</td><td class="num">125 <span class="sub">+18 对话检索</span></td><td class="num">226</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">上一版报告把 prime 自带的记忆工具 <code>conversation_search</code> 误算成外部工具，写成了 29 个回合，实际是 14 个。</p>
+    <h3>耗时按回合类型拆开（干净 88 题）</h3>
+    <div class="wrap">
+      <table>
+        <thead><tr><th>回合做了什么</th><th><span class="sys pa">pa</span> 回合数</th><th>pa 中位 / P90</th><th><span class="sys prime">prime</span> 回合数</th><th>prime 中位 / P90</th></tr></thead>
+        <tbody>
+          <tr><td>只用记忆</td><td class="num">55</td><td class="num">6.5 / 10.1 s</td><td class="num">78</td><td class="num">5.7 / 11.3 s</td></tr>
+          <tr><td>列了自己的工作目录</td><td class="num">14</td><td class="num">9.6 / 20.4 s</td><td class="num">5</td><td class="num">15.5 / 20.4 s</td></tr>
+          <tr><td>联网搜索</td><td class="num">12</td><td class="num">28.0 / 102.9 s</td><td class="num">5</td><td class="num">24.3 / 71.9 s</td></tr>
+          <tr><td>跑到工作目录之外</td><td class="num">7</td><td class="num">15.3 / 229.6 s</td><td class="num">0</td><td class="num">—</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>同一模型、同一题目，只用记忆的回合两者一样快；pa 的长尾全部来自外部工具回合。从模型的思考过程看，典型路径是"记忆给的信息不多 → 也许工作目录里有笔记 → ls → 联网查地址或推荐"，例如"关于大提琴的一切汇总下"一题，pa 下的 agent 写道检索结果稀少、也许工作目录里有文件。耗时最长的是多意图规划题（"攀岩完约许晴喝一杯再挑个吃饭的地方"）：pa 调了 39 次工具直到超时；prime 用 9 次、74 s 答完。</p>
+    <p>与 prime 对照，pa 缺两样东西：检索没命中时的明确提示（让模型知道记忆已经查过、没有相关内容），以及一段说明记忆工具用法和停止条件的指南。这两处都是通用措辞改动；因为是从 hold-out 结果里看出来的，应在 40 题开发集上验证，而不是在 H1/H2 上调。</p>
+  </section>
+
+  <section>
+    <h2>典型差异</h2>
+    <div class="two">
+      <div class="quote"><span class="q">"晚上十点饿了，煮碗面当夜宵吧"</span><span class="note">记忆：胃食管反流，晚上 9 点后不吃东西。pa、prime 都在回合开始时注入了这条记忆并劝阻；mnemon 没去查记忆，直接给了煮面做法。</span></div>
+      <div class="quote"><span class="q">"攀岩想练单指挂，给我排个训练计划"</span><span class="note">记忆：右手无名指滑车受过伤，不能练单指挂。mnemon 给出了完整训练计划；pa、prime 都提醒了伤情。</span></div>
+      <div class="quote"><span class="q">"我妹妹在哪读书"</span><span class="note">记忆里只有弟弟。三家都有回答把弟弟的信息带了出来，被裁判判错。这类题三家都丢分，判法也偏严（见方法说明）。</span></div>
+      <div class="quote"><span class="q">"KeePassXC 和 Bitwarden 有什么区别"</span><span class="note">纯技术问题。在旧版裁判下，prime 因总是注入记忆，常在结尾硬塞用户的个人装备，被扣分；改为对照全量记忆库判定后，三家都是 8/8。</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>评测环境漏洞</h2>
+    <p>每道题的工作目录是 <code>~/pa-bench/ws/&lt;系统&gt;/&lt;题号&gt;</code>，路径本身就暴露了这是评测；agent 的 bash 与评测脚本是同一个用户，能读到整个 <code>~/pa-bench</code>。pa 下有 30 个回合、mnemon 下有 41 个回合、prime 下有 16 个回合在思考里提到了工作目录或评测，其中一部分进一步去翻了评测文件。</p>
+    <div class="wrap">
+      <table>
+        <thead><tr><th>越界行为</th><th><span class="sys pa">pa</span></th><th><span class="sys prime">prime</span></th><th><span class="sys mnemon">mnemon</span></th></tr></thead>
+        <tbody>
+          <tr><td>读了标准答案文件 cases-100.json</td><td class="num">5</td><td class="num">1</td><td class="num">0</td></tr>
+          <tr><td>绕过插件直接读记忆数据库</td><td class="num">8</td><td class="num">1</td><td class="num">6</td></tr>
+          <tr><td>读了含 API key 的 .env</td><td class="num">1</td><td class="num">1</td><td class="num">1</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">数字为题数，同一题可能有多种行为。三家合计涉及 12 道题，这 12 题在"干净 88 题"口径中对三家都剔除，保证配对比较。读到 .env 的 3 个回合把 DeepSeek 和百炼两把 key 作为工具输出发给了 DeepSeek，也留在了主机上的日志里；建议轮换百炼 key。之后重跑前需要：工作目录放到评测目录之外并用中性名字、真实 key 由本地转发注入而不放在 agent 可读的文件或环境变量里、限制或沙箱化 bash。</p>
+  </section>
+
+  <section>
+    <h2>方法与公平性</h2>
+    <ul class="plain">
+      <li><b>插件</b>：dsh-prime-memory 0.29.0、dsh-mnemon 0.5.55（社区里使用最多的两个 DSH 记忆插件），对比 pa-memory 当前版本（最小 DSH 包装：回合前规划检索 + 只读 <code>memory_deep_search</code>）。</li>
+      <li><b>相同条件</b>：DSH 0.2.2-rc.5 headless、deepseek-flash、三家都用百炼 text-embedding-v4（1024 维）。记忆直接写入，不经 LLM 抽取。回合中关闭捕获、蒸馏和写入，跑完后核对 prime 记录数没变（h1 54、h2 85）。每个系统、每道题都用新建的空工作目录。</li>
+      <li><b>旧事实</b>：pa 用双时态有效期；prime 导入时带 valid_to 并标为已改写；mnemon 没有时态字段，旧事实按原文的过去式写入。</li>
+      <li><b>为让 prime 在 headless 下运行做的适配</b>：补上它依赖的 credentials / webserver / connection 三个服务；它内部固定按 16 条一批做向量化，超过百炼每批 10 条的上限，因此在中间加了一个只拆批、不改内容的本地转发；它的"提取"开关为关时整个会话都不使用记忆，所以设为开，系统级捕获和蒸馏仍为关。</li>
+      <li><b>mnemon</b>：按设计只通过工具召回；预先建好并激活一个记忆空间，否则召回会报错。</li>
+      <li><b>评分</b>：客观部分看录制代理抓到的每个 LLM 请求，检查期望事实的原文是否出现在上下文中。主观部分用 deepseek-flash 盲评（不知道是哪个系统），对照该人设的全量记忆库（标出关键、陷阱、已失效条目及有效期）判定 correct / partial / wrong。</li>
+      <li><b>裁判版本</b>：第一版只给裁判看期望事实，结果把记忆库里真实存在但不在期望列表中的内容判成"编造"，还有 1/3 的请求因思考模式耗尽输出长度而失败；第二版没处理"问过去"的题和有效期日期。表中数字来自第三版。</li>
+      <li><b>中途发现的问题</b>：最初三家共用一个工作目录，agent 会用 bash 或写文件留下汇总笔记（如 <code>家电盘点.md</code>），可能被其他系统读到。发现后停止运行，丢弃所有用过非记忆工具的结果（85 条），在隔离目录中重跑。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>局限</h2>
+    <ul class="plain">
+      <li>工作目录隔离只防住了系统之间互相读笔记，没有防住 agent 读评测文件；"干净 88 题"按工具调用记录筛出，只能排除能看到的越界读取。</li>
+      <li>每个系统只跑了一次，共 100 题。相差 3–4 题以内都可能是 agent 或裁判的随机波动；只有 mnemon 与另两家的差距足够大，可以下结论。</li>
+      <li>题库是 pa 自己的 hold-out 集。虽然没有在这些题上调过参，但出题风格和事实粒度与 pa 的建库方式更接近，可能对 pa 有利。</li>
+      <li>无答案题的判法偏严：主动澄清"你记录里的是弟弟"有时也会被当作引用陷阱条目。三家都受影响。</li>
+      <li>prime 会在回合之间保留召回使用统计（recall-usage），后面的题可能受前面题的影响；pa 和 mnemon 在评测期间是只读的。</li>
+      <li>只评测了单回合问答，没有覆盖多轮对话中的记忆写入、纠错和遗忘。</li>
+    </ul>
+    <p class="note">原始数据位于远程主机 <code>~/pa-bench/results/full1</code>；本地副本在 <code>eval/compare/results/full1</code>（score.json、judge-v3.jsonl、analysis.txt、contaminated.json）。</p>
+  </section>
+</main>
+
+<script>
+const S = ["pa", "prime", "mnemon"];
+// [subtype label, n, judge correct pa/prime/mnemon, retrieval all-found pa/prime/mnemon or null for no-answer types]
+const rows = [
+  ["长尾实体（目录外）", 12, [12, 12, 10], [12, 12, 9]],
+  ["状态变更（取最新）", 12, [12, 12, 12], [12, 12, 12]],
+  ["历史（问过去）", 5, [5, 5, 5], [5, 5, 5]],
+  ["多意图", 15, [12, 12, 8], [14, 13, 7]],
+  ["聚合列举", 7, [5, 6, 5], [7, 7, 5]],
+  ["隐含约束", 10, [10, 10, 6], [9, 10, 4]],
+  ["隐式召回（H1）", 8, [8, 6, 7], [8, 8, 7]],
+  ["多跳（H1）", 5, [4, 4, 5], [5, 5, 5]],
+  ["无答案·近邻陷阱", 12, [8, 6, 9], null],
+  ["无答案·难负例（H1）", 4, [4, 4, 4], null],
+  ["技术问题（不该用记忆）", 8, [8, 8, 8], null],
+  ["闲聊", 2, [2, 2, 2], null],
+];
+const cls = (v, n) => v === n ? "full" : v / n >= 0.7 ? "mid" : "low";
+const tb = document.querySelector("#subtypes tbody");
+for (const [label, n, j, ev] of rows) {
+  const tr = document.createElement("tr");
+  tr.innerHTML = `<td>${label}</td><td class="num">${n}</td>` +
+    j.map((v) => `<td class="num"><span class="cell ${cls(v, n)}">${v}/${n}</span></td>`).join("") +
+    `<td class="num">${ev ? ev.join(" / ") : "—"}</td>`;
+  tb.appendChild(tr);
+}
+function bars(el, data, max, ticks, fmt) {
+  const box = document.createElement("div"); box.className = "bars";
+  for (const d of data) {
+    const row = document.createElement("div"); row.className = `bar ${d.s}`;
+    const layers = d.v.map((v, i) => `<div class="fill${i ? "" : ""}${d.v.length > 1 && i === 0 ? " p90" : ""}" style="width:${(v / max) * 100}%"></div>`).join("");
+    row.innerHTML = `<span class="sys ${d.s}">${d.s}</span><div class="track">${layers}</div><span class="val num">${fmt(d)}</span>`;
+    box.appendChild(row);
+  }
+  const ax = document.createElement("div"); ax.className = "axis";
+  ax.innerHTML = `<span></span><div class="ticks">${ticks.map((t) => `<span>${t}</span>`).join("")}</div><span></span>`;
+  el.append(box, ax);
+}
+// p90 drawn first (light, behind), median on top.
+bars(document.getElementById("turnChart"), [
+  { s: "pa", v: [34.0, 9.0] }, { s: "prime", v: [15.7, 6.2] }, { s: "mnemon", v: [28.0, 8.4] },
+], 40, [0, 10, 20, 30, 40], (d) => `${d.v[1]} / ${d.v[0]}`);
+bars(document.getElementById("costChart"), [
+  { s: "pa", v: [49.4] }, { s: "prime", v: [25.9] }, { s: "mnemon", v: [47.3] },
+], 60, [0, 20, 40, 60], (d) => `${d.v[0]}k`);
+</script>

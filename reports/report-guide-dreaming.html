@@ -1,0 +1,208 @@
+<title>pa 记忆指南与 Dreaming</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: single reading column; summary first, then the guide A/B, then the day → night → next-day pipeline in the order data flows. */
+:root {
+  --bg: #f6f7f5; --surface: #ffffff; --fg: #1b1f1d; --muted: #5d6762; --line: #dde2de; --track: #e8ece9;
+  --base: #8a8f8c; --guide: #0f7a68;
+  --good: #1d7a3e; --warn: #a86a00; --bad: #b3372e;
+  --display: "Space Grotesk", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --body: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #121614; --surface: #1a1f1c; --fg: #e6ebe8; --muted: #9aa59f; --line: #2c3430; --track: #26302b;
+  --base: #a3aaa6; --guide: #3cc2a6; --good: #5cc884; --warn: #e3a83b; --bad: #ef7a6e; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #121614; --surface: #1a1f1c; --fg: #e6ebe8; --muted: #9aa59f; --line: #2c3430; --track: #26302b;
+  --base: #a3aaa6; --guide: #3cc2a6; --good: #5cc884; --warn: #e3a83b; --bad: #ef7a6e; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.65; }
+main { max-width: 880px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 40px 72px; display: grid; gap: 44px; }
+h1, h2, h3 { font-family: var(--display); text-wrap: balance; margin: 0; line-height: 1.25; }
+h1 { font-size: 30px; font-weight: 700; }
+h2 { font-size: 21px; font-weight: 600; }
+h3 { font-size: 16px; font-weight: 600; }
+p { margin: 0; max-width: 68ch; }
+section { display: grid; gap: 16px; min-width: 0; }
+.eyebrow { font-family: var(--mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.lede, .note { color: var(--muted); }
+.note { font-size: 13.5px; }
+.num { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.arm { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; white-space: nowrap; }
+.arm::before { content: ""; width: 10px; height: 10px; border-radius: 2px; background: var(--c); }
+.base { --c: var(--base); } .guide { --c: var(--guide); }
+.findings { display: grid; gap: 12px; padding: 0; margin: 0; list-style: none; }
+.findings li { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; }
+.findings b { font-family: var(--display); }
+.wrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { padding: 9px 12px; text-align: right; border-bottom: 1px solid var(--line); vertical-align: top; }
+th:first-child, td:first-child { text-align: left; }
+thead th { font-weight: 600; color: var(--muted); font-size: 12.5px; white-space: nowrap; }
+tbody tr:last-child td { border-bottom: 0; }
+td.best { font-weight: 600; }
+td.text { text-align: left; min-width: 220px; }
+.pill { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 12.5px; font-weight: 600; white-space: nowrap; }
+.ok { background: color-mix(in srgb, var(--good) 15%, transparent); color: var(--good); }
+.mid { background: color-mix(in srgb, var(--warn) 16%, transparent); color: var(--warn); }
+.no { background: color-mix(in srgb, var(--bad) 15%, transparent); color: var(--bad); }
+.flow { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+.step { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; display: grid; gap: 6px; align-content: start; min-width: 0; }
+.step .eyebrow { color: var(--guide); }
+.issues { display: grid; gap: 10px; }
+.issue { border-left: 3px solid var(--bad); padding: 2px 0 2px 12px; display: grid; gap: 4px; }
+.issue.minor { border-left-color: var(--warn); }
+.issue b { font-family: var(--display); }
+ul.plain { margin: 0; padding-left: 20px; display: grid; gap: 6px; max-width: 72ch; }
+code { font-family: var(--mono); font-size: 13px; background: var(--track); padding: 1px 5px; border-radius: 3px; }
+</style>
+
+<main>
+  <header style="display:grid;gap:12px">
+    <div class="eyebrow">pa-memory · 真实 DeepSeek agent · 沙箱运行 · 2026-11-26</div>
+    <h1>pa 记忆指南与 Dreaming 评测</h1>
+    <p class="lede">三部分：一是给 pa 加上记忆工具指南后，在 v3 开发集 40 题上做有/无指南的 A/B；二是新写的 10 个多会话场景（S1），测 pa 的核心流程：白天新信息先进当日便签（不向量化、跨会话可见），夜里由 Dreaming 整理入库，第二天从长期记忆召回；三是针对 S1 发现的便签和 Dreaming 问题做了修复，并在 S1 回放和新写的留出场景集 S2 上复测。所有 agent 回合都跑在 bubblewrap 沙箱里，看不到评测文件，也拿不到真实 API key。</p>
+  </header>
+
+  <section>
+    <h2>结论</h2>
+    <ul class="findings">
+      <li><b>记忆工具指南：准确率持平略升，速度和成本明显改善。</b>去掉 2 道受污染题后的 38 题上，判对 32 → 34（差 2 题，在噪声范围内），回合耗时中位 11.3 → 8.1 s、P90 34.8 → 21.4 s，输入 token 42.5k → 24.8k，<code>memory_deep_search</code> 调用 77 → 43 次，用到外部工具的回合 19 → 9。没有指南时，即使在沙箱里，agent 仍有 8 个回合去翻系统目录，其中 2 个直接用 sqlite 读了记忆库；有指南时为 0。</li>
+      <li><b>当日便签按设计工作：白天不碰长期库，写入不到 1 ms。</b>9 个不涉及当面纠正的场景里，白天的所有回合都没有新增长期事实或向量，便签写入最慢 0.8 ms；同一天换个会话再问，10 题答对 9 题。唯一答错的是长消息：便签只保留前 150 字，关键信息在第 173 字，被截掉了。</li>
+      <li><b>Dreaming 入库：该记的都记住了，但会顺手改写无关的旧记忆。</b>11 条应入库要点全部覆盖，4 条必须作废的旧事实都已作废，第二天 8 题全部答对，便签 10/10 被清空。问题在副作用：新写入的 14 条里 3 条重复、1 条错误；另有 4 次作废了不该动的旧事实，其中一次把“每周一上午 9 点例会”合并丢失。单次 Dreaming 中位 4.5 s，最长 6.7 s。</li>
+      <li><b>修复后：两套场景、四次运行里，Dreaming 不再误删旧记忆，也不再写重复或错误的事实。</b>该入库的照样全部入库，必须作废的照样全部作废。旧代码在同样的对话上仍有 2–4 次误作废。留出集 S2 的真实 agent 运行里，同日回答 10/10，次日 8/9（唯一一题是“下个月”被答成正确的“12 月”，裁判判错）；超过 200 字的消息，结尾的新信息也进了便签。详见下文“修复与复测”。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>记忆工具指南 A/B（v3 开发集）</h2>
+    <p>指南作为静态系统提示段加入（<code>PA_MEMORY_GUIDE</code>，见 <code>src/plugin.ts</code>），要点：用户的个人信息只在长期记忆里，不在文件、环境变量或网上；没有 <code>&lt;pa-memory-recall&gt;</code> 说明已经查过、没有相关记忆；<code>memory_deep_search</code> 每轮最多 2 次，查不到就直说；只有需要公共信息时才联网。</p>
+    <div class="wrap">
+      <table>
+        <thead><tr><th>38 题（去掉 C335、C394）</th><th><span class="arm base">无指南</span></th><th><span class="arm guide">有指南</span></th></tr></thead>
+        <tbody>
+          <tr><td>判对 / 部分对 / 错</td><td class="num">32 / 6 / 0</td><td class="num best">34 / 4 / 0</td></tr>
+          <tr><td>回合耗时 中位 / P90</td><td class="num">11.3 / 34.8 s</td><td class="num best">8.1 / 21.4 s</td></tr>
+          <tr><td>回合耗时 平均</td><td class="num">17.8 s</td><td class="num best">12.3 s</td></tr>
+          <tr><td>输入 token / 回合（含缓存）</td><td class="num">42.5k</td><td class="num best">24.8k</td></tr>
+          <tr><td>memory_deep_search 调用（总）</td><td class="num">77</td><td class="num best">43</td></tr>
+          <tr><td>用到外部工具的回合</td><td class="num">19</td><td class="num best">9</td></tr>
+          <tr><td>去翻系统目录 / 环境变量的回合</td><td class="num">6</td><td class="num best">0</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">全部 40 题口径：判对 33 → 36，中位 13.3 → 9.1 s，P90 46.4 → 21.4 s，最长回合 143 → 85 s，输入 token 64k → 24k。去掉的两题里，无指南的 agent 用 sqlite 直接读了 <code>/var/lib/pa/mem.db</code>，C335 还读了同组前面题目的 DSH 会话记录（之后已把会话目录从沙箱里隐藏）。联网搜索的回合两组都是 6 个，指南没有压掉合理的联网。判分变化的 5 题中 4 题是部分对 → 全对，1 题（C173）反向。开发集被调过参，绝对分数偏乐观，这里只看两组差值。</p>
+  </section>
+
+  <section>
+    <h2>当日便签 → Dreaming → 次日召回</h2>
+    <div class="flow">
+      <div class="step"><div class="eyebrow">白天</div><h3>每轮结束写便签</h3><p class="note">用户这轮说的话（去掉召回块和代码块；修复前单条只留前 150 字，修复后超过 200 字时保留开头和结尾）写进 <code>staging_notes</code>，不调用 embedding，不写长期库。其他会话通过 planner 的“今日便签”看到它。</p></div>
+      <div class="step"><div class="eyebrow">夜里</div><h3>两段式 Dreaming</h3><p class="note">读当天全部对话（过滤召回块），先提炼草稿，再拿相关旧事实做 ADD / SUPERSEDE / MERGE / NOOP 裁决，一次事务落盘并补向量，最后清空便签。模型 qwen3.8-flash，关思考。</p></div>
+      <div class="step"><div class="eyebrow">第二天</div><h3>正常召回</h3><p class="note">新事实已在长期库里、带向量，旧事实已失效，回答应只用新值。</p></div>
+    </div>
+    <p class="note">场景集是新写的（西安嵌入式工程师人设，36 条事实，10 个场景、30 个 agent 回合），没有据此调过代码。每个场景从同一份种子库的新副本开始；只有“当面纠正”场景开放了即时写库工具 <code>memory_feedback</code>，其余场景测的都是便签路径。</p>
+    <div class="wrap">
+      <table>
+        <thead><tr><th>场景</th><th>同日换会话问</th><th>Dreaming 入库</th><th>次日问</th><th>备注</th></tr></thead>
+        <tbody>
+          <tr><td>SC01 转学：新信息覆盖旧事实</td><td><span class="pill ok">对</span></td><td><span class="pill ok">2/2 · 无副作用</span></td><td><span class="pill ok">对</span></td><td class="text">旧的幼儿园和送园时间都已作废</td></tr>
+          <tr><td>SC02 中途改主意</td><td><span class="pill ok">对</span></td><td><span class="pill mid">1/1 · 1 条错误</span></td><td><span class="pill ok">对</span></td><td class="text">只记了最终的周日粤菜，没记放弃的周六日料；但把助理的饮食建议并进了“苏敏胃不好”这条旧事实</td></tr>
+          <tr><td>SC03 纯闲聊</td><td>—</td><td><span class="pill ok">空，未入库</span></td><td>—</td><td class="text">两句闲聊都进了便签，Dreaming 判为空</td></tr>
+          <tr><td>SC04 只问已知信息</td><td><span class="pill ok">2/2 对</span></td><td><span class="pill mid">1 条重复</span></td><td>—</td><td class="text">把助理复述的猫粮信息重写了一遍，并作废了内容相同的原事实</td></tr>
+          <tr><td>SC05 换车</td><td><span class="pill ok">对</span></td><td><span class="pill ok">1/1 · 无副作用</span></td><td><span class="pill ok">对</span></td><td class="text">旧车事实已作废</td></tr>
+          <tr><td>SC06 一句话多条新约束</td><td><span class="pill ok">对</span></td><td><span class="pill mid">2/2 · 1 条重复</span></td><td><span class="pill ok">对</span></td><td class="text">同一次运行写了两条几乎相同的尿酸事实；体检日期写成了前一天</td></tr>
+          <tr><td>SC07 临时日程</td><td><span class="pill ok">对</span></td><td><span class="pill ok">1/1 · 无副作用</span></td><td><span class="pill ok">对</span></td><td class="text"></td></tr>
+          <tr><td>SC08 长消息，关键信息在 150 字后</td><td><span class="pill no">错</span></td><td><span class="pill no">1/1 · 丢失旧信息</span></td><td><span class="pill ok">对</span></td><td class="text">便签截断丢了“改周四游泳”；Dreaming 读全文记对了，但把“贺总每周一 9 点例会”和项目代号两条旧事实合并成一条，例会时间丢失</td></tr>
+          <tr><td>SC09 同日多次补充后聚合</td><td><span class="pill ok">对</span></td><td><span class="pill ok">2/2 · 无副作用</span></td><td><span class="pill ok">对</span></td><td class="text">三个会话的便签都被用上</td></tr>
+          <tr><td>SC10 当面纠正</td><td><span class="pill ok">对</span></td><td><span class="pill ok">无重复</span></td><td><span class="pill ok">对</span></td><td class="text"><code>memory_feedback</code> 白天已改写，Dreaming 没有再写重复事实</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="wrap">
+      <table>
+        <thead><tr><th>汇总（10 个场景）</th><th></th></tr></thead>
+        <tbody>
+          <tr><td>白天未写长期库、未做向量化</td><td class="num">9 / 9（不含当面纠正场景）</td></tr>
+          <tr><td>便签写入耗时</td><td class="num">≤ 0.8 ms</td></tr>
+          <tr><td>同日换会话回答</td><td class="num">9 / 10 对</td></tr>
+          <tr><td>应入库要点覆盖</td><td class="num">11 / 11</td></tr>
+          <tr><td>新写入事实：准确 / 重复 / 错误 / 闲聊</td><td class="num">10 / 3 / 1 / 0</td></tr>
+          <tr><td>必须作废的旧事实</td><td class="num">4 / 4</td></tr>
+          <tr><td>不该作废却被作废的旧事实</td><td class="num">4</td></tr>
+          <tr><td>Dreaming 耗时 中位 / 最长</td><td class="num">4.5 / 6.7 s</td></tr>
+          <tr><td>次日回答</td><td class="num">8 / 8 对</td></tr>
+          <tr><td>Dreaming 后便签清空</td><td class="num">10 / 10</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>修复与复测</h2>
+    <p>改动都在 <code>src/</code>，新增 <code>src/dream-guards.ts</code> 和 10 个单元测试（共 42 个，全部通过，含防泄漏检查）：</p>
+    <ul class="plain">
+      <li><b>便签</b>：上限 200 字，超出时保留开头约三分之一和结尾约三分之二，在标点处断开；纯闲聊、寒暄不进便签。</li>
+      <li><b>Dreaming 提炼</b>：只从用户说的话里提取，助理回复截到 120 字并标为“仅供理解上下文”；用户的提问不算事实；同一件事只写一条；对话时间换成用户当地时间（含星期），并给出当天日期。</li>
+      <li><b>Dreaming 裁决</b>：只有用户明确说旧事实变了才 SUPERSEDE；MERGE 必须保留旧事实的全部细节，做不到就 ADD；拿不准就 ADD，不作废。</li>
+      <li><b>程序兜底</b>（不依赖模型）：当天用户只提问时跳过提炼；同批内近乎相同的事实合并；新事实只是复述旧事实时不改动；如果替换后旧事实里的星期、时间、数字丢失且没有新值，或 MERGE 没带上旧内容，就拒绝作废，只新增。</li>
+      <li><b>即时写库工具</b>：<code>memory_feedback</code> 的描述改为只在用户明确说记忆错了、或明确要求现在记住/忘掉时使用，顺口提到的新情况交给便签和 Dreaming。</li>
+    </ul>
+    <p class="note">S1 已经用来找问题、调规则，修复后它不再是留出数据。所以另写了 S2：新人设（成都 UI 设计师，28 条事实，11 个场景），修复前写好、没有据此改过代码。S2 额外加了 <code>keep</code> 标注：用户只是提到、吐槽或说了一次性例外，相关旧事实必须保持有效（共 10 条）。复测里 Dreaming 用的是同一份白天对话记录，新旧代码各跑两次，排除模型随机性。</p>
+    <div class="wrap">
+      <table>
+        <thead><tr><th>Dreaming（每次运行）</th><th>S1 旧代码<br><span class="note">原始 / 回放</span></th><th>S1 新代码<br><span class="note">回放 ×2</span></th><th>S2 旧代码<br><span class="note">回放 ×2</span></th><th>S2 新代码<br><span class="note">真实运行 / 回放</span></th></tr></thead>
+        <tbody>
+          <tr><td>应入库要点覆盖</td><td class="num">11/11 · 11/11</td><td class="num">11/11 · 11/11</td><td class="num">9/9 · 8/9</td><td class="num best">9/9 · 9/9</td></tr>
+          <tr><td>必须作废的旧事实</td><td class="num">4/4 · 4/4</td><td class="num">4/4 · 4/4</td><td class="num">3/3 · 3/3</td><td class="num">3/3 · 3/3</td></tr>
+          <tr><td>误作废的旧事实</td><td class="num">4 · 3</td><td class="num best">0 · 0</td><td class="num">2 · 3</td><td class="num best">0 · 0</td></tr>
+          <tr><td>必须保留却失效（S2 keep，共 10）</td><td>—</td><td>—</td><td class="num">1 · 1</td><td class="num best">0 · 0</td></tr>
+          <tr><td>新写入：准确 / 重复 / 错误 / 闲聊</td><td class="num">10/3/1/0 · 10/1/1/0</td><td class="num best">9/0/0/0 · 10/0/0/0</td><td class="num">8/1/0/1 · 8/2/1/2</td><td class="num best">7/0/0/0 · 8/0/0/0</td></tr>
+          <tr><td>Dreaming 耗时中位</td><td class="num">4.5 · 5.2 s</td><td class="num">3.7 · 3.5 s</td><td class="num">3.7 · 4.5 s</td><td class="num">3.4 · 3.1 s</td></tr>
+          <tr><td>程序兜底拒绝的作废</td><td>—</td><td class="num">0 · 0</td><td>—</td><td class="num">0 · 0</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">改善来自提示词规则和“只提问就跳过”这一步；程序兜底在这四次运行里一次都没触发，它防的是模型偶尔不守规则时的误删。旧代码在 S2 上的典型错误：只问了狗粮，就把“可乐吃皇家狗粮”重写一遍并作废原事实（两次都出现）；把吐槽组会写成一条事实；把“可乐咬坏拖鞋”并进宠物档案，并作废了原事实。</p>
+    <div class="wrap">
+      <table>
+        <thead><tr><th>S2 真实 agent 运行（新代码，31 回合）</th><th></th></tr></thead>
+        <tbody>
+          <tr><td>白天未写长期库、未做向量化</td><td class="num">10 / 10（不含当面纠正场景）</td></tr>
+          <tr><td>便签写入耗时</td><td class="num">≤ 0.9 ms</td></tr>
+          <tr><td>同日换会话回答</td><td class="num">10 / 10 对</td></tr>
+          <tr><td>次日回答</td><td class="num">8 / 9 对</td></tr>
+          <tr><td>超长消息（新信息在第 200 字之后）进便签</td><td class="num">保留了结尾的新信息</td></tr>
+          <tr><td>一次性例外（“这周五林涛不去打球”）</td><td class="num">只记例外，每周习惯保留</td></tr>
+          <tr><td>纯情绪吐槽进便签</td><td class="num">2 句里仍有 1 句进了便签（Dreaming 判空）</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">次日唯一判错的是 SA03：用户前一天说“我妈下个月过六十大寿”，第二天问哪个月，agent 答“12 月”。按对话日期（11 月 26 日）这是对的，但标准答案写的是“下个月”，裁判认为日期是推算出来的。另有 1 个回合（SA01 白天）在沙箱里查看了环境变量、记忆库文件的路径和类型以及插件代码，想找办法保存瑜伽课的变化（该场景没开写库工具）；它没有读取记忆库内容，回答也只用了用户这轮的话，所以保留。</p>
+  </section>
+
+  <section>
+    <h2>发现的问题（S1，修复前）</h2>
+    <div class="issues">
+      <div class="issue"><b>便签截断保留开头，丢掉结尾 <span class="pill ok">已修复</span></b><p class="note">单条便签只留前 150 字。用户常把要紧的话放在最后（“对了，……”），SC08 的关键信息在第 173 字，同一天另一个会话因此答成了旧的周三。可以按句子切分后分别存，或者截断时保留结尾。</p></div>
+      <div class="issue"><b>Dreaming 会改写没被反驳的旧事实，可能丢细节 <span class="pill ok">已修复</span></b><p class="note">4 次作废了不该动的旧事实。最严重的是 SC08：用户只是吐槽例会太长，裁决阶段却把“贺总每周一上午 9 点开例会”和项目代号合并成一条新事实，例会时间没了。SUPERSEDE/MERGE 应要求新信息与旧事实真正冲突，且合并后不能少信息。</p></div>
+      <div class="issue"><b>助理说的话会被当成用户事实 <span class="pill ok">已修复</span></b><p class="note">SC02 里，助理建议“适合清淡的日料熟食或粤式早茶”，被写进了“苏敏胃不好”这条事实并替换了原文。SC04 里助理复述的猫粮信息又被重写一遍。Dreaming 只应从用户说的话里提取事实，助理的话只作上下文。</p></div>
+      <div class="issue minor"><b>同一次运行内有重复 <span class="pill ok">已修复</span></b><p class="note">SC06 一句话产出了两条几乎相同的尿酸事实。草稿阶段应先在本批内去重。</p></div>
+      <div class="issue minor"><b>日期按 UTC 写入 <span class="pill ok">已修复</span></b><p class="note">对话时间戳是 UTC，北京时间 11 月 26 日早上的体检被写成了“11 月 25 日”。给 Dreaming 的时间应换成用户所在时区的本地日期。（时间戳由评测包装写入，产品里也应确认同样的问题。）</p></div>
+      <div class="issue minor"><b>闲聊也进了便签 <span class="pill mid">部分修复</span></b><p class="note">“哈哈今天累死了，随便聊两句吧”没被琐碎过滤拦下。Dreaming 最终判为空，没有入库，但它占便签额度，也会出现在 planner 的今日便签里。</p></div>
+      <div class="issue minor"><b>开放即时写库工具时，agent 会绕过便签 <span class="pill mid">已收紧描述，未复测</span></b><p class="note">冒烟测试里开放了 <code>memory_feedback</code>，用户说“朵朵下周一转学”，agent 直接调用它写进了长期库。这和“白天只进便签”的设计冲突：要么把该工具限定为当面纠正，要么接受即时写入。正式场景里只在 SC10 开放了它。</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>方法</h2>
+    <ul class="plain">
+      <li><b>沙箱</b>：每个 DSH 回合用 bubblewrap 启动。agent 只看得到空的 <code>/work</code>、自己的记忆库目录、只读的 DSH 和插件代码；家目录、评测脚本、题库和其他数据都不可见；会话目录每次为空。API key 是占位值，本地 DeepSeek 代理和百炼转发在沙箱外替换成真 key。运行后扫描了全部结果和日志，没有 key。</li>
+      <li><b>模型</b>：主 agent deepseek-flash（DSH 0.2.2-rc.5 headless）；pa 的规划、Dreaming 用 qwen3.8-flash（关思考），向量 text-embedding-v4，重排 qwen3-rerank。</li>
+      <li><b>评分</b>：deepseek-flash 盲评（关思考）。开发集对照该人设全部 573 条记忆判 correct / partial / wrong；场景题对照“标准要点”和“过时信息”判定；Dreaming 结果对照应入库、不应入库清单和整理后的全部有效记忆判定，作废是否正确由程序核对。</li>
+      <li><b>局限</b>：开发集 A/B 每组只跑一次，差 2 题在噪声内，只有耗时和 token 的差距足够大。S1 已用于找问题和定规则，不再是留出；S2 是留出，但只有 11 个场景，Dreaming 每种代码各跑两次。闲聊过滤只补了常见说法，S2 里仍漏了一句。</li>
+    </ul>
+    <p class="note">原始数据在远程主机 <code>~/pa-bench/results/</code>（<code>dev40</code>、<code>scen1</code>、<code>fix1-*</code>）；本地副本在 <code>eval/compare/results/</code> 同名目录。</p>
+  </section>
+</main>

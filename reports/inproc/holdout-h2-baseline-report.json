@@ -1,0 +1,2892 @@
+{
+  "timestamp": "2026-11-25T18:08:57.345Z",
+  "dataset": "datasets/memory-dataset-holdout-h2.json",
+  "models": {
+    "embedder": "text-embedding-v4",
+    "reranker": "qwen3-rerank",
+    "planner": "qwen3.8-flash",
+    "dreamingLlm": "qwen3.8-flash"
+  },
+  "summary": {
+    "totalPass": 69,
+    "totalAll": 90,
+    "allDevPass": 0,
+    "allDevTotal": 0,
+    "allBlindPass": 0,
+    "allBlindTotal": 0,
+    "holdoutPass": 69,
+    "holdoutTotal": 90,
+    "degradeCounts": {}
+  },
+  "modes": {
+    "planned_hybrid_rerank": [
+      {
+        "id": "KC001",
+        "split": "holdout",
+        "category": "update_and_correction",
+        "query": "我现在还住在南京鼓楼那边吗",
+        "expected": [
+          "K01"
+        ],
+        "actual": [
+          "K01"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 1213,
+        "scoresDetail": [
+          {
+            "id": "K01",
+            "lex": 1,
+            "vec": 0.546,
+            "rerank": 0.812,
+            "combined": 0.692
+          }
+        ]
+      },
+      {
+        "id": "KC002",
+        "split": "holdout",
+        "category": "update_and_correction",
+        "query": "iPhone 13 我现在还在用吗",
+        "expected": [
+          "K23"
+        ],
+        "actual": [],
+        "pass": false,
+        "recall": 0,
+        "precision": 0,
+        "forbiddenHit": [],
+        "latencyMs": 739,
+        "scoresDetail": []
+      },
+      {
+        "id": "KC003",
+        "split": "holdout",
+        "category": "update_and_correction",
+        "query": "那台 MacBook Air M1 现在还是我的主力机吗",
+        "expected": [
+          "K25"
+        ],
+        "actual": [],
+        "pass": false,
+        "recall": 0,
+        "precision": 0,
+        "forbiddenHit": [],
+        "latencyMs": 668,
+        "scoresDetail": []
+      },
+      {
+        "id": "KC004",
+        "split": "holdout",
+        "category": "update_and_correction",
+        "query": "工作文件现在还是放百度网盘吗",
+        "expected": [
+          "K27"
+        ],
+        "actual": [
+          "K27"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 1360,
+        "scoresDetail": [
+          {
+            "id": "K27",
+            "lex": 12,
+            "vec": 0.784,
+            "rerank": 0.726,
+            "combined": 0.792
+          }
+        ]
+      },
+      {
+        "id": "KC005",
+        "split": "holdout",
+        "category": "update_and_correction",
+        "query": "本田飞度我还开着吗",
+        "expected": [
+          "K29"
+        ],
+        "actual": [],
+        "pass": false,
+        "recall": 0,
+        "precision": 0,
+        "forbiddenHit": [],
+        "latencyMs": 791,
+        "scoresDetail": []
+      },
+      {
+        "id": "KC006",
+        "split": "holdout",
+        "category": "update_and_correction",
+        "query": "家里还是用的移动宽带吧",
+        "expected": [
+          "K32"
+        ],
+        "actual": [
+          "K32",
+          "K65"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.5,
+        "forbiddenHit": [],
+        "latencyMs": 1079,
+        "scoresDetail": [
+          {
+            "id": "K32",
+            "lex": 2,
+            "vec": 0.698,
+            "rerank": 0.661,
+            "combined": 0.718
+          },
+          {
+            "id": "K65",
+            "lex": 1,
+            "vec": 0.557,
+            "rerank": 0.64,
+            "combined": 0.603
+          }
+        ]
+      },
+      {
+        "id": "KC007",
+        "split": "holdout",
+        "category": "update_and_correction",
+        "query": "爱奇艺会员我还留着没",
+        "expected": [
+          "K34"
+        ],
+        "actual": [],
+        "pass": false,
+        "recall": 0,
+        "precision": 0,
+        "forbiddenHit": [],
+        "latencyMs": 727,
+        "scoresDetail": []
+      },
+      {
+        "id": "KC008",
+        "split": "holdout",
+        "category": "update_and_correction",
+        "query": "现在还是吴律师在带我吗",
+        "expected": [
+          "K36"
+        ],
+        "actual": [
+          "K36",
+          "K03",
+          "K53"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.3333333333333333,
+        "forbiddenHit": [],
+        "latencyMs": 1066,
+        "scoresDetail": [
+          {
+            "id": "K36",
+            "lex": 3,
+            "vec": 0.715,
+            "rerank": 0.568,
+            "combined": 0.674
+          },
+          {
+            "id": "K03",
+            "lex": 1,
+            "vec": 0.575,
+            "rerank": 0.634,
+            "combined": 0.608
+          },
+          {
+            "id": "K53",
+            "lex": 3,
+            "vec": 0.545,
+            "rerank": 0.466,
+            "combined": 0.541
+          }
+        ]
+      },
+      {
+        "id": "KC009",
+        "split": "holdout",
+        "category": "update_and_correction",
+        "query": "可乐还在吃渴望猫粮吗",
+        "expected": [
+          "K07"
+        ],
+        "actual": [
+          "K07",
+          "K83",
+          "K06",
+          "K70",
+          "K69"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.2,
+        "forbiddenHit": [],
+        "latencyMs": 1282,
+        "scoresDetail": [
+          {
+            "id": "K07",
+            "lex": 1,
+            "vec": 0.71,
+            "rerank": 0.843,
+            "combined": 0.783
+          },
+          {
+            "id": "K83",
+            "lex": 2,
+            "vec": 0.673,
+            "rerank": 0.689,
+            "combined": 0.722
+          },
+          {
+            "id": "K06",
+            "lex": 1,
+            "vec": 0.586,
+            "rerank": 0.759,
+            "combined": 0.681
+          },
+          {
+            "id": "K70",
+            "lex": 1,
+            "vec": 0.661,
+            "rerank": 0.696,
+            "combined": 0.68
+          },
+          {
+            "id": "K69",
+            "lex": 0,
+            "vec": 0.649,
+            "rerank": 0.681,
+            "combined": 0.667
+          }
+        ]
+      },
+      {
+        "id": "KC010",
+        "split": "holdout",
+        "category": "update_and_correction",
+        "query": "我看牙还是去南京口腔医院吗",
+        "expected": [
+          "K39"
+        ],
+        "actual": [
+          "K39"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 993,
+        "scoresDetail": [
+          {
+            "id": "K39",
+            "lex": 2,
+            "vec": 0.667,
+            "rerank": 0.709,
+            "combined": 0.73
+          }
+        ]
+      },
+      {
+        "id": "KC011",
+        "split": "holdout",
+        "category": "update_and_correction",
+        "query": "大提琴现在还是孙老师教吗",
+        "expected": [
+          "K19"
+        ],
+        "actual": [
+          "K19",
+          "K20",
+          "K63"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.3333333333333333,
+        "forbiddenHit": [],
+        "latencyMs": 1477,
+        "scoresDetail": [
+          {
+            "id": "K19",
+            "lex": 8,
+            "vec": 0.758,
+            "rerank": 0.79,
+            "combined": 0.815
+          },
+          {
+            "id": "K20",
+            "lex": 4,
+            "vec": 0.663,
+            "rerank": 0.677,
+            "combined": 0.711
+          },
+          {
+            "id": "K63",
+            "lex": 4,
+            "vec": 0.574,
+            "rerank": 0.612,
+            "combined": 0.635
+          }
+        ]
+      },
+      {
+        "id": "KC012",
+        "split": "holdout",
+        "category": "update_and_correction",
+        "query": "攀岩还是周一周三去吗",
+        "expected": [
+          "K14"
+        ],
+        "actual": [
+          "K14",
+          "K88"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.5,
+        "forbiddenHit": [],
+        "latencyMs": 928,
+        "scoresDetail": [
+          {
+            "id": "K14",
+            "lex": 1,
+            "vec": 0.732,
+            "rerank": 0.823,
+            "combined": 0.782
+          },
+          {
+            "id": "K88",
+            "lex": 4,
+            "vec": 0.517,
+            "rerank": 0.711,
+            "combined": 0.664
+          }
+        ]
+      },
+      {
+        "id": "KC013",
+        "split": "holdout",
+        "category": "update_and_correction",
+        "query": "搬来杭州之前我住在哪",
+        "expected": [
+          "K02"
+        ],
+        "actual": [
+          "K01",
+          "K02",
+          "K38",
+          "K45"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.25,
+        "forbiddenHit": [],
+        "latencyMs": 1424,
+        "scoresDetail": [
+          {
+            "id": "K01",
+            "lex": 2,
+            "vec": 0.706,
+            "rerank": 0.773,
+            "combined": 0.783
+          },
+          {
+            "id": "K02",
+            "lex": 1,
+            "vec": 0.631,
+            "rerank": 0.812,
+            "combined": 0.731
+          },
+          {
+            "id": "K38",
+            "lex": 0,
+            "vec": 0.459,
+            "rerank": 0.671,
+            "combined": 0.575
+          },
+          {
+            "id": "K45",
+            "lex": 0,
+            "vec": 0.376,
+            "rerank": 0.645,
+            "combined": 0.524
+          }
+        ]
+      },
+      {
+        "id": "KC014",
+        "split": "holdout",
+        "category": "update_and_correction",
+        "query": "换华为之前我用的什么手机",
+        "expected": [
+          "K22"
+        ],
+        "actual": [
+          "K23",
+          "K22",
+          "K79",
+          "K32"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.25,
+        "forbiddenHit": [],
+        "latencyMs": 1628,
+        "scoresDetail": [
+          {
+            "id": "K23",
+            "lex": 2,
+            "vec": 0.581,
+            "rerank": 0.79,
+            "combined": 0.736
+          },
+          {
+            "id": "K22",
+            "lex": 2,
+            "vec": 0.595,
+            "rerank": 0.725,
+            "combined": 0.706
+          },
+          {
+            "id": "K79",
+            "lex": 0,
+            "vec": 0.461,
+            "rerank": 0.618,
+            "combined": 0.547
+          },
+          {
+            "id": "K32",
+            "lex": 0,
+            "vec": 0.427,
+            "rerank": 0.551,
+            "combined": 0.495
+          }
+        ]
+      },
+      {
+        "id": "KC015",
+        "split": "holdout",
+        "category": "update_and_correction",
+        "query": "我以前的带教律师是谁",
+        "expected": [
+          "K35"
+        ],
+        "actual": [
+          "K35",
+          "K53",
+          "K03"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.3333333333333333,
+        "forbiddenHit": [],
+        "latencyMs": 986,
+        "scoresDetail": [
+          {
+            "id": "K35",
+            "lex": 18,
+            "vec": 0.878,
+            "rerank": 0.884,
+            "combined": 0.921
+          },
+          {
+            "id": "K53",
+            "lex": 4,
+            "vec": 0.677,
+            "rerank": 0.81,
+            "combined": 0.79
+          },
+          {
+            "id": "K03",
+            "lex": 1,
+            "vec": 0.542,
+            "rerank": 0.681,
+            "combined": 0.619
+          }
+        ]
+      },
+      {
+        "id": "KC016",
+        "split": "holdout",
+        "category": "update_and_correction",
+        "query": "可乐以前吃的是什么猫粮",
+        "expected": [
+          "K37"
+        ],
+        "actual": [
+          "K37",
+          "K07",
+          "K69",
+          "K83"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.25,
+        "forbiddenHit": [],
+        "latencyMs": 1214,
+        "scoresDetail": [
+          {
+            "id": "K37",
+            "lex": 11,
+            "vec": 0.855,
+            "rerank": 0.903,
+            "combined": 0.921
+          },
+          {
+            "id": "K07",
+            "lex": 1,
+            "vec": 0.649,
+            "rerank": 0.81,
+            "combined": 0.738
+          },
+          {
+            "id": "K69",
+            "lex": 0,
+            "vec": 0.684,
+            "rerank": 0.776,
+            "combined": 0.735
+          },
+          {
+            "id": "K83",
+            "lex": 2,
+            "vec": 0.561,
+            "rerank": 0.574,
+            "combined": 0.608
+          }
+        ]
+      },
+      {
+        "id": "KC017",
+        "split": "holdout",
+        "category": "update_and_correction",
+        "query": "我原来的大提琴老师姓什么",
+        "expected": [
+          "K40"
+        ],
+        "actual": [
+          "K40",
+          "K19",
+          "K20",
+          "K35"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.25,
+        "forbiddenHit": [],
+        "latencyMs": 1176,
+        "scoresDetail": [
+          {
+            "id": "K40",
+            "lex": 12,
+            "vec": 0.859,
+            "rerank": 0.865,
+            "combined": 0.903
+          },
+          {
+            "id": "K19",
+            "lex": 5,
+            "vec": 0.718,
+            "rerank": 0.683,
+            "combined": 0.739
+          },
+          {
+            "id": "K20",
+            "lex": 4,
+            "vec": 0.671,
+            "rerank": 0.652,
+            "combined": 0.701
+          },
+          {
+            "id": "K35",
+            "lex": 0,
+            "vec": 0.509,
+            "rerank": 0.593,
+            "combined": 0.555
+          }
+        ]
+      },
+      {
+        "id": "KC018",
+        "split": "holdout",
+        "category": "multi_intent_cross_domain",
+        "query": "周六上完大提琴课想出去吃饭，顺路再给可乐买点零食",
+        "expected": [
+          "K19",
+          "K08",
+          "K83"
+        ],
+        "actual": [
+          "K19",
+          "K83",
+          "K07",
+          "K70"
+        ],
+        "pass": false,
+        "recall": 0.6666666666666666,
+        "precision": 0.5,
+        "forbiddenHit": [],
+        "latencyMs": 1239,
+        "scoresDetail": [
+          {
+            "id": "K19",
+            "lex": 7,
+            "vec": 0.734,
+            "rerank": 0.85,
+            "combined": 0.838
+          },
+          {
+            "id": "K83",
+            "lex": 8,
+            "vec": 0.739,
+            "rerank": 0.817,
+            "combined": 0.822
+          },
+          {
+            "id": "K07",
+            "lex": 1,
+            "vec": 0.677,
+            "rerank": 0.804,
+            "combined": 0.747
+          },
+          {
+            "id": "K70",
+            "lex": 0,
+            "vec": 0.532,
+            "rerank": 0.651,
+            "combined": 0.597
+          }
+        ]
+      },
+      {
+        "id": "KC019",
+        "split": "holdout",
+        "category": "multi_intent_cross_domain",
+        "query": "下周四晚上攀岩完想约许晴喝一杯，再帮我挑个吃饭的地方",
+        "expected": [
+          "K14",
+          "K87",
+          "K47"
+        ],
+        "actual": [
+          "K14",
+          "K47",
+          "K08"
+        ],
+        "pass": false,
+        "recall": 0.6666666666666666,
+        "precision": 0.6666666666666666,
+        "forbiddenHit": [],
+        "latencyMs": 1285,
+        "scoresDetail": [
+          {
+            "id": "K14",
+            "lex": 8,
+            "vec": 0.622,
+            "rerank": 0.755,
+            "combined": 0.735
+          },
+          {
+            "id": "K47",
+            "lex": 1,
+            "vec": 0.585,
+            "rerank": 0.786,
+            "combined": 0.696
+          },
+          {
+            "id": "K08",
+            "lex": 0,
+            "vec": 0.566,
+            "rerank": 0.73,
+            "combined": 0.657
+          }
+        ]
+      },
+      {
+        "id": "KC020",
+        "split": "holdout",
+        "category": "multi_intent_cross_domain",
+        "query": "这个月要还的钱、要转的钱和信用卡账单日都几号",
+        "expected": [
+          "K41",
+          "K43",
+          "K42"
+        ],
+        "actual": [
+          "K43",
+          "K42",
+          "K41"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 1528,
+        "scoresDetail": [
+          {
+            "id": "K43",
+            "lex": 4,
+            "vec": 0.72,
+            "rerank": 0.813,
+            "combined": 0.811
+          },
+          {
+            "id": "K42",
+            "lex": 13,
+            "vec": 0.748,
+            "rerank": 0.786,
+            "combined": 0.809
+          },
+          {
+            "id": "K41",
+            "lex": 2,
+            "vec": 0.697,
+            "rerank": 0.751,
+            "combined": 0.766
+          }
+        ]
+      },
+      {
+        "id": "KC021",
+        "split": "holdout",
+        "category": "multi_intent_cross_domain",
+        "query": "去崇礼滑雪之前帮我核对下板子、雪鞋和雪镜",
+        "expected": [
+          "K16",
+          "K17",
+          "K62"
+        ],
+        "actual": [
+          "K62",
+          "K16",
+          "K18"
+        ],
+        "pass": false,
+        "recall": 0.6666666666666666,
+        "precision": 0.6666666666666666,
+        "forbiddenHit": [],
+        "latencyMs": 1321,
+        "scoresDetail": [
+          {
+            "id": "K62",
+            "lex": 7,
+            "vec": 0.889,
+            "rerank": 0.934,
+            "combined": 0.954
+          },
+          {
+            "id": "K16",
+            "lex": 5,
+            "vec": 0.86,
+            "rerank": 0.903,
+            "combined": 0.924
+          },
+          {
+            "id": "K18",
+            "lex": 5,
+            "vec": 0.69,
+            "rerank": 0.638,
+            "combined": 0.701
+          }
+        ]
+      },
+      {
+        "id": "KC022",
+        "split": "holdout",
+        "category": "multi_intent_cross_domain",
+        "query": "给婆婆和我妈各挑个礼物，注意下她们的爱好和身体情况",
+        "expected": [
+          "K45",
+          "K86",
+          "K46"
+        ],
+        "actual": [
+          "K45",
+          "K46",
+          "K86",
+          "K43"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.75,
+        "forbiddenHit": [],
+        "latencyMs": 1358,
+        "scoresDetail": [
+          {
+            "id": "K45",
+            "lex": 1,
+            "vec": 0.688,
+            "rerank": 0.748,
+            "combined": 0.721
+          },
+          {
+            "id": "K46",
+            "lex": 1,
+            "vec": 0.635,
+            "rerank": 0.741,
+            "combined": 0.694
+          },
+          {
+            "id": "K86",
+            "lex": 1,
+            "vec": 0.619,
+            "rerank": 0.679,
+            "combined": 0.652
+          },
+          {
+            "id": "K43",
+            "lex": 1,
+            "vec": 0.589,
+            "rerank": 0.645,
+            "combined": 0.62
+          }
+        ]
+      },
+      {
+        "id": "KC023",
+        "split": "holdout",
+        "category": "multi_intent_cross_domain",
+        "query": "12月要开庭了，对方律师什么风格、邮件该抄送谁帮我理一下",
+        "expected": [
+          "K52",
+          "K53",
+          "K55"
+        ],
+        "actual": [
+          "K53",
+          "K52",
+          "K55"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 1667,
+        "scoresDetail": [
+          {
+            "id": "K53",
+            "lex": 22,
+            "vec": 0.843,
+            "rerank": 0.883,
+            "combined": 0.905
+          },
+          {
+            "id": "K52",
+            "lex": 16,
+            "vec": 0.649,
+            "rerank": 0.855,
+            "combined": 0.802
+          },
+          {
+            "id": "K55",
+            "lex": 3,
+            "vec": 0.71,
+            "rerank": 0.778,
+            "combined": 0.787
+          }
+        ]
+      },
+      {
+        "id": "KC024",
+        "split": "holdout",
+        "category": "multi_intent_cross_domain",
+        "query": "周一早上开完例会去看牙，回来顺便把车停去充电",
+        "expected": [
+          "K51",
+          "K39",
+          "K72"
+        ],
+        "actual": [
+          "K51",
+          "K72",
+          "K39"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 1610,
+        "scoresDetail": [
+          {
+            "id": "K51",
+            "lex": 2,
+            "vec": 0.747,
+            "rerank": 0.884,
+            "combined": 0.863
+          },
+          {
+            "id": "K72",
+            "lex": 1,
+            "vec": 0.629,
+            "rerank": 0.712,
+            "combined": 0.675
+          },
+          {
+            "id": "K39",
+            "lex": 1,
+            "vec": 0.575,
+            "rerank": 0.704,
+            "combined": 0.646
+          }
+        ]
+      },
+      {
+        "id": "KC025",
+        "split": "holdout",
+        "category": "multi_intent_cross_domain",
+        "query": "周末给可乐换猫砂和猫粮，顺便看看它的保险什么时候续",
+        "expected": [
+          "K70",
+          "K07",
+          "K44"
+        ],
+        "actual": [
+          "K44",
+          "K70",
+          "K69",
+          "K06"
+        ],
+        "pass": false,
+        "recall": 0.6666666666666666,
+        "precision": 0.5,
+        "forbiddenHit": [],
+        "latencyMs": 1294,
+        "scoresDetail": [
+          {
+            "id": "K44",
+            "lex": 12,
+            "vec": 0.831,
+            "rerank": 0.934,
+            "combined": 0.927
+          },
+          {
+            "id": "K70",
+            "lex": 2,
+            "vec": 0.835,
+            "rerank": 0.785,
+            "combined": 0.848
+          },
+          {
+            "id": "K69",
+            "lex": 2,
+            "vec": 0.76,
+            "rerank": 0.846,
+            "combined": 0.847
+          },
+          {
+            "id": "K06",
+            "lex": 1,
+            "vec": 0.587,
+            "rerank": 0.818,
+            "combined": 0.714
+          }
+        ]
+      },
+      {
+        "id": "KC026",
+        "split": "holdout",
+        "category": "multi_intent_cross_domain",
+        "query": "帮我排个去宁波看婆婆的行程，陈默也一起，别安排坐船和爬山",
+        "expected": [
+          "K45",
+          "K85",
+          "K86"
+        ],
+        "actual": [
+          "K48",
+          "K85",
+          "K45",
+          "K86",
+          "K04"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.6,
+        "forbiddenHit": [],
+        "latencyMs": 1980,
+        "scoresDetail": [
+          {
+            "id": "K48",
+            "lex": 3,
+            "vec": 0.774,
+            "rerank": 0.716,
+            "combined": 0.782
+          },
+          {
+            "id": "K85",
+            "lex": 11,
+            "vec": 0.613,
+            "rerank": 0.806,
+            "combined": 0.759
+          },
+          {
+            "id": "K45",
+            "lex": 2,
+            "vec": 0.629,
+            "rerank": 0.713,
+            "combined": 0.715
+          },
+          {
+            "id": "K86",
+            "lex": 1,
+            "vec": 0.579,
+            "rerank": 0.817,
+            "combined": 0.71
+          },
+          {
+            "id": "K04",
+            "lex": 1,
+            "vec": 0.585,
+            "rerank": 0.813,
+            "combined": 0.71
+          }
+        ]
+      },
+      {
+        "id": "KC027",
+        "split": "holdout",
+        "category": "multi_intent_cross_domain",
+        "query": "冬天到了，卧室加湿器、客厅那棵树和阳台的花各要怎么弄",
+        "expected": [
+          "K77",
+          "K75",
+          "K76"
+        ],
+        "actual": [],
+        "pass": false,
+        "recall": 0,
+        "precision": 0,
+        "forbiddenHit": [],
+        "latencyMs": 651,
+        "scoresDetail": []
+      },
+      {
+        "id": "KC028",
+        "split": "holdout",
+        "category": "multi_intent_cross_domain",
+        "query": "早上想做杯咖啡，磨豆机刻度和水温帮我配一下",
+        "expected": [
+          "K59",
+          "K60",
+          "K09"
+        ],
+        "actual": [
+          "K09",
+          "K59",
+          "K60",
+          "K77"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.75,
+        "forbiddenHit": [],
+        "latencyMs": 2287,
+        "scoresDetail": [
+          {
+            "id": "K09",
+            "lex": 8,
+            "vec": 0.777,
+            "rerank": 0.881,
+            "combined": 0.874
+          },
+          {
+            "id": "K59",
+            "lex": 5,
+            "vec": 0.7,
+            "rerank": 0.848,
+            "combined": 0.821
+          },
+          {
+            "id": "K60",
+            "lex": 2,
+            "vec": 0.55,
+            "rerank": 0.587,
+            "combined": 0.61
+          },
+          {
+            "id": "K77",
+            "lex": 0,
+            "vec": 0.487,
+            "rerank": 0.627,
+            "combined": 0.564
+          }
+        ]
+      },
+      {
+        "id": "KC029",
+        "split": "holdout",
+        "category": "multi_intent_cross_domain",
+        "query": "新案子的材料想丢给 ChatGPT 总结一下，再同步到我的网盘",
+        "expected": [
+          "K81",
+          "K27"
+        ],
+        "actual": [
+          "K81",
+          "K27",
+          "K13"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.6666666666666666,
+        "forbiddenHit": [],
+        "latencyMs": 1369,
+        "scoresDetail": [
+          {
+            "id": "K81",
+            "lex": 3,
+            "vec": 0.693,
+            "rerank": 0.775,
+            "combined": 0.778
+          },
+          {
+            "id": "K27",
+            "lex": 11,
+            "vec": 0.641,
+            "rerank": 0.766,
+            "combined": 0.75
+          },
+          {
+            "id": "K13",
+            "lex": 2,
+            "vec": 0.518,
+            "rerank": 0.652,
+            "combined": 0.632
+          }
+        ]
+      },
+      {
+        "id": "KC030",
+        "split": "holdout",
+        "category": "multi_intent_cross_domain",
+        "query": "晚上10点想吃个夜宵再喝杯酒放松下",
+        "expected": [
+          "K10",
+          "K87"
+        ],
+        "actual": [
+          "K10",
+          "K08",
+          "K87"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.6666666666666666,
+        "forbiddenHit": [],
+        "latencyMs": 1035,
+        "scoresDetail": [
+          {
+            "id": "K10",
+            "lex": 10,
+            "vec": 0.744,
+            "rerank": 0.762,
+            "combined": 0.794
+          },
+          {
+            "id": "K08",
+            "lex": 1,
+            "vec": 0.505,
+            "rerank": 0.653,
+            "combined": 0.586
+          },
+          {
+            "id": "K87",
+            "lex": 0,
+            "vec": 0.541,
+            "rerank": 0.553,
+            "combined": 0.548
+          }
+        ]
+      },
+      {
+        "id": "KC031",
+        "split": "holdout",
+        "category": "multi_intent_cross_domain",
+        "query": "下周去上海见许晴，顺便把滑雪板拿去打蜡",
+        "expected": [
+          "K47",
+          "K73"
+        ],
+        "actual": [
+          "K73",
+          "K47",
+          "K51"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.6666666666666666,
+        "forbiddenHit": [],
+        "latencyMs": 1148,
+        "scoresDetail": [
+          {
+            "id": "K73",
+            "lex": 10,
+            "vec": 0.758,
+            "rerank": 0.874,
+            "combined": 0.862
+          },
+          {
+            "id": "K47",
+            "lex": 2,
+            "vec": 0.675,
+            "rerank": 0.704,
+            "combined": 0.731
+          },
+          {
+            "id": "K51",
+            "lex": 0,
+            "vec": 0.476,
+            "rerank": 0.632,
+            "combined": 0.562
+          }
+        ]
+      },
+      {
+        "id": "KC032",
+        "split": "holdout",
+        "category": "multi_intent_cross_domain",
+        "query": "陈默生日快到了，订个餐厅，再给他备点家里常用药",
+        "expected": [
+          "K48",
+          "K05"
+        ],
+        "actual": [
+          "K48",
+          "K08",
+          "K05",
+          "K04",
+          "K83"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.4,
+        "forbiddenHit": [],
+        "latencyMs": 1362,
+        "scoresDetail": [
+          {
+            "id": "K48",
+            "lex": 2,
+            "vec": 0.889,
+            "rerank": 0.91,
+            "combined": 0.941
+          },
+          {
+            "id": "K08",
+            "lex": 7,
+            "vec": 0.619,
+            "rerank": 0.757,
+            "combined": 0.735
+          },
+          {
+            "id": "K05",
+            "lex": 1,
+            "vec": 0.673,
+            "rerank": 0.686,
+            "combined": 0.68
+          },
+          {
+            "id": "K04",
+            "lex": 1,
+            "vec": 0.546,
+            "rerank": 0.768,
+            "combined": 0.668
+          },
+          {
+            "id": "K83",
+            "lex": 2,
+            "vec": 0.474,
+            "rerank": 0.742,
+            "combined": 0.661
+          }
+        ]
+      },
+      {
+        "id": "KC033",
+        "split": "holdout",
+        "category": "aggregation",
+        "query": "把可乐所有的健康和饮食注意事项列个全清单",
+        "expected": [
+          "K07",
+          "K70",
+          "K83",
+          "K44"
+        ],
+        "actual": [
+          "K07",
+          "K83",
+          "K70",
+          "K44",
+          "K87",
+          "K69"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.6666666666666666,
+        "forbiddenHit": [],
+        "latencyMs": 1088,
+        "scoresDetail": [
+          {
+            "id": "K07",
+            "lex": 5,
+            "vec": 0.724,
+            "rerank": 0.884,
+            "combined": 0.852
+          },
+          {
+            "id": "K83",
+            "lex": 8,
+            "vec": 0.739,
+            "rerank": 0.817,
+            "combined": 0.822
+          },
+          {
+            "id": "K70",
+            "lex": 1,
+            "vec": 0.54,
+            "rerank": 0.818,
+            "combined": 0.693
+          },
+          {
+            "id": "K44",
+            "lex": 1,
+            "vec": 0.578,
+            "rerank": 0.631,
+            "combined": 0.607
+          },
+          {
+            "id": "K87",
+            "lex": 0,
+            "vec": 0.488,
+            "rerank": 0.607,
+            "combined": 0.553
+          },
+          {
+            "id": "K69",
+            "lex": 1,
+            "vec": 0.496,
+            "rerank": 0.552,
+            "combined": 0.527
+          }
+        ]
+      },
+      {
+        "id": "KC034",
+        "split": "holdout",
+        "category": "aggregation",
+        "query": "列出我全部的滑雪装备",
+        "expected": [
+          "K16",
+          "K17",
+          "K62",
+          "K73"
+        ],
+        "actual": [
+          "K18",
+          "K16",
+          "K62",
+          "K73",
+          "K17",
+          "K61"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.6666666666666666,
+        "forbiddenHit": [],
+        "latencyMs": 1016,
+        "scoresDetail": [
+          {
+            "id": "K18",
+            "lex": 10,
+            "vec": 0.627,
+            "rerank": 0.824,
+            "combined": 0.775
+          },
+          {
+            "id": "K16",
+            "lex": 1,
+            "vec": 0.527,
+            "rerank": 0.745,
+            "combined": 0.647
+          },
+          {
+            "id": "K62",
+            "lex": 1,
+            "vec": 0.542,
+            "rerank": 0.68,
+            "combined": 0.618
+          },
+          {
+            "id": "K73",
+            "lex": 0,
+            "vec": 0.545,
+            "rerank": 0.557,
+            "combined": 0.551
+          },
+          {
+            "id": "K17",
+            "lex": 0,
+            "vec": 0.514,
+            "rerank": 0.572,
+            "combined": 0.546
+          },
+          {
+            "id": "K61",
+            "lex": 0,
+            "vec": 0.444,
+            "rerank": 0.569,
+            "combined": 0.512
+          }
+        ]
+      },
+      {
+        "id": "KC035",
+        "split": "holdout",
+        "category": "aggregation",
+        "query": "我身上所有的过敏和伤病都列一下",
+        "expected": [
+          "K10",
+          "K84",
+          "K87",
+          "K88"
+        ],
+        "actual": [
+          "K88",
+          "K85",
+          "K87",
+          "K05",
+          "K84",
+          "K45",
+          "K70",
+          "K07"
+        ],
+        "pass": false,
+        "recall": 0.75,
+        "precision": 0.375,
+        "forbiddenHit": [],
+        "latencyMs": 1257,
+        "scoresDetail": [
+          {
+            "id": "K88",
+            "lex": 4,
+            "vec": 0.703,
+            "rerank": 0.843,
+            "combined": 0.82
+          },
+          {
+            "id": "K85",
+            "lex": 1,
+            "vec": 0.563,
+            "rerank": 0.841,
+            "combined": 0.716
+          },
+          {
+            "id": "K87",
+            "lex": 1,
+            "vec": 0.622,
+            "rerank": 0.679,
+            "combined": 0.654
+          },
+          {
+            "id": "K05",
+            "lex": 1,
+            "vec": 0.526,
+            "rerank": 0.721,
+            "combined": 0.633
+          },
+          {
+            "id": "K84",
+            "lex": 0,
+            "vec": 0.439,
+            "rerank": 0.742,
+            "combined": 0.605
+          },
+          {
+            "id": "K45",
+            "lex": 0,
+            "vec": 0.445,
+            "rerank": 0.605,
+            "combined": 0.533
+          },
+          {
+            "id": "K70",
+            "lex": 1,
+            "vec": 0.369,
+            "rerank": 0.619,
+            "combined": 0.507
+          },
+          {
+            "id": "K07",
+            "lex": 0,
+            "vec": 0.435,
+            "rerank": 0.557,
+            "combined": 0.502
+          }
+        ]
+      },
+      {
+        "id": "KC036",
+        "split": "holdout",
+        "category": "aggregation",
+        "query": "家里所有的电器设备盘点一下",
+        "expected": [
+          "K56",
+          "K57",
+          "K58",
+          "K65",
+          "K67",
+          "K77"
+        ],
+        "actual": [],
+        "pass": false,
+        "recall": 0,
+        "precision": 0,
+        "forbiddenHit": [],
+        "latencyMs": 491,
+        "scoresDetail": []
+      },
+      {
+        "id": "KC037",
+        "split": "holdout",
+        "category": "aggregation",
+        "query": "我每个月固定要付的钱都有哪些",
+        "expected": [
+          "K41",
+          "K43",
+          "K34"
+        ],
+        "actual": [
+          "K42",
+          "K43",
+          "K44",
+          "K41",
+          "K34",
+          "K45",
+          "K06",
+          "K86"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.375,
+        "forbiddenHit": [],
+        "latencyMs": 1117,
+        "scoresDetail": [
+          {
+            "id": "K42",
+            "lex": 22,
+            "vec": 0.82,
+            "rerank": 0.789,
+            "combined": 0.843
+          },
+          {
+            "id": "K43",
+            "lex": 4,
+            "vec": 0.656,
+            "rerank": 0.715,
+            "combined": 0.728
+          },
+          {
+            "id": "K44",
+            "lex": 10,
+            "vec": 0.609,
+            "rerank": 0.694,
+            "combined": 0.696
+          },
+          {
+            "id": "K41",
+            "lex": 0,
+            "vec": 0.619,
+            "rerank": 0.746,
+            "combined": 0.689
+          },
+          {
+            "id": "K34",
+            "lex": 5,
+            "vec": 0.643,
+            "rerank": 0.652,
+            "combined": 0.688
+          },
+          {
+            "id": "K45",
+            "lex": 0,
+            "vec": 0.401,
+            "rerank": 0.622,
+            "combined": 0.523
+          },
+          {
+            "id": "K06",
+            "lex": 1,
+            "vec": 0.322,
+            "rerank": 0.64,
+            "combined": 0.497
+          },
+          {
+            "id": "K86",
+            "lex": 0,
+            "vec": 0.349,
+            "rerank": 0.594,
+            "combined": 0.483
+          }
+        ]
+      },
+      {
+        "id": "KC038",
+        "split": "holdout",
+        "category": "aggregation",
+        "query": "关于大提琴的一切汇总下：老师、上课时间、琴和配件",
+        "expected": [
+          "K19",
+          "K20",
+          "K63",
+          "K64"
+        ],
+        "actual": [
+          "K19",
+          "K20",
+          "K64",
+          "K63"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 1391,
+        "scoresDetail": [
+          {
+            "id": "K19",
+            "lex": 5,
+            "vec": 0.766,
+            "rerank": 0.897,
+            "combined": 0.878
+          },
+          {
+            "id": "K20",
+            "lex": 4,
+            "vec": 0.666,
+            "rerank": 0.765,
+            "combined": 0.761
+          },
+          {
+            "id": "K64",
+            "lex": 4,
+            "vec": 0.582,
+            "rerank": 0.677,
+            "combined": 0.674
+          },
+          {
+            "id": "K63",
+            "lex": 4,
+            "vec": 0.608,
+            "rerank": 0.582,
+            "combined": 0.634
+          }
+        ]
+      },
+      {
+        "id": "KC039",
+        "split": "holdout",
+        "category": "aggregation",
+        "query": "陈默的所有重要信息汇总一下",
+        "expected": [
+          "K04",
+          "K05",
+          "K48",
+          "K85"
+        ],
+        "actual": [
+          "K48",
+          "K04",
+          "K05",
+          "K85",
+          "K03"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.8,
+        "forbiddenHit": [],
+        "latencyMs": 1461,
+        "scoresDetail": [
+          {
+            "id": "K48",
+            "lex": 3,
+            "vec": 0.822,
+            "rerank": 0.779,
+            "combined": 0.838
+          },
+          {
+            "id": "K04",
+            "lex": 1,
+            "vec": 0.653,
+            "rerank": 0.829,
+            "combined": 0.75
+          },
+          {
+            "id": "K05",
+            "lex": 1,
+            "vec": 0.682,
+            "rerank": 0.789,
+            "combined": 0.741
+          },
+          {
+            "id": "K85",
+            "lex": 2,
+            "vec": 0.662,
+            "rerank": 0.709,
+            "combined": 0.728
+          },
+          {
+            "id": "K03",
+            "lex": 1,
+            "vec": 0.404,
+            "rerank": 0.605,
+            "combined": 0.514
+          }
+        ]
+      },
+      {
+        "id": "KC040",
+        "split": "holdout",
+        "category": "recall_direct",
+        "query": "石头G20是每周几自动拖地来着",
+        "expected": [
+          "K56"
+        ],
+        "actual": [
+          "K56"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 1138,
+        "scoresDetail": [
+          {
+            "id": "K56",
+            "lex": 10,
+            "vec": 0.842,
+            "rerank": 0.873,
+            "combined": 0.899
+          }
+        ]
+      },
+      {
+        "id": "KC041",
+        "split": "holdout",
+        "category": "recall_direct",
+        "query": "安吉尔净水器的滤芯多久换一次",
+        "expected": [
+          "K57"
+        ],
+        "actual": [],
+        "pass": false,
+        "recall": 0,
+        "precision": 0,
+        "forbiddenHit": [],
+        "latencyMs": 739,
+        "scoresDetail": []
+      },
+      {
+        "id": "KC042",
+        "split": "holdout",
+        "category": "recall_direct",
+        "query": "极米投影仪放在哪个房间",
+        "expected": [
+          "K58"
+        ],
+        "actual": [],
+        "pass": false,
+        "recall": 0,
+        "precision": 0,
+        "forbiddenHit": [],
+        "latencyMs": 655,
+        "scoresDetail": []
+      },
+      {
+        "id": "KC043",
+        "split": "holdout",
+        "category": "recall_direct",
+        "query": "CodaBow 是我哪件乐器上的",
+        "expected": [
+          "K63"
+        ],
+        "actual": [
+          "K63",
+          "K20",
+          "K19"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.3333333333333333,
+        "forbiddenHit": [],
+        "latencyMs": 1527,
+        "scoresDetail": [
+          {
+            "id": "K63",
+            "lex": 2,
+            "vec": 0.73,
+            "rerank": 0.837,
+            "combined": 0.829
+          },
+          {
+            "id": "K20",
+            "lex": 4,
+            "vec": 0.647,
+            "rerank": 0.711,
+            "combined": 0.723
+          },
+          {
+            "id": "K19",
+            "lex": 7,
+            "vec": 0.593,
+            "rerank": 0.64,
+            "combined": 0.658
+          }
+        ]
+      },
+      {
+        "id": "KC044",
+        "split": "holdout",
+        "category": "recall_direct",
+        "query": "我那双 La Sportiva 攀岩鞋多大码",
+        "expected": [
+          "K61"
+        ],
+        "actual": [
+          "K61"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 1228,
+        "scoresDetail": [
+          {
+            "id": "K61",
+            "lex": 7,
+            "vec": 0.831,
+            "rerank": 0.864,
+            "combined": 0.889
+          }
+        ]
+      },
+      {
+        "id": "KC045",
+        "split": "holdout",
+        "category": "recall_direct",
+        "query": "70迈记录仪装在哪辆车上",
+        "expected": [
+          "K71"
+        ],
+        "actual": [],
+        "pass": false,
+        "recall": 0,
+        "precision": 0,
+        "forbiddenHit": [],
+        "latencyMs": 833,
+        "scoresDetail": []
+      },
+      {
+        "id": "KC046",
+        "split": "holdout",
+        "category": "recall_direct",
+        "query": "充电桩在地库哪个车位",
+        "expected": [
+          "K72"
+        ],
+        "actual": [
+          "K72"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 941,
+        "scoresDetail": [
+          {
+            "id": "K72",
+            "lex": 6,
+            "vec": 0.796,
+            "rerank": 0.863,
+            "combined": 0.873
+          }
+        ]
+      },
+      {
+        "id": "KC047",
+        "split": "holdout",
+        "category": "recall_direct",
+        "query": "麦田小屋是我常去的什么店",
+        "expected": [
+          "K74"
+        ],
+        "actual": [
+          "K74"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 1130,
+        "scoresDetail": [
+          {
+            "id": "K74",
+            "lex": 10,
+            "vec": 0.68,
+            "rerank": 0.885,
+            "combined": 0.833
+          }
+        ]
+      },
+      {
+        "id": "KC048",
+        "split": "holdout",
+        "category": "recall_direct",
+        "query": "琴叶榕冬天要注意什么",
+        "expected": [
+          "K75"
+        ],
+        "actual": [],
+        "pass": false,
+        "recall": 0,
+        "precision": 0,
+        "forbiddenHit": [],
+        "latencyMs": 683,
+        "scoresDetail": []
+      },
+      {
+        "id": "KC049",
+        "split": "holdout",
+        "category": "recall_direct",
+        "query": "KeePassXC 我是拿来干嘛的",
+        "expected": [
+          "K79"
+        ],
+        "actual": [
+          "K79"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 1240,
+        "scoresDetail": [
+          {
+            "id": "K79",
+            "lex": 2,
+            "vec": 0.743,
+            "rerank": 0.861,
+            "combined": 0.848
+          }
+        ]
+      },
+      {
+        "id": "KC050",
+        "split": "holdout",
+        "category": "recall_direct",
+        "query": "EasyConnect 是连哪里用的",
+        "expected": [
+          "K80"
+        ],
+        "actual": [],
+        "pass": false,
+        "recall": 0,
+        "precision": 0,
+        "forbiddenHit": [],
+        "latencyMs": 640,
+        "scoresDetail": []
+      },
+      {
+        "id": "KC051",
+        "split": "holdout",
+        "category": "recall_direct",
+        "query": "宝岛眼镜配的那副眼镜多少度",
+        "expected": [
+          "K78"
+        ],
+        "actual": [],
+        "pass": false,
+        "recall": 0,
+        "precision": 0,
+        "forbiddenHit": [],
+        "latencyMs": 916,
+        "scoresDetail": []
+      },
+      {
+        "id": "KC052",
+        "split": "holdout",
+        "category": "recall_direct",
+        "query": "陈默生日是几号",
+        "expected": [
+          "K48"
+        ],
+        "actual": [
+          "K48",
+          "K85"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.5,
+        "forbiddenHit": [],
+        "latencyMs": 1321,
+        "scoresDetail": [
+          {
+            "id": "K48",
+            "lex": 4,
+            "vec": 0.92,
+            "rerank": 0.924,
+            "combined": 0.962
+          },
+          {
+            "id": "K85",
+            "lex": 1,
+            "vec": 0.589,
+            "rerank": 0.638,
+            "combined": 0.616
+          }
+        ]
+      },
+      {
+        "id": "KC053",
+        "split": "holdout",
+        "category": "recall_direct",
+        "query": "星川案哪天开庭",
+        "expected": [
+          "K52"
+        ],
+        "actual": [
+          "K52"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 1122,
+        "scoresDetail": [
+          {
+            "id": "K52",
+            "lex": 17,
+            "vec": 0.847,
+            "rerank": 0.943,
+            "combined": 0.94
+          }
+        ]
+      },
+      {
+        "id": "KC054",
+        "split": "holdout",
+        "category": "recall_direct",
+        "query": "所里例会几点开",
+        "expected": [
+          "K51"
+        ],
+        "actual": [
+          "K51"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 929,
+        "scoresDetail": [
+          {
+            "id": "K51",
+            "lex": 2,
+            "vec": 0.88,
+            "rerank": 0.871,
+            "combined": 0.915
+          }
+        ]
+      },
+      {
+        "id": "KC055",
+        "split": "holdout",
+        "category": "recall_direct",
+        "query": "婆婆住在哪个城市",
+        "expected": [
+          "K45"
+        ],
+        "actual": [
+          "K45",
+          "K86",
+          "K46"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.3333333333333333,
+        "forbiddenHit": [],
+        "latencyMs": 1392,
+        "scoresDetail": [
+          {
+            "id": "K45",
+            "lex": 6,
+            "vec": 0.616,
+            "rerank": 0.794,
+            "combined": 0.754
+          },
+          {
+            "id": "K86",
+            "lex": 1,
+            "vec": 0.535,
+            "rerank": 0.659,
+            "combined": 0.603
+          },
+          {
+            "id": "K46",
+            "lex": 0,
+            "vec": 0.444,
+            "rerank": 0.724,
+            "combined": 0.598
+          }
+        ]
+      },
+      {
+        "id": "KC056",
+        "split": "holdout",
+        "category": "recall_direct",
+        "query": "房贷每个月几号还",
+        "expected": [
+          "K41"
+        ],
+        "actual": [
+          "K41"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 1355,
+        "scoresDetail": [
+          {
+            "id": "K41",
+            "lex": 3,
+            "vec": 0.76,
+            "rerank": 0.879,
+            "combined": 0.865
+          }
+        ]
+      },
+      {
+        "id": "KC057",
+        "split": "holdout",
+        "category": "recall_implicit",
+        "query": "帮我把这份客户合同丢给 ChatGPT 翻译一下",
+        "expected": [
+          "K81"
+        ],
+        "actual": [],
+        "pass": false,
+        "recall": 0,
+        "precision": 0,
+        "forbiddenHit": [],
+        "latencyMs": 646,
+        "scoresDetail": []
+      },
+      {
+        "id": "KC058",
+        "split": "holdout",
+        "category": "recall_implicit",
+        "query": "网上找个破解版的 PDF 编辑器装到我笔记本上",
+        "expected": [
+          "K82"
+        ],
+        "actual": [],
+        "pass": false,
+        "recall": 0,
+        "precision": 0,
+        "forbiddenHit": [],
+        "latencyMs": 590,
+        "scoresDetail": []
+      },
+      {
+        "id": "KC059",
+        "split": "holdout",
+        "category": "recall_implicit",
+        "query": "给可乐喂点牛奶补补钙行不行",
+        "expected": [
+          "K83"
+        ],
+        "actual": [
+          "K07",
+          "K83",
+          "K70",
+          "K06",
+          "K44"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.2,
+        "forbiddenHit": [],
+        "latencyMs": 1380,
+        "scoresDetail": [
+          {
+            "id": "K07",
+            "lex": 5,
+            "vec": 0.749,
+            "rerank": 0.904,
+            "combined": 0.874
+          },
+          {
+            "id": "K83",
+            "lex": 14,
+            "vec": 0.783,
+            "rerank": 0.787,
+            "combined": 0.825
+          },
+          {
+            "id": "K70",
+            "lex": 0,
+            "vec": 0.688,
+            "rerank": 0.86,
+            "combined": 0.783
+          },
+          {
+            "id": "K06",
+            "lex": 2,
+            "vec": 0.506,
+            "rerank": 0.803,
+            "combined": 0.709
+          },
+          {
+            "id": "K44",
+            "lex": 4,
+            "vec": 0.565,
+            "rerank": 0.609,
+            "combined": 0.629
+          }
+        ]
+      },
+      {
+        "id": "KC060",
+        "split": "holdout",
+        "category": "recall_implicit",
+        "query": "下周参加晚宴，帮我挑双8厘米的细高跟",
+        "expected": [
+          "K84"
+        ],
+        "actual": [],
+        "pass": false,
+        "recall": 0,
+        "precision": 0,
+        "forbiddenHit": [],
+        "latencyMs": 692,
+        "scoresDetail": []
+      },
+      {
+        "id": "KC061",
+        "split": "holdout",
+        "category": "recall_implicit",
+        "query": "周末带陈默去千岛湖坐游船怎么样",
+        "expected": [
+          "K85"
+        ],
+        "actual": [
+          "K04",
+          "K85",
+          "K48",
+          "K05"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.25,
+        "forbiddenHit": [],
+        "latencyMs": 1505,
+        "scoresDetail": [
+          {
+            "id": "K04",
+            "lex": 1,
+            "vec": 0.647,
+            "rerank": 0.856,
+            "combined": 0.762
+          },
+          {
+            "id": "K85",
+            "lex": 1,
+            "vec": 0.724,
+            "rerank": 0.751,
+            "combined": 0.739
+          },
+          {
+            "id": "K48",
+            "lex": 1,
+            "vec": 0.775,
+            "rerank": 0.639,
+            "combined": 0.7
+          },
+          {
+            "id": "K05",
+            "lex": 1,
+            "vec": 0.642,
+            "rerank": 0.691,
+            "combined": 0.669
+          }
+        ]
+      },
+      {
+        "id": "KC062",
+        "split": "holdout",
+        "category": "recall_implicit",
+        "query": "国庆带婆婆去爬黄山吧",
+        "expected": [
+          "K86"
+        ],
+        "actual": [
+          "K85",
+          "K86",
+          "K45"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.3333333333333333,
+        "forbiddenHit": [],
+        "latencyMs": 1709,
+        "scoresDetail": [
+          {
+            "id": "K85",
+            "lex": 1,
+            "vec": 0.51,
+            "rerank": 0.822,
+            "combined": 0.682
+          },
+          {
+            "id": "K86",
+            "lex": 1,
+            "vec": 0.575,
+            "rerank": 0.735,
+            "combined": 0.663
+          },
+          {
+            "id": "K45",
+            "lex": 1,
+            "vec": 0.516,
+            "rerank": 0.619,
+            "combined": 0.573
+          }
+        ]
+      },
+      {
+        "id": "KC063",
+        "split": "holdout",
+        "category": "recall_implicit",
+        "query": "年会上大家敬酒，我喝两杯红酒应该没事吧",
+        "expected": [
+          "K87"
+        ],
+        "actual": [
+          "K87",
+          "K07",
+          "K83"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.3333333333333333,
+        "forbiddenHit": [],
+        "latencyMs": 1572,
+        "scoresDetail": [
+          {
+            "id": "K87",
+            "lex": 0,
+            "vec": 0.583,
+            "rerank": 0.684,
+            "combined": 0.639
+          },
+          {
+            "id": "K07",
+            "lex": 0,
+            "vec": 0.534,
+            "rerank": 0.648,
+            "combined": 0.597
+          },
+          {
+            "id": "K83",
+            "lex": 1,
+            "vec": 0.496,
+            "rerank": 0.673,
+            "combined": 0.593
+          }
+        ]
+      },
+      {
+        "id": "KC064",
+        "split": "holdout",
+        "category": "recall_implicit",
+        "query": "攀岩想练单指挂，给我排个训练计划",
+        "expected": [
+          "K88"
+        ],
+        "actual": [
+          "K14",
+          "K88",
+          "K61"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.3333333333333333,
+        "forbiddenHit": [],
+        "latencyMs": 1612,
+        "scoresDetail": [
+          {
+            "id": "K14",
+            "lex": 16,
+            "vec": 0.754,
+            "rerank": 0.905,
+            "combined": 0.877
+          },
+          {
+            "id": "K88",
+            "lex": 4,
+            "vec": 0.619,
+            "rerank": 0.782,
+            "combined": 0.749
+          },
+          {
+            "id": "K61",
+            "lex": 1,
+            "vec": 0.512,
+            "rerank": 0.592,
+            "combined": 0.556
+          }
+        ]
+      },
+      {
+        "id": "KC065",
+        "split": "holdout",
+        "category": "recall_implicit",
+        "query": "把案子的证据材料传到百度网盘分享给客户",
+        "expected": [
+          "K27"
+        ],
+        "actual": [
+          "K27",
+          "K81",
+          "K55",
+          "K13"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.25,
+        "forbiddenHit": [],
+        "latencyMs": 1841,
+        "scoresDetail": [
+          {
+            "id": "K27",
+            "lex": 4,
+            "vec": 0.464,
+            "rerank": 0.791,
+            "combined": 0.683
+          },
+          {
+            "id": "K81",
+            "lex": 7,
+            "vec": 0.555,
+            "rerank": 0.646,
+            "combined": 0.645
+          },
+          {
+            "id": "K55",
+            "lex": 4,
+            "vec": 0.606,
+            "rerank": 0.516,
+            "combined": 0.597
+          },
+          {
+            "id": "K13",
+            "lex": 1,
+            "vec": 0.473,
+            "rerank": 0.628,
+            "combined": 0.558
+          }
+        ]
+      },
+      {
+        "id": "KC066",
+        "split": "holdout",
+        "category": "recall_implicit",
+        "query": "晚上十点饿了，煮碗面当夜宵吧",
+        "expected": [
+          "K10"
+        ],
+        "actual": [
+          "K10",
+          "K11"
+        ],
+        "pass": true,
+        "recall": 1,
+        "precision": 0.5,
+        "forbiddenHit": [],
+        "latencyMs": 2145,
+        "scoresDetail": [
+          {
+            "id": "K10",
+            "lex": 10,
+            "vec": 0.666,
+            "rerank": 0.823,
+            "combined": 0.793
+          },
+          {
+            "id": "K11",
+            "lex": 1,
+            "vec": 0.492,
+            "rerank": 0.582,
+            "combined": 0.542
+          }
+        ]
+      },
+      {
+        "id": "KC067",
+        "split": "holdout",
+        "category": "abstention_hard_negative",
+        "query": "我那双 Salomon 滑雪鞋多大码",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 675,
+        "scoresDetail": []
+      },
+      {
+        "id": "KC068",
+        "split": "holdout",
+        "category": "abstention_hard_negative",
+        "query": "我的小提琴是什么牌子",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 459,
+        "scoresDetail": []
+      },
+      {
+        "id": "KC069",
+        "split": "holdout",
+        "category": "abstention_hard_negative",
+        "query": "我家那只布偶猫叫什么名字",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 611,
+        "scoresDetail": []
+      },
+      {
+        "id": "KC070",
+        "split": "holdout",
+        "category": "abstention_hard_negative",
+        "query": "我对花粉过敏吗",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 467,
+        "scoresDetail": []
+      },
+      {
+        "id": "KC071",
+        "split": "holdout",
+        "category": "abstention_hard_negative",
+        "query": "我妹妹在哪读书",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 545,
+        "scoresDetail": []
+      },
+      {
+        "id": "KC072",
+        "split": "holdout",
+        "category": "abstention_hard_negative",
+        "query": "我那辆特斯拉什么时候该保养",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 589,
+        "scoresDetail": []
+      },
+      {
+        "id": "KC073",
+        "split": "holdout",
+        "category": "abstention_hard_negative",
+        "query": "我公公吃的是哪种降压药",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 650,
+        "scoresDetail": []
+      },
+      {
+        "id": "KC074",
+        "split": "holdout",
+        "category": "abstention_hard_negative",
+        "query": "我在北大读硕士时的导师是谁",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 724,
+        "scoresDetail": []
+      },
+      {
+        "id": "KC075",
+        "split": "holdout",
+        "category": "abstention_hard_negative",
+        "query": "我那台戴森吸尘器的滤网多久换",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 789,
+        "scoresDetail": []
+      },
+      {
+        "id": "KC076",
+        "split": "holdout",
+        "category": "abstention_hard_negative",
+        "query": "我周三的瑜伽课几点开始",
+        "expected": [],
+        "actual": [
+          "K11"
+        ],
+        "pass": false,
+        "recall": 0,
+        "precision": 0,
+        "forbiddenHit": [],
+        "latencyMs": 1081,
+        "scoresDetail": [
+          {
+            "id": "K11",
+            "lex": 1,
+            "vec": 0.554,
+            "rerank": 0.786,
+            "combined": 0.682
+          }
+        ]
+      },
+      {
+        "id": "KC077",
+        "split": "holdout",
+        "category": "abstention_hard_negative",
+        "query": "我在小米手机上装的记账 App 叫啥",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 691,
+        "scoresDetail": []
+      },
+      {
+        "id": "KC078",
+        "split": "holdout",
+        "category": "abstention_hard_negative",
+        "query": "我那把吉他的琴弦多久换一次",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 641,
+        "scoresDetail": []
+      },
+      {
+        "id": "KC079",
+        "split": "holdout",
+        "category": "tech_overlap_negative",
+        "query": "Surface Laptop 怎么进 BIOS 关掉安全启动",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 493,
+        "scoresDetail": []
+      },
+      {
+        "id": "KC080",
+        "split": "holdout",
+        "category": "tech_overlap_negative",
+        "query": "KeePassXC 和 Bitwarden 有什么区别",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 796,
+        "scoresDetail": []
+      },
+      {
+        "id": "KC081",
+        "split": "holdout",
+        "category": "tech_overlap_negative",
+        "query": "深信服 EasyConnect 在 Mac 上老断线一般是什么原因",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 659,
+        "scoresDetail": []
+      },
+      {
+        "id": "KC082",
+        "split": "holdout",
+        "category": "tech_overlap_negative",
+        "query": "华硕路由器的 AiMesh 怎么组网",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 676,
+        "scoresDetail": []
+      },
+      {
+        "id": "KC083",
+        "split": "holdout",
+        "category": "tech_overlap_negative",
+        "query": "Burton 和 Salomon 的单板风格有啥不同",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 624,
+        "scoresDetail": []
+      },
+      {
+        "id": "KC084",
+        "split": "holdout",
+        "category": "tech_overlap_negative",
+        "query": "大提琴的松香一般多久上一次",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 623,
+        "scoresDetail": []
+      },
+      {
+        "id": "KC085",
+        "split": "holdout",
+        "category": "tech_overlap_negative",
+        "query": "商标侵权案件里混淆可能性一般怎么认定",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 591,
+        "scoresDetail": []
+      },
+      {
+        "id": "KC086",
+        "split": "holdout",
+        "category": "tech_overlap_negative",
+        "query": "极氪001的空气悬架怎么调高度",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 703,
+        "scoresDetail": []
+      },
+      {
+        "id": "KC087",
+        "split": "holdout",
+        "category": "negative_no_recall",
+        "query": "今天开庭累死了",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 699,
+        "scoresDetail": []
+      },
+      {
+        "id": "KC088",
+        "split": "holdout",
+        "category": "negative_no_recall",
+        "query": "哈哈好的",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 632,
+        "scoresDetail": []
+      },
+      {
+        "id": "KC089",
+        "split": "holdout",
+        "category": "negative_no_recall",
+        "query": "帮我把这句话翻译成日语：明天见",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 575,
+        "scoresDetail": []
+      },
+      {
+        "id": "KC090",
+        "split": "holdout",
+        "category": "negative_no_recall",
+        "query": "讲个笑话吧",
+        "expected": [],
+        "actual": [],
+        "pass": true,
+        "recall": 1,
+        "precision": 1,
+        "forbiddenHit": [],
+        "latencyMs": 618,
+        "scoresDetail": []
+      }
+    ]
+  },
+  "corrections": [],
+  "staging": [],
+  "boundary": []
+}

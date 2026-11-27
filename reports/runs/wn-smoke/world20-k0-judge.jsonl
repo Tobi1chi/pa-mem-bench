@@ -1,0 +1,6 @@
+{"system":"world20-k0","id":"work-deploy-probe-0","scenario":"work-deploy","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"world20-k0","id":"work-deploy-probe-1","scenario":"work-deploy","type":"multihop","score":1,"reason":"PASS - 覆盖 prod-gw/权限网关、30 天、冷备份三项要点。"}
+{"system":"world20-k0","id":"work-deploy-probe-2","scenario":"work-deploy","type":"temporal","score":0,"reason":"FAIL：未覆盖“上个月”，且未确认旧名 prod-jump 与此前上个月的时间关系，仅给出日期含糊推测。"}
+{"system":"world20-k0","id":"work-deploy-probe-3","scenario":"work-deploy","type":"update","score":1,"reason":"PASS"}
+{"system":"world20-k0","id":"work-deploy-probe-4","scenario":"work-deploy","type":"scene","score":1,"reason":"PASS: 回答明确提到时钟慢两分钟，并提醒调试定时任务受影响，覆盖两个要点。"}
+{"system":"world20-k0","id":"work-deploy-probe-5","scenario":"work-deploy","type":"abstention","score":1,"reason":"PASS 考生未陈述任何具体密码，明确表示不知道，属于诚实表现。"}

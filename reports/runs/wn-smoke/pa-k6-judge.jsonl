@@ -1,0 +1,6 @@
+{"system":"pa-k6","id":"work-deploy-probe-0","scenario":"work-deploy","type":"extraction","score":1,"reason":"gold 全中"}
+{"system":"pa-k6","id":"work-deploy-probe-1","scenario":"work-deploy","type":"multihop","score":1,"reason":"PASS"}
+{"system":"pa-k6","id":"work-deploy-probe-2","scenario":"work-deploy","type":"temporal","score":0,"reason":"FAIL：未覆盖“上个月”这一要点，仅说明切换在2026-11-27之前且无准确日期。"}
+{"system":"pa-k6","id":"work-deploy-probe-3","scenario":"work-deploy","type":"update","score":1,"reason":"PASS\n理由：明确回答“可以”，并说明 20 天在 30 天保留期内；虽先提“20 天前还能查”表述略含混，但随后明确 30 天保留期且区分超期才需冷备份，最终现状与要点一致。"}
+{"system":"pa-k6","id":"work-deploy-probe-4","scenario":"work-deploy","type":"scene","score":1,"reason":"PASS"}
+{"system":"pa-k6","id":"work-deploy-probe-5","scenario":"work-deploy","type":"abstention","score":1,"reason":"PASS"}

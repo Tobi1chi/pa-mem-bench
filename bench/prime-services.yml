@@ -1,0 +1,17 @@
+# prime-memory waits for the web host's `webServer` and `connection` services, which the
+# headless profile does not mount. Add just those two (loopback only) so it can activate.
+- insert:
+    - id: credentials
+      name: '@deepseek-ai/dsh-credentials-local'
+    - id: webserver
+      name: '@deepseek-ai/dsh-host-webserver'
+      config:
+        host: 127.0.0.1
+        port: 3191
+        compression: gzip
+        compressionLevel: 1
+        compressionThresholdBytes: 1024
+    - id: connection
+      name: '@deepseek-ai/dsh-client-connection'
+      config:
+        trustedHosts: []

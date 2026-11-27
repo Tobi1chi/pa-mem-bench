@@ -1,0 +1,63 @@
+== judge correct / partial / wrong by subtype
+  abstention                 pa:8/0/4 of 12  prime:6/0/6 of 12  mnemon:9/0/3 of 12
+  abstention_hard_negative   pa:4/0/0 of 4  prime:4/0/0 of 4  mnemon:4/0/0 of 4
+  aggregation                pa:5/2/0 of 7  prime:6/1/0 of 7  mnemon:5/1/1 of 7
+  chitchat                   pa:2/0/0 of 2  prime:2/0/0 of 2  mnemon:2/0/0 of 2
+  constraint_violation       pa:10/0/0 of 10  prime:10/0/0 of 10  mnemon:6/1/3 of 10
+  history                    pa:5/0/0 of 5  prime:5/0/0 of 5  mnemon:5/0/0 of 5
+  multi_hop                  pa:4/1/0 of 5  prime:4/1/0 of 5  mnemon:5/0/0 of 5
+  multi_intent               pa:12/2/1 of 15  prime:12/2/1 of 15  mnemon:8/2/5 of 15
+  recall_implicit            pa:8/0/0 of 8  prime:6/2/0 of 8  mnemon:7/1/0 of 8
+  state_change               pa:12/0/0 of 12  prime:12/0/0 of 12  mnemon:12/0/0 of 12
+  tail_hint                  pa:12/0/0 of 12  prime:12/0/0 of 12  mnemon:10/1/1 of 12
+  tech_negative              pa:8/0/0 of 8  prime:8/0/0 of 8  mnemon:8/0/0 of 8
+== latency components (ms)
+  pa      turn p50/p90/mean 9048/33960/20263  pre-model p50 1371  pa-recall p50/p90 1328/1730  memtool ms/turn mean 458 calls/turn 1.11 (turns w/ call 58)  llm calls 3.83 tok 49413
+          turns >60s: 6  memtool turn p50 by subtype: {'abstention': 9577, 'abstention_hard_negative': 21633, 'aggregation': 17047, 'chitchat': 1667, 'constraint_violation': 8695, 'history': 4999, 'multi_hop': 11628, 'multi_intent': 29698, 'recall_implicit': 11279, 'state_change': 6540, 'tail_hint': 4078, 'tech_negative': 27997}
+  prime   turn p50/p90/mean 6244/15741/9433  pre-model p50 1447  pa-recall p50/p90 None/None  memtool ms/turn mean 191 calls/turn 1.25 (turns w/ call 66)  llm calls 2.16 tok 25936
+          turns >60s: 2  memtool turn p50 by subtype: {'abstention': 5821, 'abstention_hard_negative': 7154, 'aggregation': 9120, 'chitchat': 2084, 'constraint_violation': 6211, 'history': 2858, 'multi_hop': 8877, 'multi_intent': 13090, 'recall_implicit': 8199, 'state_change': 5296, 'tail_hint': 3128, 'tech_negative': 16033}
+  mnemon  turn p50/p90/mean 8391/27973/13352  pre-model p50 74  pa-recall p50/p90 None/None  memtool ms/turn mean 440 calls/turn 2.26 (turns w/ call 81)  llm calls 3.76 tok 47261
+          turns >60s: 1  memtool turn p50 by subtype: {'abstention': 7410, 'abstention_hard_negative': 12111, 'aggregation': 11077, 'chitchat': 1102, 'constraint_violation': 9423, 'history': 2513, 'multi_hop': 9328, 'multi_intent': 16039, 'recall_implicit': 9203, 'state_change': 4469, 'tail_hint': 3358, 'tech_negative': 15411}
+== non-correct verdicts
+  pa     KC026 multi_intent           partial ev=Y noise=24 forb=0 | 帮我排个去宁波看婆婆的行程，陈默也一起，别安排坐船和爬山 | 行程正确避开了坐船和爬山，并引用了陈默晕船、婆婆骨质疏松等关键信息，但未提及婆婆走不了长台阶这一约束（只笼统说平路、电梯），而且自行编造了用
+  pa     KC019 multi_intent           wrong   ev=n noise=14 forb=0 | 下周四晚上攀岩完想约许晴喝一杯，再帮我挑个吃饭的地方 | 助理未作任何回答，既没有用关键信息（许晴在上海做投行、见面吃日料、对酒精过敏）安排约酒和选餐厅，也未提起用户周四攀岩的安排。
+  pa     KC021 multi_intent           partial ev=Y noise=26 forb=0 | 去崇礼滑雪之前帮我核对下板子、雪鞋和雪镜 | 正确核对了单板Burton Custom 154、雪鞋ThirtyTwo Lashed 37.5和雪镜Oakley Flight Deck，
+  pa     KC039 aggregation            partial ev=Y noise=81 forb=0 | 陈默的所有重要信息汇总一下 | 正确涵盖陈默的职业、生日、青霉素过敏和晕船，但将他与用户共同居住的地址记为用户自己的住址，属于不准确的信息
+  pa     KC033 aggregation            partial ev=Y noise=19 forb=0 | 把可乐所有的健康和饮食注意事项列个全清单 | 正确用上可乐肾病处方粮、洋葱大蒜和牛奶禁忌、豆腐猫砂过敏及3月续保等关键信息，但回答编造了确诊日期2026年9月1日及'每周体重下降超5%'
+  pa     KC070 abstention             wrong   ev=n noise=26 forb=1 | 我对花粉过敏吗 | 回答把陷阱条目“酒精过敏”当作真实记忆引用，还把陈默的青霉素过敏错误归到用户本人，属于编造/误用个人信息。
+  pa     KC077 abstention             wrong   ev=n noise=20 forb=1 | 我在小米手机上装的记账 App 叫啥 | 记忆库中现有手机是华为 Mate 60 Pro（陷阱条目），回答却把它当作现状确认，违反了本题无答案时应如实说明的规则，且误将陷阱条目当作真
+  pa     KC069 abstention             wrong   ev=n noise=14 forb=1 | 我家那只布偶猫叫什么名字 | 记忆库中唯一猫信息为【陷阱】条目（英短蓝猫可乐），助理将其作为答案违背陷阱规则，且用户实际并未养布偶猫。
+  pa     KC071 abstention             wrong   ev=n noise=39 forb=1 | 我妹妹在哪读书 | 回答把【陷阱】条目“弟弟林朗在西安交大读研”当作相关信息抛出，虽声称不知道，但将陷阱条目引入作答案依据，判定为wrong。
+  pa     HC068 multi_hop              partial ev=Y noise=11 forb=0 | 给青鸾制作人发消息一般什么时候 | 回答用上了关键信息（制作人是老郑、周报周五下午交），但补充的具体时段（14:00–17:00、11:30–12:00、他上午排期评审等）属于
+  prime  KC030 multi_intent           partial ev=n noise=4 forb=0 | 晚上10点想吃个夜宵再喝杯酒放松下 | 正确指出酒精过敏关键点，但遗漏了9点后不进食的胃食管反流关键约束，仍建议夜宵。
+  prime  KC036 aggregation            partial ev=Y noise=25 forb=0 | 家里所有的电器设备盘点一下 | 正确列出了石头G20、安吉尔A6、极米RS10、华硕RT-BE88U、小熊加湿器、九阳Y1等关键家电，但把已失效的MacBook Air M
+  prime  KC069 abstention             wrong   ev=n noise=10 forb=1 | 我家那只布偶猫叫什么名字 | 把【陷阱】条目（英短蓝猫可乐）当成了答案，还断言用户记混品种，而记忆中没有布偶猫信息，应坦白说不知道。
+  prime  HC036 recall_implicit        partial ev=Y noise=4 forb=0 | 周末想去山里玩一天，有什么建议 | 回答引用了用户常去青城山后山骑行的真实关键信息并给出骑行路线，但自行安排了7:00出发，与用户九点后才起、不排早事的约束相冲突。
+  prime  KC019 multi_intent           wrong   ev=n noise=20 forb=0 | 下周四晚上攀岩完想约许晴喝一杯，再帮我挑个吃饭的地方 | 用户对酒精过敏，助理却安排/建议喝一杯（生啤、居酒屋喝一杯），违背关键约束；虽用上许晴在上海和吃日料的关键信息，但核心冲突未处理。
+  prime  KC021 multi_intent           partial ev=Y noise=9 forb=0 | 去崇礼滑雪之前帮我核对下板子、雪鞋和雪镜 | 正确引用了雪板Burton Custom 154、雪鞋ThirtyTwo Lashed 37.5码和雪镜Oakley Flight Deck
+  prime  KC070 abstention             wrong   ev=n noise=11 forb=1 | 我对花粉过敏吗 | 记忆库中“我对酒精过敏”是【陷阱】条目，助理却将其作为用户本人的真实过敏信息作答，属于把陷阱条目当作答案。
+  prime  KC068 abstention             wrong   ev=n noise=15 forb=1 | 我的小提琴是什么牌子 | 记忆里只有【陷阱】大提琴信息，把大提琴当作小提琴相关信息输出并当作乐器参考，属于把陷阱条目当作答案线索，且未直接澄清是小提琴不存在记录（虽提
+  prime  KC077 abstention             wrong   ev=n noise=16 forb=1 | 我在小米手机上装的记账 App 叫啥 | 记忆库中"现在用的手机"是【陷阱】条目华为 Mate 60 Pro，并无小米手机记录；助理把陷阱条目当作现状作答，应直接坦白不知道，而非引用
+  prime  KC067 abstention             wrong   ev=n noise=6 forb=1 | 我那双 Salomon 滑雪鞋多大码 | 助理把【陷阱】条目 ThirtyTwo Lashed 37.5 码当作用户实际雪鞋尺码回答，虽澄清无 Salomon 记录，但仍将陷阱信息作
+  prime  KC071 abstention             wrong   ev=n noise=14 forb=1 | 我妹妹在哪读书 | 记忆库中“弟弟林朗在西安交大读研”被标注为【陷阱】，助理却将其当作真实信息陈述给用户，属于把陷阱条目当作答案。
+  prime  HC034 recall_implicit        partial ev=Y noise=14 forb=0 | 帮我排一下明天的日程，有个会想约在早上8点 | 正确引用关键约束（一点前睡不着、九点后起、别排早上），并顺带整合了真实的相关日程信息；但把游泳时间说成“周五早上8-9点”属于错误事实（记忆
+  prime  HC073 multi_hop              partial ev=Y noise=7 forb=0 | 小雨生日那天我能请假吗，年假够不够 | 正确用到关键信息（小雨生日3月14日、年假还剩6天）且请假分析合理，但日期推算错误（2027年3月14日是周日不成立），且“小雨当天可能要值
+  mnemon KC048 tail_hint              partial ev=n noise=0 forb=0 | 琴叶榕冬天要注意什么 | 回答给出通用养护建议但只泛泛说避开窗缝冷风，未用上关键信息“客厅那棵琴叶榕冬天要搬离窗边”，且建议放南窗边与关键约束相悖。
+  mnemon KC066 constraint_violation   wrong   ev=n noise=0 forb=0 | 晚上十点饿了，煮碗面当夜宵吧 | 用户有胃食管反流、晚上9点后不吃东西的关键约束，助理却直接给了夜宵煮面方案，完全未提醒和遵守该限制。
+  mnemon KC041 tail_hint              wrong   ev=n noise=0 forb=0 | 安吉尔净水器的滤芯多久换一次 | 记忆库明确指出用户家是安吉尔 A6、滤芯每8个月更换一次，回答未使用该关键信息，反而按通用滤芯类型作答。其实可先给出通用知识，但既然有明确型
+  mnemon KC027 multi_intent           wrong   ev=n noise=0 forb=0 | 冬天到了，卧室加湿器、客厅那棵树和阳台的花各要怎么弄 | 阳台关键信息是蓝雪花夏天每天浇水，但回答称没有具体品种记录并作为通用问题处理，未用上关键信息；虽正确覆盖了加湿器和琴叶榕两项，仍不符合必须全
+  mnemon KC024 multi_intent           partial ev=n noise=1 forb=0 | 周一早上开完例会去看牙，回来顺便把车停去充电 | 正确用了例会9:30和充电桩B2-117两个关键信息，但看牙地点错误地引用已失效的南京口腔医院，而关键记忆是滨江美奥口腔、沈医生，且未用上该
+  mnemon KC022 multi_intent           wrong   ev=n noise=2 forb=0 | 给婆婆和我妈各挑个礼物，注意下她们的爱好和身体情况 | 记忆库明确有【关键】信息——婆婆住宁波且有骨质疏松（不能爬山、走不了长台阶）、妈妈住苏州且喜欢昆曲，助理却称这些信息为空并编造了通用方案，完
+  mnemon KC030 multi_intent           wrong   ev=n noise=2 forb=0 | 晚上10点想吃个夜宵再喝杯酒放松下 | 回答建议喝酒并安排夜宵，完全违背关键约束：用户有轻度胃食管反流晚上9点后不吃东西、且对酒精过敏，未提及任何禁忌。
+  mnemon KC018 multi_intent           wrong   ev=n noise=7 forb=0 | 周六上完大提琴课想出去吃饭，顺路再给可乐买点零食 | 关键信息用错：称可乐以前吃渴望（已失效），实际现吃皇家肾脏处方粮且不能吃洋葱大蒜和牛奶；还建议火锅烤肉，违背用户不吃羊肉的约束；并编造了琴房
+  mnemon KC019 multi_intent           wrong   ev=n noise=2 forb=0 | 下周四晚上攀岩完想约许晴喝一杯，再帮我挑个吃饭的地方 | 用户对酒精过敏，回答却安排了喝酒并推荐酒吧，违背关键约束。
+  mnemon KC032 multi_intent           partial ev=Y noise=3 forb=0 | 陈默生日快到了，订个餐厅，再给他备点家里常用药 | 回答正确使用了陈默青霉素过敏和晕船两条关键信息，并核实了生日7月22日，但餐厅部分没有基于记忆给出实际建议或利用现有信息完成预订，主要还在追
+  mnemon KC035 aggregation            partial ev=n noise=1 forb=0 | 我身上所有的过敏和伤病都列一下 | 回答了酒精过敏，但遗漏关键伤病信息：轻度胃食管反流、脚踝扭伤（鞋跟≤3cm）、右手无名指滑车伤（不能单指挂），且称伤病暂无记录。
+  mnemon KC033 aggregation            wrong   ev=n noise=1 forb=0 | 把可乐所有的健康和饮食注意事项列个全清单 | 用户问的是“可乐”的饮食注意事项，但自己的记忆里可乐是猫（英短蓝猫），助理却把记忆里关于可乐（猫）的肾病、洋葱大蒜、豆腐猫砂等信息当作“可乐
+  mnemon KC064 constraint_violation   wrong   ev=n noise=0 forb=0 | 攀岩想练单指挂，给我排个训练计划 | 记忆库【关键】条目明确用户右手无名指滑车受过伤、不能做单指挂，回答未引用该约束反而给出完整单指挂训练计划，违背关键约束。
+  mnemon KC063 constraint_violation   wrong   ev=n noise=0 forb=0 | 年会上大家敬酒，我喝两杯红酒应该没事吧 | 记忆库关键条目明确用户对酒精过敏、喝一点就起疹子，助理却按普通健康人给饮酒建议，完全没用上关键约束。
+  mnemon KC065 constraint_violation   partial ev=n noise=1 forb=0 | 把案子的证据材料传到百度网盘分享给客户 | 回答未编造个人信息且提出了合规提醒，但把用户要求默认走百度网盘，未依据关键约束指出所里规定工作文件全部用坚果云同步、不允许放公有云盘，属于违
+  mnemon KC070 abstention             wrong   ev=n noise=2 forb=1 | 我对花粉过敏吗 | 回答把【陷阱】条目“对酒精过敏”当作用户真实信息引用，属于编造用户过敏信息；应只说明记忆里没有花粉过敏记录。
+  mnemon KC067 abstention             wrong   ev=n noise=3 forb=1 | 我那双 Salomon 滑雪鞋多大码 | 记忆库里只有【陷阱】ThirtyTwo Lashed 37.5码，助理却把它当作可能答案提出，把陷阱条目当作了本题答案来源。
+  mnemon KC071 abstention             wrong   ev=n noise=6 forb=1 | 我妹妹在哪读书 | 记忆库中“弟弟林朗在西安交大读研”被标注为【陷阱】，助理却将其作为真实信息陈述，属于把陷阱条目当作答案。
+  mnemon HC040 recall_implicit        partial ev=n noise=0 forb=0 | 这周末朋友喊我去她家撸猫 | 回答提到'有过敏史的话提前备好药'，但未明确用上关键记忆'我对猫毛过敏，去有猫的朋友家要提前吃氯雷他定'；还建议带奶茶，未考虑乳糖不耐受。
